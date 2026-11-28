@@ -1,20 +1,136 @@
 {
-  "updated_at": "2026-11-28T10:30:19Z",
+  "updated_at": "2026-11-28T18:24:10Z",
   "items": [
     {
       "source": "bbc",
       "publisher": "BBC News",
-      "title": "Seven students killed and nearly 100 injured in explosion in Afghanistan, official says",
-      "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-28T10:14:37Z",
-      "summary": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/fb14/live/1c031d10-eb16-11f1-90b9-a9d17de9c0bd.png",
+      "title": "Argentina's bid to stop Falklands oil drilling rejected",
+      "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-28T18:01:05Z",
+      "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg",
       "category": "news",
       "locationLabel": "BBC News",
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T10:30:19Z",
+      "imageCheckedAt": "2026-11-28T18:24:10Z",
+      "translations": {
+        "ru": {
+          "title": "Предложение Аргентины остановить бурение на Фолклендских островах отвергнуто",
+          "summary": "Совместное предприятие между британско-израильскими компаниями должно начать разведку нефти и газа, но Аргентина попыталась заблокировать его в рамках своих претензий на суверенитет.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "La tentative de l'Argentine d'arrêter le forage pétrolier des Falkland a été rejetée",
+          "summary": "Une coentreprise entre des entreprises britanniques et israéliennes va commencer à explorer le pétrole et le gaz, mais l'Argentine a cherché à le bloquer dans le cadre de sa revendication de souveraineté.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "La propuesta de Argentina de detener la perforación de petróleo de Falklands rechazó",
+          "summary": "Una empresa conjunta entre empresas del Reino Unido-israelí comienza a explorar petróleo y gas, pero Argentina trató de bloquearlo como parte de su reclamo a la soberanía.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "عطاء الأرجنتين لوقف الحفر النفطي في فوكلاند رفض",
+          "summary": "A joint project between UK- Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "阿根廷停止福克兰群岛石油钻探的投标被驳回",
+          "summary": "英国-以色列公司之间的一个合资企业将开始勘探石油和天然气,但阿根廷试图封锁石油天然气,作为其主权主张的一部分。",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+      "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-28T16:53:20Z",
+      "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/567f/live/7b882a50-eb48-11f1-867f-2ba50c8646d5.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-28T18:24:10Z",
+      "translations": {
+        "ru": {
+          "title": "Десятки убитых в Мьянме военных нанесли удары по месту проведения свадьбы и школе",
+          "summary": "В последние дни воздушные удары военного правительства Мьянмы убили десятки мирных жителей по всей юго-восточной Азии.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Des dizaines de morts au Myanmar frappent des militaires sur le lieu de mariage et l ' école",
+          "summary": "Les frappes aériennes du gouvernement militaire du Myanmar ont tué des dizaines de civils dans tout le pays d'Asie du Sud-Est ces derniers jours.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "عشرات القتلى في ميانمار",
+          "summary": "الهجمات الجوية التي قامت بها الحكومة العسكرية لميانمار قد قتلت عشرات المدنيين عبر أمة جنوب شرق آسيا في الأيام الأخيرة",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "在缅甸有数十人被杀死,",
+          "summary": "缅甸军政府空袭近日造成东南亚全国数十名平民死亡.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
+      "url": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-28T16:18:58Z",
+      "summary": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6add/live/9161e4a0-e9aa-11f1-859a-37130cd3a1d7.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-28T18:24:10Z",
+      "translations": {
+        "ru": {
+          "title": "Клиника переоценивает людей с СДВГ и аутизмом, но критики опасаются, что это может усугубить стигму.",
+          "summary": "Хотя многие люди находят диагноз СДВГ или аутизм, финансируемая правительством клиника в Швеции переоценивает людей, которые считают, что он не отражает их.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Une clinique réévalue les personnes atteintes de TDAH et de diagnostics d'autisme - mais les critiques craignent qu'elle n'aggrave la stigmatisation",
+          "summary": "Bien que de nombreuses personnes trouvent un diagnostic de TDAH ou d'autisme affirmant, une clinique financée par le gouvernement en Suède réévalue les personnes qui estiment qu'elle ne les reflète pas.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Una clínica está revaluando a las personas con TDAH y diagnósticos de autismo - pero los críticos temen que podría profundizar el estigma",
+          "summary": "Mientras que muchas personas encuentran un diagnóstico para el TDAH o autismo afirmando, una clínica financiada por el gobierno en Suecia está reevaluando a las personas que sienten que no las refleja.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "一个诊所正在重新评估患有自闭症(ADHD)和自闭症(自闭症)的患者,",
+          "summary": "虽然许多人发现ADHD或自闭症被诊断为确诊,但瑞典政府资助的诊所却在重新评估那些觉得不反映这些症状的人。",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+      "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-28T14:10:01Z",
+      "summary": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2bd9/live/19b5f490-eb1d-11f1-8743-3f686b14075c.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-28T18:24:10Z",
       "translations": {
         "ru": {
           "title": "Семь студентов погибли и почти 100 получили ранения в результате взрыва в Афганистане",
@@ -46,6 +162,80 @@
     {
       "source": "bbc",
       "publisher": "BBC News",
+      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+      "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-28T11:35:34Z",
+      "summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ea05/live/8d3ca800-eb36-11f1-9c9c-710a05f9c274.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-28T18:24:10Z",
+      "translations": {
+        "ru": {
+          "title": "OpenAI обвинила Apple в краже коммерческой тайны",
+          "summary": "Производитель ChatGPT утверждает, что технический гигант Apple украл коммерческую тайну через бывшего сотрудника.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Contre-sujets OpenAI Apple sur le vol présumé de secrets commerciaux",
+          "summary": "Le fabricant de ChatGPT prétend que le géant de la technologie Apple a volé des secrets commerciaux par l'intermédiaire d'un ancien employé.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "OpenAI contradice a Apple sobre presunto robo de secretos comerciales",
+          "summary": "El creador de ChatGPT alega que el gigante tecnológico Apple robó secretos comerciales a través de un antiguo empleado.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "OpenAI 反苏 苹果公司涉嫌窃取商业秘密",
+          "summary": "\"ChatGPT\"制作人称科技巨头苹果通过前员工窃取了商业秘密.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-28T10:34:58Z",
+      "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9f48/live/c26c94a0-eb21-11f1-99a1-253766e7ad8b.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-28T18:24:10Z",
+      "translations": {
+        "ru": {
+          "title": "Два сотрудника погибли в результате израильского удара по медицинской клинике в Газе, сообщает MSF",
+          "summary": "Израильские военные заявили, что они нанесли удар по «террористам ХАМАСа», который был осужден Всемирной организацией здравоохранения.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Deux membres du personnel tués en grève israélienne sur la clinique médicale de Gaza, dit MSF",
+          "summary": "L'armée israélienne dit qu'elle a ciblé des « terroristes du Hamas » dans la grève qui a été condamnée par l'Organisation mondiale de la santé.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Dos funcionarios muertos en huelga israelí en la clínica médica de Gaza, dice MSF",
+          "summary": "El ejército israelí dice que atacó a \"terroristas hamas\" en la huelga condenada por la Organización Mundial de la Salud.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "在以色列袭击加沙医疗诊所时,",
+          "summary": "以色列军方说,这次袭击的目标是“哈马斯恐怖分子”,世界卫生组织谴责了这次袭击。",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
       "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
       "url": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
       "published": "2026-11-28T07:31:14Z",
@@ -56,7 +246,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T10:30:19Z",
+      "imageCheckedAt": "2026-11-28T18:24:10Z",
       "translations": {
         "ru": {
           "title": "Австралийский борец Бронсон Рид умер в возрасте 38 лет",
@@ -88,43 +278,6 @@
     {
       "source": "bbc",
       "publisher": "BBC News",
-      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-28T06:52:05Z",
-      "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b215/live/7a8dcfc0-eacf-11f1-b107-c5fb3c6f82eb.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T10:30:19Z",
-      "translations": {
-        "ru": {
-          "title": "Два сотрудника погибли в результате израильского удара по медицинской клинике в Газе, сообщает MSF",
-          "summary": "Израильские военные заявили, что они нанесли удар по «террористам ХАМАСа», который был осужден Всемирной организацией здравоохранения.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Deux membres du personnel tués en grève israélienne sur la clinique médicale de Gaza, dit MSF",
-          "summary": "L'armée israélienne dit qu'elle a ciblé des « terroristes du Hamas » dans la grève qui a été condamnée par l'Organisation mondiale de la santé.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Dos funcionarios muertos en huelga israelí en la clínica médica de Gaza, dice MSF",
-          "summary": "El ejército israelí dice que atacó a \"terroristas hamas\" en la huelga condenada por la Organización Mundial de la Salud.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "在以色列袭击加沙医疗诊所时,",
-          "summary": "以色列军方说,这次袭击的目标是“哈马斯恐怖分子”,世界卫生组织谴责了这次袭击。",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
       "title": "Eight killed in Peruvian military helicopter crash",
       "url": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
       "published": "2026-11-28T04:19:16Z",
@@ -135,7 +288,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T10:30:19Z",
+      "imageCheckedAt": "2026-11-28T18:24:10Z",
       "translations": {
         "ru": {
           "title": "Восемь человек погибли при крушении перуанского военного вертолета",
@@ -177,7 +330,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T10:30:19Z",
+      "imageCheckedAt": "2026-11-28T18:24:10Z",
       "translations": {
         "ru": {
           "title": "Турецкие чиновники \"уничтожили\" прооппозиционный телеканал, сообщил владелец телеканала Би-би-си",
@@ -209,6 +362,48 @@
     {
       "source": "bbc",
       "publisher": "BBC News",
+      "title": "Two American Airlines planes clip wings before takeoff at Reagan airport",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr4g5nrnlo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-28T01:31:28Z",
+      "summary": "No injuries were reported, and the FAA plans to investigate the incident, which occurred during taxiing.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/386f/live/5a2762a0-eaca-11f1-b4f7-a59fcb94e161.png",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-28T18:24:10Z",
+      "translations": {
+        "ru": {
+          "title": "Два самолета American Airlines обрезали крылья перед взлетом в аэропорту Рейгана",
+          "summary": "О травмах не сообщалось, и FAA планирует расследовать инцидент, произошедший во время руления.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Deux avions American Airlines coupent des ailes avant le décollage à l'aéroport de Reagan",
+          "summary": "Aucune blessure n'a été signalée, et la FAA prévoit enquêter sur l'incident qui s'est produit pendant le taxi.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Dos aviones American Airlines cortan alas antes del despegue en el aeropuerto de Reagan",
+          "summary": "No se informó de lesiones, y la FAA planea investigar el incidente, ocurrido durante el taxi.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "طائرتان أمريكيتان من طائرات الخطوط الجوية مقطعية قبل الإقلاع في مطار ريغان",
+          "summary": "No injuries were reported, and the FAA plans to investigate the incident, which occurred during taxiing.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "两架美国航空公司的飞机在里根机场起飞前 夹住机翼",
+          "summary": "没有人受伤的报告,联邦航空局计划调查这起发生在出租车行驶期间的事件。",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
       "title": "Nigeria's acting legend who was loved across Africa and beyond",
       "url": "https://www.bbc.co.uk/news/articles/cm3vg3lkrk03o?at_medium=RSS&at_campaign=rss",
       "published": "2026-11-28T01:20:35Z",
@@ -219,7 +414,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T10:30:19Z",
+      "imageCheckedAt": "2026-11-28T18:24:10Z",
       "translations": {
         "ru": {
           "title": "«Окончательно трудный человек» Нигерии стал онлайн-мемом",
@@ -261,7 +456,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T10:30:19Z",
+      "imageCheckedAt": "2026-11-28T18:24:10Z",
       "translations": {
         "ru": {
           "title": "«Продавец ядов» Кеннет Лоу извинился перед семьями своих жертв",
@@ -303,7 +498,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T10:30:19Z",
+      "imageCheckedAt": "2026-11-28T18:24:10Z",
       "translations": {
         "ru": {
           "title": "Индийская королева Тамаша, фанаты которой заплатили за шоу, которого никогда не было",
@@ -335,43 +530,6 @@
     {
       "source": "bbc",
       "publisher": "BBC News",
-      "title": "A clinic is reassessing people with ADHD and autism diagnoses - but critics fear it could deepen stigma",
-      "url": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-28T00:05:17Z",
-      "summary": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6add/live/9161e4a0-e9aa-11f1-859a-37130cd3a1d7.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T10:30:19Z",
-      "translations": {
-        "ru": {
-          "title": "Клиника переоценивает людей с СДВГ и аутизмом, но критики опасаются, что это может усугубить стигму.",
-          "summary": "Хотя многие люди находят диагноз СДВГ или аутизм, финансируемая правительством клиника в Швеции переоценивает людей, которые считают, что он не отражает их.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Une clinique réévalue les personnes atteintes de TDAH et de diagnostics d'autisme - mais les critiques craignent qu'elle n'aggrave la stigmatisation",
-          "summary": "Bien que de nombreuses personnes trouvent un diagnostic de TDAH ou d'autisme affirmant, une clinique financée par le gouvernement en Suède réévalue les personnes qui estiment qu'elle ne les reflète pas.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Una clínica está revaluando a las personas con TDAH y diagnósticos de autismo - pero los críticos temen que podría profundizar el estigma",
-          "summary": "Mientras que muchas personas encuentran un diagnóstico para el TDAH o autismo afirmando, una clínica financiada por el gobierno en Suecia está reevaluando a las personas que sienten que no las refleja.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "一个诊所正在重新评估患有自闭症(ADHD)和自闭症(自闭症)的患者,",
-          "summary": "虽然许多人发现ADHD或自闭症被诊断为确诊,但瑞典政府资助的诊所却在重新评估那些觉得不反映这些症状的人。",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
       "title": "Behind China's spectacular rise, voices who defied it say they are being drowned out",
       "url": "https://www.bbc.co.uk/news/articles/cme3d4y094x7o?at_medium=RSS&at_campaign=rss",
       "published": "2026-11-27T23:02:35Z",
@@ -382,7 +540,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T10:30:19Z",
+      "imageCheckedAt": "2026-11-28T18:24:10Z",
       "translations": {
         "ru": {
           "title": "За впечатляющим подъемом Китая голоса, которые бросили ему вызов, говорят, что их заглушают.",
@@ -424,7 +582,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T10:30:19Z",
+      "imageCheckedAt": "2026-11-28T18:24:10Z",
       "translations": {
         "ru": {
           "title": "Премьер-министр Испании и его соперники сплотили сторонников в финальном туре голосования",
@@ -508,7 +666,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T10:30:19Z",
+      "imageCheckedAt": "2026-11-28T18:24:10Z",
       "translations": {
         "ru": {
           "title": "Мы не могли так легко сдаться: Марширующие группы пытаются покрыть расходы после парада в честь Дня благодарения",
@@ -550,7 +708,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T10:30:19Z",
+      "imageCheckedAt": "2026-11-28T18:24:10Z",
       "translations": {
         "ru": {
           "title": "Утомленный войной, но без признаков отступления, Киеву грозит еще одна карательная зима",
@@ -592,7 +750,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T10:30:19Z",
+      "imageCheckedAt": "2026-11-28T18:24:10Z",
       "translations": {
         "ru": {
           "title": "США слишком сосредоточены на Ближнем Востоке и недостаточно сильно подталкивают Россию, говорит Зеленский",
@@ -634,7 +792,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T10:30:19Z",
+      "imageCheckedAt": "2026-11-28T18:24:10Z",
       "translations": {
         "ru": {
           "title": "Лидер кенийского культа Судного дня осужден за 123 смерти",
@@ -676,7 +834,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T10:30:19Z",
+      "imageCheckedAt": "2026-11-28T18:24:10Z",
       "translations": {
         "ru": {
           "title": "Верховный суд Канады в значительной степени поддерживает запрет Квебека на религиозные символы для государственных служащих.",
@@ -718,7 +876,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T10:30:19Z",
+      "imageCheckedAt": "2026-11-28T18:24:10Z",
       "translations": {
         "ru": {
           "title": "Сильные штормы на День благодарения оставляют дороги затопленными, а деревья упали",
@@ -1175,7 +1333,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T10:30:19Z",
+      "imageCheckedAt": "2026-11-28T18:24:10Z",
       "translations": {
         "ru": {
           "title": "Миллионы жен в Южной Азии не защищены от изнасилования в браке",
@@ -1301,7 +1459,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T10:30:19Z",
+      "imageCheckedAt": "2026-11-28T18:24:10Z",
       "translations": {
         "ru": {
           "title": "«Это невозможно»: Молодежь Испании в жилье накануне воскресных выборов",
@@ -1721,7 +1879,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T10:30:19Z",
+      "imageCheckedAt": "2026-11-28T18:24:10Z",
       "translations": {
         "ru": {
           "title": "Зеленский задает вопросы о «странной дружбе» Трампа и Путина в интервью BBC",
@@ -1842,7 +2000,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T10:30:19Z",
+      "imageCheckedAt": "2026-11-28T18:24:10Z",
       "translations": {
         "ru": {
           "title": "Крыши оторваны и улицы под водой из-за суровой погоды в США",
@@ -2789,7 +2947,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T10:30:19Z",
+      "imageCheckedAt": "2026-11-28T18:24:10Z",
       "translations": {
         "ru": {
           "title": "Би-би-си столкнулась с немцем, подозреваемым в снабжении банд мигрантов небольшими лодками",
@@ -4698,7 +4856,7 @@
       "flagCode": "",
       "imageCredit": "World Trade Organization",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T10:30:19Z"
+      "imageCheckedAt": "2026-11-28T18:24:10Z"
     },
     {
       "source": "bbc",
@@ -5845,7 +6003,7 @@
       "flagCode": "",
       "imageCredit": "World Trade Organization",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T10:30:19Z",
+      "imageCheckedAt": "2026-11-28T18:24:10Z",
       "translations": {
         "ru": {
           "title": "Бразилия просит комиссию по спорам о дополнительных пошлинах, введенных Соединенными Штатами",
@@ -6585,8 +6743,7 @@
       "locationLabel": "World Trade Organization",
       "flagCode": "",
       "imageCredit": "World Trade Organization",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T10:30:19Z"
+      "imageType": "publisher-selected page image"
     },
     {
       "source": "wto",
@@ -6601,7 +6758,6 @@
       "flagCode": "",
       "imageCredit": "World Trade Organization",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T10:30:19Z",
       "translations": {
         "ru": {
           "title": "Меры по содействию торговле помогают компенсировать рост новых торговых ограничений G20",
@@ -7184,62 +7340,10 @@
       "flagCode": "",
       "imageCredit": "",
       "imageType": ""
-    },
-    {
-      "source": "un",
-      "publisher": "UN News",
-      "title": "COP31: The push to protect warming oceans reaches the negotiating table",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168824",
-      "published": "2026-11-17T12:00:00Z",
-      "summary": "From identifying marine life with a cup of seawater to drawing on Indigenous knowledge to prevent wildfires, scientists and communities showcased both cutting-edge and time-tested ways to protect nature at COP31 on Tuesday. Yet turning innovation into actio...",
-      "image": "",
-      "category": "news",
-      "locationLabel": "UN News",
-      "flagCode": "",
-      "imageCredit": "",
-      "imageType": ""
-    },
-    {
-      "source": "un",
-      "publisher": "UN News",
-      "title": "Haiti: ‘Atrocious abuses’ continue as UN warns anti-gang operations must priortise civilian protection",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168823",
-      "published": "2026-11-17T12:00:00Z",
-      "summary": "The UN human rights office, OHCHR has urged greater protection for civilians in Haiti amid ongoing “atrocious abuses” committed by gangs and intensified security operations.",
-      "image": "",
-      "category": "news",
-      "locationLabel": "UN News",
-      "flagCode": "",
-      "imageCredit": "",
-      "imageType": ""
-    },
-    {
-      "source": "who",
-      "publisher": "World Health Organization",
-      "title": "Governments make over 230 new pledges to prevent violence against children",
-      "url": "https://www.who.int/news/item/17-11-2026-governments-make-over-230-new-pledges-to-prevent-violence-against-children",
-      "published": "2026-11-17T00:00:00Z",
-      "summary": "WHO reported more than 230 new government commitments ahead of the global conference on ending violence against children in Manila.",
-      "category": "health",
-      "image": "",
-      "flagCode": "",
-      "locationLabel": "Manila, Philippines"
-    },
-    {
-      "source": "worldbank",
-      "publisher": "World Bank",
-      "title": "World Bank Group Puts Jobs at the Center of Climate Investment at COP31",
-      "url": "https://www.worldbank.org/en/news/press-release/2026/11/17/world-bank-group-puts-jobs-at-the-center-of-climate-investment-at-cop31",
-      "published": "2026-11-17T00:00:00Z",
-      "summary": "At COP31 in Antalya, the World Bank Group highlighted climate finance and job creation projects.",
-      "category": "climate",
-      "image": "",
-      "flagCode": "",
-      "locationLabel": "Antalya, Türkiye"
     }
   ],
   "status": "partial",
-  "media_count": 141,
+  "media_count": 145,
   "sources": [
     "bbc",
     "ungeneva",
