@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T18:24:10Z",
+  "updated_at": "2026-11-28T23:52:12Z",
   "items": [
     {
       "source": "bbc",
@@ -14,7 +14,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T18:24:10Z",
+      "imageCheckedAt": "2026-11-28T23:52:12Z",
       "translations": {
         "ru": {
           "title": "Предложение Аргентины остановить бурение на Фолклендских островах отвергнуто",
@@ -56,7 +56,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T18:24:10Z",
+      "imageCheckedAt": "2026-11-28T23:52:12Z",
       "translations": {
         "ru": {
           "title": "Десятки убитых в Мьянме военных нанесли удары по месту проведения свадьбы и школе",
@@ -93,7 +93,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T18:24:10Z",
+      "imageCheckedAt": "2026-11-28T23:52:12Z",
       "translations": {
         "ru": {
           "title": "Клиника переоценивает людей с СДВГ и аутизмом, но критики опасаются, что это может усугубить стигму.",
@@ -130,7 +130,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T18:24:10Z",
+      "imageCheckedAt": "2026-11-28T23:52:12Z",
       "translations": {
         "ru": {
           "title": "Семь студентов погибли и почти 100 получили ранения в результате взрыва в Афганистане",
@@ -160,6 +160,90 @@
       }
     },
     {
+      "source": "un",
+      "publisher": "UN News",
+      "title": "Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Malvinas)",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168895",
+      "published": "2026-11-28T12:00:00Z",
+      "summary": "The International Tribunal for the Law of the Sea on Saturday rejected Argentina’s request to halt the Sea Lion oil project north of the Falkland Islands (Malvinas), saying the case could not be separated from the dispute over who owns the islands.",
+      "image": "",
+      "category": "news",
+      "locationLabel": "UN News",
+      "flagCode": "",
+      "imageCredit": "",
+      "imageType": "",
+      "imageCheckedAt": "2026-11-28T23:52:12Z",
+      "translations": {
+        "ru": {
+          "title": "Трибунал отклонил заявку Аргентины на прекращение бурения нефтяных скважин на Фолклендских островах (Мальвинас)",
+          "summary": "Международный трибунал по морскому праву отклонил просьбу Аргентины остановить нефтяной проект Sea Lion к северу от Фолклендских островов, заявив, что дело не может быть отделено от спора о том, кто владеет островами.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Le Tribunal rejette la soumission de l'Argentine visant à mettre fin au forage pétrolier au large des îles Falkland (Malvinas)",
+          "summary": "Le Tribunal international du droit de la mer a rejeté samedi la demande de l'Argentine visant à mettre fin au projet pétrolier Sea Lion au nord des îles Falkland (Malvinas), déclarant que l'affaire ne pouvait pas être séparée du différend concernant les propriétaires des îles.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Tribunal rechaza la propuesta de Argentina de detener la perforación de petróleo en las Islas Malvinas (Falkland Islands)",
+          "summary": "El Tribunal Internacional del Derecho del Mar rechazó el pedido de la Argentina de detener el proyecto petrolero Sea Lion al norte de las Islas Falkland (Malvinas), diciendo que el caso no podía separarse de la disputa sobre quién posee las islas.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "وترفض المحكمة طلب الأرجنتين وقف الحفر النفطي قبالة جزر فوكلاند )مالفيناس(",
+          "summary": "ورفضت المحكمة الدولية لقانون البحار يوم السبت طلب الأرجنتين وقف مشروع زيت الأسد البحري شمال جزر فوكلاند )مالفيناس(، قائلة إن القضية لا يمكن فصلها عن النزاع على من يملك الجزر.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "法庭拒绝阿根廷停止在福克兰群岛(马尔维纳斯)外钻取石油的企图",
+          "summary": "国际海洋法法庭星期六拒绝了阿根廷关于停止福克兰群岛(马尔维纳斯)以北的 \" 海狮 \" 石油项目的请求,说这个案件不能与谁拥有这些岛屿的争端分开。",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "un",
+      "publisher": "UN News",
+      "title": "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168881",
+      "published": "2026-11-28T12:00:00Z",
+      "summary": "Last week, endurance swimmer and ocean advocate Lewis Pugh completed a 15-kilometre swim across the Strait of Hormuz over three days to draw attention to the devastating environmental toll of this year’s conflict in the Middle East.",
+      "image": "",
+      "category": "news",
+      "locationLabel": "UN News",
+      "flagCode": "",
+      "imageCredit": "",
+      "imageType": "",
+      "imageCheckedAt": "2026-11-28T23:52:12Z",
+      "translations": {
+        "ru": {
+          "title": "Плавание в Ормузском проливе: Льюис Пью о пропущенных экологических потерях войны",
+          "summary": "На прошлой неделе пловец и защитник океана Льюис Пью завершил 15-километровое плавание через Ормузский пролив в течение трех дней, чтобы привлечь внимание к разрушительным экологическим последствиям конфликта этого года на Ближнем Востоке.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Natation dans le détroit d'Hormuz: Lewis Pugh sur la guerre",
+          "summary": "La semaine dernière, le nageur d'endurance et l'avocat de l'océan Lewis Pugh ont effectué une baignade de 15 kilomètres à travers le détroit d'Hormuz pendant trois jours pour attirer l'attention sur le bilan environnemental dévastateur du conflit de cette année au Moyen-Orient.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Nadando el Estrecho de Hormuz: Lewis Pugh en la guerra ha pasado por alto el peaje ambiental",
+          "summary": "La semana pasada, el nadador de resistencia y defensor del océano Lewis Pugh completó un baño de 15 kilómetros a través del Estrecho de Hormuz durante tres días para llamar la atención sobre el devastador peaje ambiental del conflicto de este año en Oriente Medio.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "Swiming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll",
+          "summary": "وفي الأسبوع الماضي، أنجز مسبح التحمل والمدافع عن المحيط لويس بوغ سباحة تبلغ مساحتها ١٥ كيلومترا عبر مضيق هورموز على مدى ثلاثة أيام لتوجيه الانتباه إلى الخسائر البيئية المدمرة الناجمة عن نزاع هذا العام في الشرق الأوسط.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "游泳霍尔木兹海峡:刘易斯·普格在战争中忽略的环境损失",
+          "summary": "上周,耐力游泳运动员和海洋倡导者刘易斯·普格(Lewis Pugh)在三天内完成了跨越霍尔木兹海峡的15公里的游泳,以引起人们注意今年中东冲突的破坏性环境损失。",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
       "source": "bbc",
       "publisher": "BBC News",
       "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
@@ -172,7 +256,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T18:24:10Z",
+      "imageCheckedAt": "2026-11-28T23:52:12Z",
       "translations": {
         "ru": {
           "title": "OpenAI обвинила Apple в краже коммерческой тайны",
@@ -209,7 +293,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T18:24:10Z",
+      "imageCheckedAt": "2026-11-28T23:52:12Z",
       "translations": {
         "ru": {
           "title": "Два сотрудника погибли в результате израильского удара по медицинской клинике в Газе, сообщает MSF",
@@ -246,7 +330,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T18:24:10Z",
+      "imageCheckedAt": "2026-11-28T23:52:12Z",
       "translations": {
         "ru": {
           "title": "Австралийский борец Бронсон Рид умер в возрасте 38 лет",
@@ -288,7 +372,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T18:24:10Z",
+      "imageCheckedAt": "2026-11-28T23:52:12Z",
       "translations": {
         "ru": {
           "title": "Восемь человек погибли при крушении перуанского военного вертолета",
@@ -330,7 +414,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T18:24:10Z",
+      "imageCheckedAt": "2026-11-28T23:52:12Z",
       "translations": {
         "ru": {
           "title": "Турецкие чиновники \"уничтожили\" прооппозиционный телеканал, сообщил владелец телеканала Би-би-си",
@@ -372,7 +456,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T18:24:10Z",
+      "imageCheckedAt": "2026-11-28T23:52:12Z",
       "translations": {
         "ru": {
           "title": "Два самолета American Airlines обрезали крылья перед взлетом в аэропорту Рейгана",
@@ -414,7 +498,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T18:24:10Z",
+      "imageCheckedAt": "2026-11-28T23:52:12Z",
       "translations": {
         "ru": {
           "title": "«Окончательно трудный человек» Нигерии стал онлайн-мемом",
@@ -456,7 +540,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T18:24:10Z",
+      "imageCheckedAt": "2026-11-28T23:52:12Z",
       "translations": {
         "ru": {
           "title": "«Продавец ядов» Кеннет Лоу извинился перед семьями своих жертв",
@@ -498,7 +582,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T18:24:10Z",
+      "imageCheckedAt": "2026-11-28T23:52:12Z",
       "translations": {
         "ru": {
           "title": "Индийская королева Тамаша, фанаты которой заплатили за шоу, которого никогда не было",
@@ -540,7 +624,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T18:24:10Z",
+      "imageCheckedAt": "2026-11-28T23:52:12Z",
       "translations": {
         "ru": {
           "title": "За впечатляющим подъемом Китая голоса, которые бросили ему вызов, говорят, что их заглушают.",
@@ -582,7 +666,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T18:24:10Z",
+      "imageCheckedAt": "2026-11-28T23:52:12Z",
       "translations": {
         "ru": {
           "title": "Премьер-министр Испании и его соперники сплотили сторонников в финальном туре голосования",
@@ -666,7 +750,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T18:24:10Z",
+      "imageCheckedAt": "2026-11-28T23:52:12Z",
       "translations": {
         "ru": {
           "title": "Мы не могли так легко сдаться: Марширующие группы пытаются покрыть расходы после парада в честь Дня благодарения",
@@ -708,7 +792,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T18:24:10Z",
+      "imageCheckedAt": "2026-11-28T23:52:12Z",
       "translations": {
         "ru": {
           "title": "Утомленный войной, но без признаков отступления, Киеву грозит еще одна карательная зима",
@@ -750,7 +834,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T18:24:10Z",
+      "imageCheckedAt": "2026-11-28T23:52:12Z",
       "translations": {
         "ru": {
           "title": "США слишком сосредоточены на Ближнем Востоке и недостаточно сильно подталкивают Россию, говорит Зеленский",
@@ -792,7 +876,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T18:24:10Z",
+      "imageCheckedAt": "2026-11-28T23:52:12Z",
       "translations": {
         "ru": {
           "title": "Лидер кенийского культа Судного дня осужден за 123 смерти",
@@ -834,7 +918,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T18:24:10Z",
+      "imageCheckedAt": "2026-11-28T23:52:12Z",
       "translations": {
         "ru": {
           "title": "Верховный суд Канады в значительной степени поддерживает запрет Квебека на религиозные символы для государственных служащих.",
@@ -876,7 +960,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T18:24:10Z",
+      "imageCheckedAt": "2026-11-28T23:52:12Z",
       "translations": {
         "ru": {
           "title": "Сильные штормы на День благодарения оставляют дороги затопленными, а деревья упали",
@@ -992,6 +1076,80 @@
     {
       "source": "un",
       "publisher": "UN News",
+      "title": "Measles deaths hit historic low, but US, Mexico and Bolivia lose elimination status",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168894",
+      "published": "2026-11-27T12:00:00Z",
+      "summary": "Measles deaths have fallen to a historic low, but the virus is regaining a foothold in countries that had beaten it, with Bolivia, Mexico and the United States losing their measles elimination status this month, the World Health Organization (WHO) said on F...",
+      "image": "",
+      "category": "news",
+      "locationLabel": "UN News",
+      "flagCode": "",
+      "imageCredit": "",
+      "imageType": "",
+      "imageCheckedAt": "2026-11-28T23:52:12Z",
+      "translations": {
+        "ru": {
+          "title": "Смертность от кори достигла исторического минимума, но США, Мексика и Боливия теряют статус элиминации.",
+          "summary": "Смертность от кори упала до исторического минимума, но вирус восстанавливается в странах, которые его победили, а Боливия, Мексика и Соединенные Штаты теряют статус элиминации кори в этом месяце, заявила Всемирная организация здравоохранения (ВОЗ).",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Les décès de rougeole ont atteint un niveau historique peu élevé, mais les États-Unis, le Mexique et la Bolivie perdent leur statut d'élimination.",
+          "summary": "Les décès de rougeole sont tombés à un bas historique, mais le virus retrouve un pied dans les pays qui l'avaient battu, avec la Bolivie, le Mexique et les États-Unis perdant leur statut d'élimination de la rougeole ce mois-ci, a déclaré l'Organisation Mondiale de la Santé (OMS) sur...",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Las muertes de sarampión han llegado a un nivel histórico bajo, pero EE.UU., México y Bolivia pierden su condición de eliminación",
+          "summary": "Las muertes de sarampión han caído a un bajo nivel histórico, pero el virus está recuperando una posición en los países que la habían golpeado, con Bolivia, México y los Estados Unidos perdiendo su estado de eliminación del sarampión este mes, la Organización Mundial de la Salud (OMS) dijo en F...",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "فقد انخفضت الوفيات الناجمة عن الحصبة انخفاضاً تاريخياً، لكن الولايات المتحدة والمكسيك وبوليفيا تفقد وضع القضاء عليها",
+          "summary": "لقد هبطت وفيات الحصبة إلى انخفاض تاريخي، ولكن الفيروس يستعيد حوط قدم في البلدان التي ضربته، حيث فقدت بوليفيا والمكسيك والولايات المتحدة مركزها في القضاء على الحصبة هذا الشهر، وهي منظمة الصحة العالمية التي قالت في ف.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "但美国、墨西哥和玻利维亚却失去消灭状态。",
+          "summary": "麻疹死亡率已降至历史最低水平,但病毒正在战胜它的国家中重新站起脚来,玻利维亚、墨西哥和美国本月失去了消灭麻疹的状态,世界卫生组织(世卫组织)在F上说.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "un",
+      "publisher": "UN News",
+      "title": "World News in Brief: UN chief condemns Kuwait drone attacks, hunger hotspots, Kordofan displacement, Albanese denied Costa Rica entry",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168893",
+      "published": "2026-11-27T12:00:00Z",
+      "summary": "UN Secretary-General António Guterres has condemned a drone attack on Kuwait on Thursday that killed two Italian nationals and injured a Kuwaiti and a Pakistani national.",
+      "image": "",
+      "category": "news",
+      "locationLabel": "UN News",
+      "flagCode": "",
+      "imageCredit": "",
+      "imageType": "",
+      "imageCheckedAt": "2026-11-28T23:52:12Z",
+      "translations": {
+        "ru": {
+          "title": "World News in Brief: глава ООН осуждает атаки беспилотников в Кувейте, очаги голода, перемещение Кордофана, албанцы отказали Коста-Рике во въезде",
+          "summary": "Генеральный секретарь ООН Антониу Гутерриш осудил нападение беспилотника на Кувейт в четверг, в результате которого погибли два гражданина Италии и пострадали гражданин Кувейта и Пакистана.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "World News in Brief: Le chef de l'ONU condamne les attaques de drones koweïtiens, les points chauds de la faim, le déplacement de Kordofan, Albanese refusé l'entrée au Costa Rica",
+          "summary": "Le Secrétaire général de l'ONU António Guterres a condamné jeudi une attaque de drone contre le Koweït qui a tué deux ressortissants italiens et blessé un Koweïtien et un Pakistanais.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "《世界新闻简报》:联合国首席谴责科威特无人机袭击、饥饿热点、科尔多凡流离失所、阿尔巴尼塞拒绝哥斯达黎加入境。",
+          "summary": "联合国秘书长安东尼奥·古特雷斯(António Guterres)谴责星期四对科威特发动的无人机袭击,",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "un",
+      "publisher": "UN News",
       "title": "16 Days of Activism: UNHCR warns over deep funding cuts to vital protection work",
       "url": "https://news.un.org/feed/view/en/story/2026/11/1168888",
       "published": "2026-11-27T12:00:00Z",
@@ -1002,7 +1160,7 @@
       "flagCode": "",
       "imageCredit": "",
       "imageType": "",
-      "imageCheckedAt": "2026-11-27T19:39:37Z",
+      "imageCheckedAt": "2026-11-28T23:52:12Z",
       "translations": {
         "ru": {
           "title": "16 дней активизма: УВКБ ООН предупреждает о значительном сокращении финансирования жизненно важных работ по защите",
@@ -1044,7 +1202,7 @@
       "flagCode": "",
       "imageCredit": "",
       "imageType": "",
-      "imageCheckedAt": "2026-11-27T19:39:37Z",
+      "imageCheckedAt": "2026-11-28T23:52:12Z",
       "translations": {
         "ru": {
           "title": "Помещение выживших в центр служб по борьбе с гендерным насилием",
@@ -1333,7 +1491,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T18:24:10Z",
+      "imageCheckedAt": "2026-11-28T23:52:12Z",
       "translations": {
         "ru": {
           "title": "Миллионы жен в Южной Азии не защищены от изнасилования в браке",
@@ -1459,7 +1617,6 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T18:24:10Z",
       "translations": {
         "ru": {
           "title": "«Это невозможно»: Молодежь Испании в жилье накануне воскресных выборов",
@@ -1879,7 +2036,6 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T18:24:10Z",
       "translations": {
         "ru": {
           "title": "Зеленский задает вопросы о «странной дружбе» Трампа и Путина в интервью BBC",
@@ -2000,7 +2156,6 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T18:24:10Z",
       "translations": {
         "ru": {
           "title": "Крыши оторваны и улицы под водой из-за суровой погоды в США",
@@ -2947,7 +3102,6 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T18:24:10Z",
       "translations": {
         "ru": {
           "title": "Би-би-си столкнулась с немцем, подозреваемым в снабжении банд мигрантов небольшими лодками",
@@ -4855,8 +5009,7 @@
       "locationLabel": "World Trade Organization",
       "flagCode": "",
       "imageCredit": "World Trade Organization",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T18:24:10Z"
+      "imageType": "publisher-selected page image"
     },
     {
       "source": "bbc",
@@ -6003,7 +6156,6 @@
       "flagCode": "",
       "imageCredit": "World Trade Organization",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T18:24:10Z",
       "translations": {
         "ru": {
           "title": "Бразилия просит комиссию по спорам о дополнительных пошлинах, введенных Соединенными Штатами",
@@ -7284,67 +7436,12 @@
       "flagCode": "",
       "imageCredit": "",
       "imageType": ""
-    },
-    {
-      "source": "un",
-      "publisher": "UN News",
-      "title": "Dozens more children killed in Yemen amid escalating hostilities",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168830",
-      "published": "2026-11-18T12:00:00Z",
-      "summary": "The UN child rights agency, UNICEF, on Wednesday called for warring parties in Yemen to protect children as renewed conflict between Houthi rebels and Government forces approaches the three-month mark.",
-      "image": "",
-      "category": "news",
-      "locationLabel": "UN News",
-      "flagCode": "",
-      "imageCredit": "",
-      "imageType": ""
-    },
-    {
-      "source": "wto",
-      "publisher": "World Trade Organization",
-      "title": "Trade Policy Review: Peru",
-      "url": "https://www.wto.org/english/tratop_e/tpr_e/tpr_per_18nov26_e.htm",
-      "published": "2026-11-18T00:00:00Z",
-      "summary": "The sixth review of the trade policies and practices of Peru takes place on 18 and 20 November 2026. The basis for the review is a report by the WTO Secretariat and a report by the Government of Peru.",
-      "image": "",
-      "category": "news",
-      "locationLabel": "World Trade Organization",
-      "flagCode": "",
-      "imageCredit": "",
-      "imageType": ""
-    },
-    {
-      "source": "un",
-      "publisher": "UN News",
-      "title": "Ukraine: Civilian casualties in 2026 already far exceed previous years’ tolls",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168828",
-      "published": "2026-11-17T12:00:00Z",
-      "summary": "This year has seen dramatically higher civilian casualties in Ukraine than any other year since the full-scale invasion of the eastern European country by Russia in February 2022, the UN Human Rights Monitoring Mission in Ukraine (HRMMU) said on Tuesday.",
-      "image": "",
-      "category": "news",
-      "locationLabel": "UN News",
-      "flagCode": "",
-      "imageCredit": "",
-      "imageType": ""
-    },
-    {
-      "source": "un",
-      "publisher": "UN News",
-      "title": "World News in Brief: Ebola cases double in DR Congo, chemical exposure starts before birth, Türk concern over EU-Rwanda transfer plan",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168827",
-      "published": "2026-11-17T12:00:00Z",
-      "summary": "The Ebola outbreak in the Democratic Republic of the Congo (DRC) has more than doubled in three months, with more than 11,000 cases and 5,400 deaths now reported in 67 health zones across eight provinces, the head of the World Health Organization (WHO) said...",
-      "image": "",
-      "category": "news",
-      "locationLabel": "UN News",
-      "flagCode": "",
-      "imageCredit": "",
-      "imageType": ""
     }
   ],
   "status": "partial",
   "media_count": 145,
   "sources": [
+    "un",
     "bbc",
     "ungeneva",
     "geneva_meetings",
