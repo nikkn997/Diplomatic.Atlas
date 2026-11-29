@@ -1,6 +1,132 @@
 {
-  "updated_at": "2026-11-29T04:48:15Z",
+  "updated_at": "2026-11-29T13:50:30Z",
   "items": [
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Israeli leadership rivals seek to 'bridge substantial differences' in talks",
+      "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-29T12:51:56Z",
+      "summary": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot have met after the former proposed a unity government.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-29T13:50:30Z",
+      "translations": {
+        "ru": {
+          "title": "Соперники израильского руководства стремятся «преодолеть существенные разногласия»",
+          "summary": "Премьер-министр Биньямин Нетаньяху и Гади Айзенкот встретились после того, как бывший предложил правительство единства.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Les rivaux des dirigeants israéliens cherchent à « réduire les différences substantielles » dans les pourparlers",
+          "summary": "Le Premier ministre gardien Benjamin Netanyahu et Gadi Eisenkot se sont rencontrés après que l'ancien eut proposé un gouvernement d'unité.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Los rivales de liderazgo israelíes buscan 'cortar diferencias sustanciales' en las conversaciones",
+          "summary": "El Primer Ministro de Carrera, Benjamin Netanyahu y Gadi Eisenkot, se han reunido después de que el anterior propuso un gobierno de unidad.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "منافسو القيادة الإسرائيليون يسعون إلى إحداث خلافات كبيرة في المحادثات",
+          "summary": "والتقى رئيس الوزراء بنجامين نتنياهو وغادي ايزنكوت بعد اقتراح حكومة وحدة.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "以色列领导层的对手试图在会谈中\"弥合实质性分歧\".",
+          "summary": "看守人总理本雅明·内塔尼亚胡和加迪·艾森科特在前者提议成立统一政府后相会.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Why Spain's election is so important",
+      "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-29T08:41:47Z",
+      "summary": "Millions of Spaniards are heading to the polls in an election that could see the far-right return to power.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/502e/live/8af2aa00-ebd0-11f1-99b6-a35a62fa4264.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-29T13:50:30Z",
+      "translations": {
+        "ru": {
+          "title": "Почему выборы в Испании так важны",
+          "summary": "Миллионы испанцев идут на выборы, на которых ультраправые могут вернуться к власти.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Pourquoi l'élection de l'Espagne est si importante",
+          "summary": "Des millions d'Espagnols se dirigent vers les bureaux de vote lors d'élections qui pourraient voir l'extrême droite revenir au pouvoir.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Por qué la elección de España es tan importante",
+          "summary": "Millones de españoles se dirigen a las urnas en una elección que podría ver el regreso de extrema derecha al poder.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "لماذا انتخاب اسبانيا مهم جدا",
+          "summary": "الملايين من الاسبانيين يتجهون الى الاقتراعات في الانتخابات التي يمكن ان ترى عودة اليمين الى السلطة",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "为什么西班牙的选举如此重要?",
+          "summary": "数百万西班牙人正在参加选举,选举可以看到极右派重新掌权。",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Spaniards vote in general election with PM Sanchez in tight race",
+      "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-29T08:04:28Z",
+      "summary": "The prime minister called a snap election after MPs rejected planned changes to the country's housing laws.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/23db/live/6b57bb80-ebd1-11f1-b921-a7cc20e8a9fa.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-29T13:50:30Z",
+      "translations": {
+        "ru": {
+          "title": "Испанцы голосуют на всеобщих выборах с премьер-министром Санчесом в жесткой гонке",
+          "summary": "Премьер-министр назначил досрочные выборы после того, как депутаты отклонили запланированные изменения в жилищном законодательстве страны.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Les Espagnols votent aux élections générales avec le PM Sanchez en course serrée",
+          "summary": "Le premier ministre a déclenché une élection rapide après que les députés ont rejeté les modifications prévues aux lois du pays sur le logement.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Los españoles votan en las elecciones generales con PM Sánchez en carrera",
+          "summary": "El primer ministro llamó a una elección rápida después de que los parlamentarios rechazaran los cambios previstos en las leyes de vivienda del país.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "صوت الإسبان في الانتخابات العامة مع الرئيس سانشيز في سباق ضيق",
+          "summary": "رئيس الوزراء دعا إلى إجراء انتخابات سريعة بعد رفض أعضاء البرلمان التغييرات المخططة لقوانين الإسكان في البلاد.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "西班牙人在大选中投票 与PM桑切斯在紧张的比赛",
+          "summary": "总理在议员们拒绝计划修改国家住房法后,",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
     {
       "source": "bbc",
       "publisher": "BBC News",
@@ -56,7 +182,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T04:48:15Z",
+      "imageCheckedAt": "2026-11-29T13:50:30Z",
       "translations": {
         "ru": {
           "title": "Google приостановила «незаконное строительство» бельгийского центра обработки данных",
@@ -98,7 +224,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T04:48:15Z",
+      "imageCheckedAt": "2026-11-29T13:50:30Z",
       "translations": {
         "ru": {
           "title": "Оппозиция Тайваня отбивается от пекинского критика, чтобы удержать мэрию Тайбэя",
@@ -130,6 +256,48 @@
     {
       "source": "bbc",
       "publisher": "BBC News",
+      "title": "Can Kenya's rising political star turn popularity into a presidential bid?",
+      "url": "https://www.bbc.co.uk/news/articles/cj20v5wg3ezno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-29T00:58:01Z",
+      "summary": "The 44-year-old politician has gained a youthful following for his fierce criticism of President William Ruto.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b1fa/live/175f2800-cd3c-11f1-935f-b9c228680c6f.png",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-29T13:50:30Z",
+      "translations": {
+        "ru": {
+          "title": "Может ли растущая политическая звезда Кении превратить популярность в президентскую заявку?",
+          "summary": "44-летний политик получил молодое признание за свою яростную критику президента Уильяма Руто.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "L'étoile politique montante du Kenya peut-elle transformer la popularité en candidature présidentielle ?",
+          "summary": "Le politicien de 44 ans a gagné une jeunesse suite à sa critique féroce du président William Ruto.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "¿Puede la creciente estrella política de Kenia convertir popularidad en una puja presidencial?",
+          "summary": "El político de 44 años ha ganado un seguimiento juvenil por su feroz crítica al presidente William Ruto.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "هل يمكن لنجمة كينيا السياسية المتزايدة أن تحول شعبيتها إلى عرض رئاسي؟",
+          "summary": "لقد اكتسب السياسي البالغ من العمر 44 عاماً شاباً بعد انتقاده الخبيث للرئيس ويليام روتو.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "肯亚崛起的政治明星能否将受人欢迎变成总统竞选?",
+          "summary": "44岁的政治家因为对总统威廉·鲁托的激烈批评而获得青春追随.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
       "title": "Watch: Flight aborts landing at LAX due to earthquake",
       "url": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
       "published": "2026-11-29T00:15:37Z",
@@ -140,7 +308,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T04:48:15Z",
+      "imageCheckedAt": "2026-11-29T13:50:30Z",
       "translations": {
         "ru": {
           "title": "Полет прервал посадку в Лос-Анджелесе из-за землетрясения",
@@ -172,6 +340,48 @@
     {
       "source": "bbc",
       "publisher": "BBC News",
+      "title": "Reform or tearing up a promise? The row over the Irish 'triple lock' explained",
+      "url": "https://www.bbc.co.uk/news/articles/cw8dvel21em8o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-29T00:01:11Z",
+      "summary": "Plans to change the triple lock have become some of the most controversial government proposals in recent times.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/75d5/live/5747d2b0-ea64-11f1-ad88-915444d789fa.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-29T13:50:30Z",
+      "translations": {
+        "ru": {
+          "title": "Реформировать или нарушить обещание? Спор вокруг ирландского \"тройного замка\" объяснили",
+          "summary": "Планы по изменению тройного замка стали одними из самых спорных предложений правительства в последнее время.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Réformer ou déchirer une promesse ? La rangée au-dessus de l'\"écluse triple\" irlandaise a expliqué",
+          "summary": "Les plans visant à changer le triple verrou sont devenus quelques-unes des propositions gouvernementales les plus controversées ces derniers temps.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "¿Reformar o romper una promesa? La fila sobre el 'triple lock' irlandés explicó",
+          "summary": "Los planes para cambiar el triple bloqueo se han convertido en algunas de las propuestas gubernamentales más controvertidas en los últimos tiempos.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "إصلاح أو تمزق الوعد؟ الصف على القفل الإيرلندي شرح",
+          "summary": "وقد أصبحت خطط تغيير القفل الثلاثي من أكثر المقترحات الحكومية إثارة للجدل في الآونة الأخيرة.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "改革还是撕毁承诺? 爱尔兰\"三锁\"的一行解释",
+          "summary": "改变\"三锁\"的计划成为了近代以来最有争议的政府提案.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
       "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
       "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
       "published": "2026-11-28T23:14:55Z",
@@ -182,7 +392,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T04:48:15Z",
+      "imageCheckedAt": "2026-11-29T13:50:30Z",
       "translations": {
         "ru": {
           "title": "Они просто продолжали убивать: Суд по делу об убийстве экс-президента возобновит воспоминания о войне с наркотиками",
@@ -224,7 +434,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T04:48:15Z",
+      "imageCheckedAt": "2026-11-29T13:50:30Z",
       "translations": {
         "ru": {
           "title": "Коста-Рика запретила Специальному докладчику ООН въезжать в страну для получения награды",
@@ -261,7 +471,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T04:48:15Z",
+      "imageCheckedAt": "2026-11-29T13:50:30Z",
       "translations": {
         "ru": {
           "title": "Парад в честь Дня благодарения Мэйси возвращается на 100-й год после исторической отсрочки",
@@ -303,7 +513,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T04:48:15Z",
+      "imageCheckedAt": "2026-11-29T13:50:30Z",
       "translations": {
         "ru": {
           "title": "Предложение Аргентины остановить бурение на Фолклендских островах отвергнуто",
@@ -345,7 +555,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T04:48:15Z",
+      "imageCheckedAt": "2026-11-29T13:50:30Z",
       "translations": {
         "ru": {
           "title": "Десятки убитых в Мьянме военных нанесли удары по месту проведения свадьбы и школе",
@@ -382,7 +592,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T04:48:15Z",
+      "imageCheckedAt": "2026-11-29T13:50:30Z",
       "translations": {
         "ru": {
           "title": "Клиника переоценивает людей с СДВГ и аутизмом, но критики опасаются, что это может усугубить стигму.",
@@ -419,7 +629,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T04:48:15Z",
+      "imageCheckedAt": "2026-11-29T13:50:30Z",
       "translations": {
         "ru": {
           "title": "Семь студентов погибли и почти 100 получили ранения в результате взрыва в Афганистане",
@@ -545,7 +755,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T04:48:15Z",
+      "imageCheckedAt": "2026-11-29T13:50:30Z",
       "translations": {
         "ru": {
           "title": "OpenAI обвинила Apple в краже коммерческой тайны",
@@ -582,7 +792,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T04:48:15Z",
+      "imageCheckedAt": "2026-11-29T13:50:30Z",
       "translations": {
         "ru": {
           "title": "Два сотрудника погибли в результате израильского удара по медицинской клинике в Газе, сообщает MSF",
@@ -619,7 +829,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T04:48:15Z",
+      "imageCheckedAt": "2026-11-29T13:50:30Z",
       "translations": {
         "ru": {
           "title": "Австралийский борец Бронсон Рид умер в возрасте 38 лет",
@@ -787,7 +997,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T04:48:15Z",
+      "imageCheckedAt": "2026-11-29T13:50:30Z",
       "translations": {
         "ru": {
           "title": "«Окончательно трудный человек» Нигерии стал онлайн-мемом",
@@ -871,7 +1081,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T04:48:15Z",
+      "imageCheckedAt": "2026-11-29T13:50:30Z",
       "translations": {
         "ru": {
           "title": "Индийская королева Тамаша, фанаты которой заплатили за шоу, которого никогда не было",
@@ -1249,7 +1459,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T04:48:15Z",
+      "imageCheckedAt": "2026-11-29T13:50:30Z",
       "translations": {
         "ru": {
           "title": "Сильные штормы на День благодарения оставляют дороги затопленными, а деревья упали",
@@ -5301,7 +5511,8 @@
       "locationLabel": "World Trade Organization",
       "flagCode": "",
       "imageCredit": "World Trade Organization",
-      "imageType": "publisher-selected page image"
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-29T13:50:30Z"
     },
     {
       "source": "bbc",
@@ -6448,6 +6659,7 @@
       "flagCode": "",
       "imageCredit": "World Trade Organization",
       "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-29T13:50:30Z",
       "translations": {
         "ru": {
           "title": "Бразилия просит комиссию по спорам о дополнительных пошлинах, введенных Соединенными Штатами",
@@ -7187,7 +7399,8 @@
       "locationLabel": "World Trade Organization",
       "flagCode": "",
       "imageCredit": "World Trade Organization",
-      "imageType": "publisher-selected page image"
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-29T13:50:30Z"
     },
     {
       "source": "wto",
@@ -7202,6 +7415,7 @@
       "flagCode": "",
       "imageCredit": "World Trade Organization",
       "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-29T13:50:30Z",
       "translations": {
         "ru": {
           "title": "Меры по содействию торговле помогают компенсировать рост новых торговых ограничений G20",
@@ -7243,6 +7457,7 @@
       "flagCode": "",
       "imageCredit": "World Trade Organization",
       "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-29T13:50:30Z",
       "translations": {
         "ru": {
           "title": "ЕС начинает расследование в отношении некоторых композитных материалов",
@@ -7284,6 +7499,7 @@
       "flagCode": "",
       "imageCredit": "World Trade Organization",
       "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-29T13:50:30Z",
       "translations": {
         "ru": {
           "title": "Совещание группы по сельскому хозяйству взвешивает тенденции в мировой торговле продуктами питания",
@@ -7405,7 +7621,8 @@
       "category": "climate",
       "image": "",
       "flagCode": "",
-      "locationLabel": "Antalya, Türkiye"
+      "locationLabel": "Antalya, Türkiye",
+      "imageCheckedAt": "2026-11-29T13:50:30Z"
     },
     {
       "source": "un",
@@ -7560,82 +7777,11 @@
       "flagCode": "",
       "imageCredit": "",
       "imageType": ""
-    },
-    {
-      "source": "un",
-      "publisher": "UN News",
-      "title": "Battle to control GPS and radio signals raises civilian safety concerns",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168843",
-      "published": "2026-11-19T12:00:00Z",
-      "summary": "From aid convoys in conflict zones to passenger jets and cargo ships far out at sea, safe journeys depend on GPS, satellite navigation and old-fashioned radio transmissions. But these signals are increasingly being blocked or faked – and civilians are payin...",
-      "image": "",
-      "category": "news",
-      "locationLabel": "UN News",
-      "flagCode": "",
-      "imageCredit": "",
-      "imageType": ""
-    },
-    {
-      "source": "un",
-      "publisher": "UN News",
-      "title": "Peacekeeping: With 500 paternity and child support claims unresolved, UN scales up accountability",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168842",
-      "published": "2026-11-19T12:00:00Z",
-      "summary": "The UN is adding new accountability measures to better support children fathered by peacekeepers, the Under-Secretary-General for Management Strategy, Policy and Compliance, Catherine Pollard, announced Thursday.",
-      "image": "",
-      "category": "news",
-      "locationLabel": "UN News",
-      "flagCode": "",
-      "imageCredit": "",
-      "imageType": ""
-    },
-    {
-      "source": "un",
-      "publisher": "UN News",
-      "title": "‘Losing the battle’: AI hands predators new ways to target children",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168841",
-      "published": "2026-11-19T12:00:00Z",
-      "summary": "Artificial intelligence (AI) is handing predators and criminal groups new ways to groom, extort and exploit children, while efforts to protect them are failing to keep pace, senior UN officials warned on Thursday.",
-      "image": "",
-      "category": "news",
-      "locationLabel": "UN News",
-      "flagCode": "",
-      "imageCredit": "",
-      "imageType": ""
-    },
-    {
-      "source": "un",
-      "publisher": "UN News",
-      "title": "COP31: Ambition goes missing as fossil fuel language drops from draft deal",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168839",
-      "published": "2026-11-19T12:00:00Z",
-      "summary": "A cat named Ambition went missing again at COP31 on Thursday. While activists delivered the message with humour, it reflected a serious concern: explicit references to moving away from fossil fuels had disappeared from the latest draft climate agreement. On...",
-      "image": "",
-      "category": "news",
-      "locationLabel": "UN News",
-      "flagCode": "",
-      "imageCredit": "",
-      "imageType": ""
-    },
-    {
-      "source": "un",
-      "publisher": "UN News",
-      "title": "No government approval needed to form or join a group, UN rights committee says",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168837",
-      "published": "2026-11-19T12:00:00Z",
-      "summary": "People do not need their government’s permission to form or join an association, the UN Human Rights Committee said on Thursday, issuing new guidance as civic space shrinks around the world.",
-      "image": "",
-      "category": "news",
-      "locationLabel": "UN News",
-      "flagCode": "",
-      "imageCredit": "",
-      "imageType": ""
     }
   ],
   "status": "partial",
-  "media_count": 152,
+  "media_count": 157,
   "sources": [
-    "un",
     "bbc",
     "ungeneva",
     "geneva_meetings",
