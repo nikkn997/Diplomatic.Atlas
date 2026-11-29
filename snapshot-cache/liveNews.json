@@ -1,20 +1,146 @@
 {
-  "updated_at": "2026-11-29T13:50:30Z",
+  "updated_at": "2026-11-29T21:29:30Z",
   "items": [
     {
       "source": "bbc",
       "publisher": "BBC News",
-      "title": "Israeli leadership rivals seek to 'bridge substantial differences' in talks",
+      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+      "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-29T21:25:49Z",
+      "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/383d/live/c25c24c0-ec30-11f1-8af5-9744093ca9e9.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-29T21:29:30Z",
+      "translations": {
+        "ru": {
+          "title": "Хуситы говорят, что они нацелились на саудовские газовые объекты и порт Джидда",
+          "summary": "Атака произошла, когда силы коалиции во главе с Саудовской Аравией заявили, что они нацелились на йеменский порт Рас-Иса, контролируемый хуситами.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Houthis disent avoir ciblé les installations gazières saoudiennes et le port de Jeddah",
+          "summary": "L'attaque a lieu alors que les forces de la coalition dirigées par l'Arabie saoudite disent avoir visé le port yéménite de Ras Isa, contrôlé par les Houthis.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Houthis dicen que atacaron las instalaciones de gas saudí y el puerto de Jeddah",
+          "summary": "El ataque viene como fuerzas de la coalición lideradas por Arabia Saudita dicen que apuntaron al puerto yemení de Ras Isa, controlado por los Houthis.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "(هوتس) يقول أنهم استهدفوا مرافق الغاز السعودية وميناء جدة",
+          "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "Houthis说,他们攻击沙特天然气设施和吉达港",
+          "summary": "沙特领导的联军称攻击目标是胡塞人控制的也门拉萨港.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Harry Styles fan injured after falling from balcony at concert",
+      "url": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-29T21:00:57Z",
+      "summary": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ee43/live/e511b200-ec35-11f1-99b6-a35a62fa4264.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-29T21:29:30Z",
+      "translations": {
+        "ru": {
+          "title": "Фанат Гарри Стайлса получил травму после падения с балкона на концерте",
+          "summary": "Зрители с ужасом наблюдали, как женщина потеряла равновесие, позируя для фотографии после шоу в Мельбурне.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Harry Styles fan blessé après tomber du balcon au concert",
+          "summary": "Les spectateurs ont regardé dans l'horreur alors que la femme a perdu son équilibre en posant pour une photo après le spectacle à Melbourne.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Harry Styles fan lesionado después de caer desde el balcón en el concierto",
+          "summary": "Los miembros de la audiencia miraron con horror mientras la mujer perdió su equilibrio mientras posaba para una foto después del espectáculo en Melbourne.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "(هاري ستايلز) أصيب بعد سقوطه من الشرفة في الحفل",
+          "summary": "وشاهد أعضاء السمع في رعب حيث فقدت المرأة توازنها بينما كانت تستعد للصورة بعد العرض في ملبورن.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "Harry Styles在演唱会从阳台上摔倒后被扇子打伤",
+          "summary": "观众们惊恐地注视着这名女子在墨尔本的节目之后,",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+      "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-29T17:36:28Z",
+      "summary": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b5ba/live/2acf5a20-ec10-11f1-91ad-8d4d8e136525.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-29T21:29:30Z",
+      "translations": {
+        "ru": {
+          "title": "Около 2000 мигрантов прибывают на Крит на лодке с пятницы, сообщают греческие чиновники.",
+          "summary": "По словам министра миграции Греции, большой приток мигрантов в выходные дни был самым сложным в году.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Environ 2.000 migrants arrivent en Crète par bateau depuis vendredi, les officiels grecs disent",
+          "summary": "L'afflux important de migrants au cours du week-end a été le plus difficile de l'année, déclare le ministre grec des migrations.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Cerca de 2.000 migrantes llegan a Creta en barco desde el viernes, funcionarios griegos dicen",
+          "summary": "La gran afluencia de migrantes durante el fin de semana ha sido la más difícil del año, dice el ministro de migración de Grecia.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "حوالي 000 2 مهاجر يصلون إلى كريت بالقارب منذ يوم الجمعة، ويقول المسؤولون اليونانيون",
+          "summary": "التدفق الكبير للمهاجرين خلال عطلة نهاية الأسبوع كان أصعب سنة، يقول وزير الهجرة اليوناني.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "大约2000名移民从星期五起乘船抵达克里特,希腊官员说",
+          "summary": "希腊移民部长说,周末大量移民涌入是今年最困难的。",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
       "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-29T12:51:56Z",
-      "summary": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot have met after the former proposed a unity government.",
+      "published": "2026-11-29T14:47:03Z",
+      "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
       "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png",
       "category": "news",
       "locationLabel": "BBC News",
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T13:50:30Z",
+      "imageCheckedAt": "2026-11-29T21:29:30Z",
       "translations": {
         "ru": {
           "title": "Соперники израильского руководства стремятся «преодолеть существенные разногласия»",
@@ -46,17 +172,175 @@
     {
       "source": "bbc",
       "publisher": "BBC News",
+      "title": "Switzerland votes to ease strict arms export rules",
+      "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-29T14:09:46Z",
+      "summary": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5727/live/c53470b0-ebf1-11f1-99b6-a35a62fa4264.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-29T21:29:30Z",
+      "translations": {
+        "ru": {
+          "title": "Швейцария проголосовала за смягчение жестких правил экспорта оружия",
+          "summary": "Этот шаг позволит продавать оружие 36 странам Запада, даже если они находятся в состоянии войны, но противники предупреждают, что это угрожает нейтралитету страны.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "La Suisse vote pour assouplir les règles strictes en matière d'exportation d'armes",
+          "summary": "Le mouvement permettra la vente d'armes à 36 pays occidentaux même s'ils sont en guerre, mais les opposants mettent en garde contre la neutralité du pays.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Suiza vota por facilitar normas estrictas de exportación de armas",
+          "summary": "El movimiento permitirá la venta de armas a 36 países occidentales incluso si están en guerra, pero los opositores advierten que amenaza la neutralidad del país.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "أصوات سويسرا لتخفيف صرامة قواعد تصدير الأسلحة",
+          "summary": "الحركة ستسمح ببيع الأسلحة إلى 36 بلداً غربياً حتى لو كانوا في حالة حرب، لكن الخصم يحذرون من أنها تهدد حياد البلاد.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "瑞士投票赞成放宽严格的武器出口规则",
+          "summary": "这一举动将允许向36个西方国家出售武器,即使它们处于战争状态,但反对者警告它威胁到国家的中立性.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "un",
+      "publisher": "UN News",
+      "title": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168896",
+      "published": "2026-11-29T12:00:00Z",
+      "summary": "UN Secretary-General António Guterres has expressed his shock and sadness following the killing of two Médecins Sans Frontières (MSF) staff members in an Israeli strike on one of the medical charity’s clinics in Gaza City on Friday.",
+      "image": "",
+      "category": "news",
+      "locationLabel": "UN News",
+      "flagCode": "",
+      "imageCredit": "",
+      "imageType": "",
+      "imageCheckedAt": "2026-11-29T21:29:30Z",
+      "translations": {
+        "ru": {
+          "title": "Глава ООН «возмущен» убийством двух сотрудников MSF в больнице Газы",
+          "summary": "Генеральный секретарь ООН Антониу Гутерриш выразил свой шок и печаль после убийства двух сотрудников организации «Врачи без границ» (MSF) в результате израильской забастовки в одной из клиник медицинской благотворительной организации в городе Газа в пятницу.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Le chef des secours de l'ONU a \"exterminé\" en tuant deux travailleurs de MSF dans une clinique de Gaza",
+          "summary": "Le Secrétaire général de l'ONU, António Guterres, a exprimé son choc et sa tristesse à la suite de l'assassinat de deux membres du personnel de Médecins Sans Frontières (MSF) lors d'une grève israélienne sur l'une des cliniques de charité à Gaza vendredi.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Jefe de socorro de la ONU “extravado” matando a dos trabajadores del MSF en huelga clínica de Gaza",
+          "summary": "El Secretario General de la ONU António Guterres ha expresado su conmoción y tristeza tras el asesinato de dos funcionarios de Médecins Sans Frontières (MSF) en una huelga israelí en una de las clínicas de caridad médica de la ciudad de Gaza el viernes.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "联合国救济主任在加沙诊所罢工时杀害了两名无国界医生组织的工作人员,“愤怒地”",
+          "summary": "联合国秘书长安东尼奥·古特雷斯对两名无国界医生组织(MSF)工作人员星期五在加沙市的一家医疗诊所被以色列袭击而遇难表示震惊和悲痛。",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "un",
+      "publisher": "UN News",
+      "title": "From Baltimore to Tajikistan: How a young innovator is taking on the global water crisis",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168892",
+      "published": "2026-11-29T12:00:00Z",
+      "summary": "In 2020, while volunteering at food and water distribution drives in the historic US city of Baltimore, Noemi Florea witnessed a crisis largely overlooked in one of the world’s wealthiest countries: entire communities lacked access to clean water.",
+      "image": "",
+      "category": "news",
+      "locationLabel": "UN News",
+      "flagCode": "",
+      "imageCredit": "",
+      "imageType": "",
+      "imageCheckedAt": "2026-11-29T21:29:30Z",
+      "translations": {
+        "ru": {
+          "title": "От Балтимора до Таджикистана: как молодой инноватор борется с глобальным водным кризисом",
+          "summary": "В 2020 году, во время волонтерской деятельности на предприятиях по распределению продовольствия и воды в историческом городе США Балтиморе, Ноэми Флореа стала свидетелем кризиса, который в значительной степени упускается из виду в одной из самых богатых стран мира: целые общины не имеют доступа к чистой воде.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "De Baltimore au Tadjikistan : comment un jeune innovateur s'attaque à la crise mondiale de l'eau",
+          "summary": "En 2020, alors qu'il faisait du bénévolat dans les campagnes de distribution de nourriture et d'eau dans la ville historique américaine de Baltimore, Noemi Florea a été témoin d'une crise largement négligée dans l'un des pays les plus riches du monde : des communautés entières n'avaient pas accès à l'eau potable.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "De Baltimore a Tayikistán: Cómo un joven innovador está tomando la crisis mundial del agua",
+          "summary": "En 2020, mientras que el voluntariado en las unidades de distribución de alimentos y agua en la histórica ciudad estadounidense de Baltimore, Noemi Florea fue testigo de una crisis en gran parte pasada por alto en uno de los países más ricos del mundo: comunidades enteras carecían de acceso al agua limpia.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "从巴尔的摩到塔吉克斯坦:年轻创新者如何应对全球水危机",
+          "summary": "2020年,诺埃米·弗洛雷亚在美国历史悠久的巴尔的摩市开展粮食和水分配志愿工作,但目睹了一场危机,这场危机在世界最富裕国家之一在很大程度上被忽视:整个社区缺乏清洁用水。",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "The Beach Boys co-founder Mike Love dies aged 85",
+      "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-29T10:50:34Z",
+      "summary": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/713f/live/1ffb15b0-ebdb-11f1-99a1-253766e7ad8b.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-29T21:29:30Z",
+      "translations": {
+        "ru": {
+          "title": "Сооснователь The Beach Boys Майк Лав умер в возрасте 85 лет",
+          "summary": "Он был известен хитами американской группы, включая California Girls, Good Vibrations и I Get Around.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Mike Love, co-fondateur des Beach Boys, meurt à 85 ans",
+          "summary": "Il était connu pour les succès du groupe américain, y compris California Girls, Good Vibrations et I Get Around.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "El cofundador de Beach Boys Mike Love muere de 85 años",
+          "summary": "Fue conocido por los éxitos de la banda americana, incluyendo California Girls, Good Vibrations y yo Get Around.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "(الأولاد المعلمون (مايك لوف) يموت بعمر 85",
+          "summary": "لقد كان معروفاً بضربات الفرقة الأمريكية بما في ذلك فتيات كاليفورنيا و الفحوصات الجيدة",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "海滩男孩联合创始人 Mike Love去世85岁",
+          "summary": "他以美国乐队的入球出名,包括\"加州女孩\"(California Girls),\"好振动\"(Good Vibrations)和\"I Get Around\"等.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
       "title": "Why Spain's election is so important",
       "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
       "published": "2026-11-29T08:41:47Z",
-      "summary": "Millions of Spaniards are heading to the polls in an election that could see the far-right return to power.",
+      "summary": "Millions of Spaniards have voted in an election that could see the far-right return to power.",
       "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/502e/live/8af2aa00-ebd0-11f1-99b6-a35a62fa4264.jpg",
       "category": "news",
       "locationLabel": "BBC News",
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T13:50:30Z",
+      "imageCheckedAt": "2026-11-29T21:29:30Z",
       "translations": {
         "ru": {
           "title": "Почему выборы в Испании так важны",
@@ -130,6 +414,48 @@
     {
       "source": "bbc",
       "publisher": "BBC News",
+      "title": "Bondi Beach shooting hero awarded top bravery honour in Australia",
+      "url": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-29T05:44:25Z",
+      "summary": "Ahmed al Ahmed tackled and disarmed one of the gunmen during the Bondi Beach shooting in Sydney last December.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5618/live/b2de4a80-ebb0-11f1-a700-d9eb05ffaec2.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-29T21:29:30Z",
+      "translations": {
+        "ru": {
+          "title": "Герой стрельбы на пляже Бонди удостоен высшей награды за храбрость в Австралии",
+          "summary": "Ахмед аль-Ахмед разоружил одного из боевиков во время стрельбы на пляже Бонди в Сиднее в декабре прошлого года.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Le héros de tir Bondi Beach a reçu un prix de bravoure en Australie",
+          "summary": "Ahmed al Ahmed a attaqué et désarmé un des hommes armés lors de la fusillade de Bondi Beach à Sydney en décembre dernier.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Bondi Beach tiro héroe galardonado honor de la valentía en Australia",
+          "summary": "Ahmed al Ahmed abordó y desarmó a uno de los pistoleros durante el tiroteo de Bondi Beach en Sydney el pasado diciembre.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "منح بطل إطلاق النار على شاطئ بوندي أعلى شرف شجاع في أستراليا",
+          "summary": "قام (أحمد أحمد) بمواجهة أحد المسلحين ونزع سلاحه أثناء إطلاق النار على شاطئ بوندي في سيدني في ديسمبر الماضي",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "邦迪海滩枪击英雄 授予澳大利亚最高勇气荣誉",
+          "summary": "在去年12月悉尼邦迪海滩枪击事件中,艾哈迈德·艾哈迈德对付并解除了一名枪手的武装。",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
       "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
       "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
       "published": "2026-11-29T04:12:53Z",
@@ -182,7 +508,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T13:50:30Z",
+      "imageCheckedAt": "2026-11-29T21:29:30Z",
       "translations": {
         "ru": {
           "title": "Google приостановила «незаконное строительство» бельгийского центра обработки данных",
@@ -224,7 +550,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T13:50:30Z",
+      "imageCheckedAt": "2026-11-29T21:29:30Z",
       "translations": {
         "ru": {
           "title": "Оппозиция Тайваня отбивается от пекинского критика, чтобы удержать мэрию Тайбэя",
@@ -256,6 +582,48 @@
     {
       "source": "bbc",
       "publisher": "BBC News",
+      "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+      "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-29T02:00:28Z",
+      "summary": "Windows at Los Angeles International Airport (LAX) were shattered, while some stores and residents have reported damage.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d3c6/live/64c3e6a0-ebee-11f1-a13d-afbe46c7013a.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-29T21:29:30Z",
+      "translations": {
+        "ru": {
+          "title": "Лос-Анджелес пострадал от землетрясения магнитудой 5,0 и множественных подземных толчков",
+          "summary": "Окна в международном аэропорту Лос-Анджелеса (LAX) были разбиты, в то время как некоторые магазины и жители сообщили о повреждении.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Los Angeles frappé par un tremblement de terre de magnitude 5.0 et plusieurs répliques",
+          "summary": "Les fenêtres de l'aéroport international de Los Angeles (LAX) ont été brisées, tandis que certains magasins et résidents ont signalé des dommages.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Los Ángeles golpeó por el terremoto de magnitud 5.0 y múltiples aftershocks",
+          "summary": "Windows en el Aeropuerto Internacional de Los Ángeles (LAX) fueron destrozados, mientras que algunas tiendas y residentes han reportado daños.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "لوس انجلوس تضرب بحجم 5.0 زلزال ومضاعف",
+          "summary": "ونوافذ في مطار لوس أنجليس الدولي تحطمت، في حين أبلغ بعض المخازن والمقيمين عن أضرار.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "5.0级地震和多起余震",
+          "summary": "洛杉矶国际机场(LAX)的Windows被打碎了,而一些商店和居民则报告受损.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
       "title": "Can Kenya's rising political star turn popularity into a presidential bid?",
       "url": "https://www.bbc.co.uk/news/articles/cj20v5wg3ezno?at_medium=RSS&at_campaign=rss",
       "published": "2026-11-29T00:58:01Z",
@@ -266,7 +634,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T13:50:30Z",
+      "imageCheckedAt": "2026-11-29T21:29:30Z",
       "translations": {
         "ru": {
           "title": "Может ли растущая политическая звезда Кении превратить популярность в президентскую заявку?",
@@ -308,7 +676,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T13:50:30Z",
+      "imageCheckedAt": "2026-11-29T21:29:30Z",
       "translations": {
         "ru": {
           "title": "Полет прервал посадку в Лос-Анджелесе из-за землетрясения",
@@ -350,7 +718,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T13:50:30Z",
+      "imageCheckedAt": "2026-11-29T21:29:30Z",
       "translations": {
         "ru": {
           "title": "Реформировать или нарушить обещание? Спор вокруг ирландского \"тройного замка\" объяснили",
@@ -392,7 +760,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T13:50:30Z",
+      "imageCheckedAt": "2026-11-29T21:29:30Z",
       "translations": {
         "ru": {
           "title": "Они просто продолжали убивать: Суд по делу об убийстве экс-президента возобновит воспоминания о войне с наркотиками",
@@ -434,7 +802,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T13:50:30Z",
+      "imageCheckedAt": "2026-11-29T21:29:30Z",
       "translations": {
         "ru": {
           "title": "Коста-Рика запретила Специальному докладчику ООН въезжать в страну для получения награды",
@@ -471,7 +839,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T13:50:30Z",
+      "imageCheckedAt": "2026-11-29T21:29:30Z",
       "translations": {
         "ru": {
           "title": "Парад в честь Дня благодарения Мэйси возвращается на 100-й год после исторической отсрочки",
@@ -513,7 +881,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T13:50:30Z",
+      "imageCheckedAt": "2026-11-29T21:29:30Z",
       "translations": {
         "ru": {
           "title": "Предложение Аргентины остановить бурение на Фолклендских островах отвергнуто",
@@ -555,7 +923,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T13:50:30Z",
+      "imageCheckedAt": "2026-11-29T21:29:30Z",
       "translations": {
         "ru": {
           "title": "Десятки убитых в Мьянме военных нанесли удары по месту проведения свадьбы и школе",
@@ -592,7 +960,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T13:50:30Z",
+      "imageCheckedAt": "2026-11-29T21:29:30Z",
       "translations": {
         "ru": {
           "title": "Клиника переоценивает людей с СДВГ и аутизмом, но критики опасаются, что это может усугубить стигму.",
@@ -629,7 +997,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T13:50:30Z",
+      "imageCheckedAt": "2026-11-29T21:29:30Z",
       "translations": {
         "ru": {
           "title": "Семь студентов погибли и почти 100 получили ранения в результате взрыва в Афганистане",
@@ -671,7 +1039,7 @@
       "flagCode": "",
       "imageCredit": "",
       "imageType": "",
-      "imageCheckedAt": "2026-11-29T04:48:15Z",
+      "imageCheckedAt": "2026-11-29T21:29:30Z",
       "translations": {
         "ru": {
           "title": "Трибунал отклонил заявку Аргентины на прекращение бурения нефтяных скважин на Фолклендских островах (Мальвинас)",
@@ -713,7 +1081,7 @@
       "flagCode": "",
       "imageCredit": "",
       "imageType": "",
-      "imageCheckedAt": "2026-11-29T04:48:15Z",
+      "imageCheckedAt": "2026-11-29T21:29:30Z",
       "translations": {
         "ru": {
           "title": "Плавание в Ормузском проливе: Льюис Пью о пропущенных экологических потерях войны",
@@ -755,7 +1123,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T13:50:30Z",
+      "imageCheckedAt": "2026-11-29T21:29:30Z",
       "translations": {
         "ru": {
           "title": "OpenAI обвинила Apple в краже коммерческой тайны",
@@ -792,7 +1160,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T13:50:30Z",
+      "imageCheckedAt": "2026-11-29T21:29:30Z",
       "translations": {
         "ru": {
           "title": "Два сотрудника погибли в результате израильского удара по медицинской клинике в Газе, сообщает MSF",
@@ -829,7 +1197,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T13:50:30Z",
+      "imageCheckedAt": "2026-11-29T21:29:30Z",
       "translations": {
         "ru": {
           "title": "Австралийский борец Бронсон Рид умер в возрасте 38 лет",
@@ -997,7 +1365,6 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T13:50:30Z",
       "translations": {
         "ru": {
           "title": "«Окончательно трудный человек» Нигерии стал онлайн-мемом",
@@ -1081,7 +1448,6 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T13:50:30Z",
       "translations": {
         "ru": {
           "title": "Индийская королева Тамаша, фанаты которой заплатили за шоу, которого никогда не было",
@@ -1459,7 +1825,6 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T13:50:30Z",
       "translations": {
         "ru": {
           "title": "Сильные штормы на День благодарения оставляют дороги затопленными, а деревья упали",
@@ -1585,7 +1950,6 @@
       "flagCode": "",
       "imageCredit": "",
       "imageType": "",
-      "imageCheckedAt": "2026-11-29T04:48:15Z",
       "translations": {
         "ru": {
           "title": "Смертность от кори достигла исторического минимума, но США, Мексика и Боливия теряют статус элиминации.",
@@ -1627,7 +1991,6 @@
       "flagCode": "",
       "imageCredit": "",
       "imageType": "",
-      "imageCheckedAt": "2026-11-29T04:48:15Z",
       "translations": {
         "ru": {
           "title": "World News in Brief: глава ООН осуждает атаки беспилотников в Кувейте, очаги голода, перемещение Кордофана, албанцы отказали Коста-Рике во въезде",
@@ -1659,7 +2022,6 @@
       "flagCode": "",
       "imageCredit": "",
       "imageType": "",
-      "imageCheckedAt": "2026-11-29T04:48:15Z",
       "translations": {
         "ru": {
           "title": "16 дней активизма: УВКБ ООН предупреждает о значительном сокращении финансирования жизненно важных работ по защите",
@@ -1701,7 +2063,6 @@
       "flagCode": "",
       "imageCredit": "",
       "imageType": "",
-      "imageCheckedAt": "2026-11-29T04:48:15Z",
       "translations": {
         "ru": {
           "title": "Помещение выживших в центр служб по борьбе с гендерным насилием",
@@ -2686,6 +3047,20 @@
       }
     },
     {
+      "source": "ungeneva",
+      "publisher": "UN Geneva",
+      "title": "Experts of the Committee against Torture Praise Angola for Training National Police on the Prohibition of Torture, Raise Questions on Allegations of Excessive Use of Force against Protesters and Prison Overcrowding",
+      "url": "https://www.ungeneva.org/en/news-media/meeting-summary/2026/11/experts-committee-against-torture-praise-angola-training",
+      "published": "2026-11-26T19:22:12Z",
+      "summary": "The Committee against Torture today concluded its consideration of the initial report of Angola, with Committee Experts praising Angola for incorporating human rights education into the curriculum of the national police, including the prohibition of torture...",
+      "image": "",
+      "category": "news",
+      "locationLabel": "UN Geneva",
+      "flagCode": "",
+      "imageCredit": "",
+      "imageType": ""
+    },
+    {
       "source": "bbc",
       "publisher": "BBC News",
       "title": "Nine injured, three critically, after Bangkok oil refinery explosion",
@@ -2726,6 +3101,20 @@
           "method": "Argos Translate (machine translation; unofficial)"
         }
       }
+    },
+    {
+      "source": "ungeneva",
+      "publisher": "UN Geneva",
+      "title": "International Day of Solidarity with the Palestinian People to be Commemorated at the Palais des Nations on 30 November 2026",
+      "url": "https://www.ungeneva.org/en/news-media/press-release/2026/11/international-day-solidarity-palestinian-people-be-commemorated",
+      "published": "2026-11-26T15:45:08Z",
+      "summary": "A Special Meeting will be held at the Palais des Nations on Monday, 30 November to mark the annual observance of the International Day of Solidarity with the Palestinian People. Tatiana Valovaya, Director-General of the United Nations Office at Geneva, will...",
+      "image": "",
+      "category": "news",
+      "locationLabel": "UN Geneva",
+      "flagCode": "",
+      "imageCredit": "",
+      "imageType": ""
     },
     {
       "source": "bbc",
@@ -2944,7 +3333,6 @@
       "flagCode": "",
       "imageCredit": "",
       "imageType": "",
-      "imageCheckedAt": "2026-11-29T04:48:15Z",
       "translations": {
         "ru": {
           "title": "«Приходите прямо сейчас»: Кризисный центр в Самарканде помогает женщинам избежать насилия",
@@ -4300,6 +4688,20 @@
       }
     },
     {
+      "source": "ungeneva",
+      "publisher": "UN Geneva",
+      "title": "In Dialogue with Belize, Experts of the Committee against Torture Welcome Efforts to Establish a National Human Rights Institution, Ask about Detentions under the State of Emergency and Prison Conditions",
+      "url": "https://www.ungeneva.org/en/news-media/meeting-summary/2026/11/examen-du-belize-au-comite-contre-la-torture-les-experts-du",
+      "published": "2026-11-25T18:35:29Z",
+      "summary": "The Committee against Torture today concluded its consideration of the second periodic report of Belize, with Committee Experts welcoming the State’s efforts to establish a national human rights institution and raising questions about detentions under the c...",
+      "image": "",
+      "category": "news",
+      "locationLabel": "UN Geneva",
+      "flagCode": "",
+      "imageCredit": "",
+      "imageType": ""
+    },
+    {
       "source": "bbc",
       "publisher": "BBC News",
       "title": "Images of asteroid targeted to test Earth's defences reveal stadium-sized crater",
@@ -5511,8 +5913,7 @@
       "locationLabel": "World Trade Organization",
       "flagCode": "",
       "imageCredit": "World Trade Organization",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T13:50:30Z"
+      "imageType": "publisher-selected page image"
     },
     {
       "source": "bbc",
@@ -6659,7 +7060,6 @@
       "flagCode": "",
       "imageCredit": "World Trade Organization",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T13:50:30Z",
       "translations": {
         "ru": {
           "title": "Бразилия просит комиссию по спорам о дополнительных пошлинах, введенных Соединенными Штатами",
@@ -7399,8 +7799,7 @@
       "locationLabel": "World Trade Organization",
       "flagCode": "",
       "imageCredit": "World Trade Organization",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T13:50:30Z"
+      "imageType": "publisher-selected page image"
     },
     {
       "source": "wto",
@@ -7415,7 +7814,6 @@
       "flagCode": "",
       "imageCredit": "World Trade Organization",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T13:50:30Z",
       "translations": {
         "ru": {
           "title": "Меры по содействию торговле помогают компенсировать рост новых торговых ограничений G20",
@@ -7457,7 +7855,6 @@
       "flagCode": "",
       "imageCredit": "World Trade Organization",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T13:50:30Z",
       "translations": {
         "ru": {
           "title": "ЕС начинает расследование в отношении некоторых композитных материалов",
@@ -7499,7 +7896,6 @@
       "flagCode": "",
       "imageCredit": "World Trade Organization",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T13:50:30Z",
       "translations": {
         "ru": {
           "title": "Совещание группы по сельскому хозяйству взвешивает тенденции в мировой торговле продуктами питания",
@@ -7610,178 +8006,12 @@
       "flagCode": "",
       "imageCredit": "",
       "imageType": ""
-    },
-    {
-      "source": "ungeneva",
-      "publisher": "UN Geneva",
-      "title": "COP31 ends without climate pact as UN chief warns there is ‘no ambiguity in the science’",
-      "url": "https://www.ungeneva.org/en/news-media/news/2026/11/125000/cop31-ends-without-climate-pact-un-chief-warns-there-no-ambiguity",
-      "published": "2026-11-22T00:00:00Z",
-      "summary": "The UN reported that COP31 concluded in Antalya without an overarching climate pact after negotiations on fossil fuels and finance.",
-      "category": "climate",
-      "image": "",
-      "flagCode": "",
-      "locationLabel": "Antalya, Türkiye",
-      "imageCheckedAt": "2026-11-29T13:50:30Z"
-    },
-    {
-      "source": "un",
-      "publisher": "UN News",
-      "title": "‘We escaped with only our lives’: Fighting to give birth in war-torn Yemen",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168851",
-      "published": "2026-11-21T12:00:00Z",
-      "summary": "When fighting suddenly escalated around Taiz, in southwestern Yemen two months ago, midwife Anisa Fadhl had no time to pack a bag before she fled, leaving behind her home and her clinic. Both were later looted and destroyed.",
-      "image": "",
-      "category": "news",
-      "locationLabel": "UN News",
-      "flagCode": "",
-      "imageCredit": "",
-      "imageType": ""
-    },
-    {
-      "source": "un",
-      "publisher": "UN News",
-      "title": "Homes abandoned, harvests failing: Haiti’s farmers rebuild amid violence, hunger and El Niño",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168834",
-      "published": "2026-11-21T12:00:00Z",
-      "summary": "Years of insecurity, violence perpetrated by murderous armed gangs and economic instability, combined with displacement, poor agricultural performance and climate shocks, have left millions of Haitians struggling to meet their food needs.",
-      "image": "",
-      "category": "news",
-      "locationLabel": "UN News",
-      "flagCode": "",
-      "imageCredit": "",
-      "imageType": ""
-    },
-    {
-      "source": "un",
-      "publisher": "UN News",
-      "title": "Bridgetown AI summit to tackle safety as risks outpace capacity to respond",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168854",
-      "published": "2026-11-20T12:00:00Z",
-      "summary": "UN Secretary-General António Guterres is heading to Barbados to co-host a special summit on artificial intelligence (AI) safety on Monday, aimed at closing the gap between accelerating risks and many countries’ capacity to deal with the pace of development.",
-      "image": "",
-      "category": "news",
-      "locationLabel": "UN News",
-      "flagCode": "",
-      "imageCredit": "",
-      "imageType": ""
-    },
-    {
-      "source": "un",
-      "publisher": "UN News",
-      "title": "‘You will not be alone’: General Assembly President tells Rohingya refugees after genocide ruling",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168853",
-      "published": "2026-11-20T12:00:00Z",
-      "summary": "A day after the UN’s highest court found that Myanmar had committed genocide against the Rohingya, the President of the General Assembly visited the refugee camps in Cox’s Bazar, Bangladesh, urging the world to turn the landmark judgement into action.",
-      "image": "",
-      "category": "news",
-      "locationLabel": "UN News",
-      "flagCode": "",
-      "imageCredit": "",
-      "imageType": ""
-    },
-    {
-      "source": "un",
-      "publisher": "UN News",
-      "title": "West Bank: Record settler attacks mar olive harvest as UN urges Israel to protect farmers",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168849",
-      "published": "2026-11-20T12:00:00Z",
-      "summary": "Israeli settlers have carried out more than 400 attacks causing casualties or property damage during this year’s olive harvest in the occupied West Bank – more than in any previous season, UN agencies and humanitarian NGOs said on Friday.",
-      "image": "",
-      "category": "news",
-      "locationLabel": "UN News",
-      "flagCode": "",
-      "imageCredit": "",
-      "imageType": ""
-    },
-    {
-      "source": "un",
-      "publisher": "UN News",
-      "title": "Shattered playgrounds and freezing classrooms: Inside Ukraine’s deadliest year for children",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168847",
-      "published": "2026-11-20T12:00:00Z",
-      "summary": "Amid the ruins of a twice-bombed Kyiv kindergarten as a day-long power cut continued, the UN Children’s Fund (UNICEF) on Friday highlighted the dangers to youngsters enduring another brutal winter in Ukraine, as child casualty numbers rise to record levels.",
-      "image": "",
-      "category": "news",
-      "locationLabel": "UN News",
-      "flagCode": "",
-      "imageCredit": "",
-      "imageType": ""
-    },
-    {
-      "source": "un",
-      "publisher": "UN News",
-      "title": "WFP plans to assist 91 million in 2027 as hunger crisis deepens",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168846",
-      "published": "2026-11-20T12:00:00Z",
-      "summary": "The World Food Programme (WFP) will require $12.1 billion to assist 91 million people next year but warned that millions more will go hungry as funding shortfalls continue and another global food crisis looms.",
-      "image": "",
-      "category": "news",
-      "locationLabel": "UN News",
-      "flagCode": "",
-      "imageCredit": "",
-      "imageType": ""
-    },
-    {
-      "source": "un",
-      "publisher": "UN News",
-      "title": "COP31: Countries demand stronger climate deal amid deadlock in Antalya",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168845",
-      "published": "2026-11-20T12:00:00Z",
-      "summary": "A group of countries from Europe, Africa, Latin America and the Pacific has challenged the proposed COP31 agreement, demanding explicit action on fossil fuels and stronger climate finance. With the summit due to close on Friday, tensions are rising as activ...",
-      "image": "",
-      "category": "news",
-      "locationLabel": "UN News",
-      "flagCode": "",
-      "imageCredit": "",
-      "imageType": ""
-    },
-    {
-      "source": "un",
-      "publisher": "UN News",
-      "title": "Afghanistan restrictions prevent pregnant women from seeking medical help",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168844",
-      "published": "2026-11-20T12:00:00Z",
-      "summary": "Aid and development agencies in Afghanistan warned on Friday of an escalating “assault” on the rights and freedoms of women and girls that is preventing growing numbers from accessing vital medical care.",
-      "image": "",
-      "category": "news",
-      "locationLabel": "UN News",
-      "flagCode": "",
-      "imageCredit": "",
-      "imageType": ""
-    },
-    {
-      "source": "wto",
-      "publisher": "World Trade Organization",
-      "title": "Members review customs valuation notifications, launch new work on preshipment inspection",
-      "url": "https://www.wto.org/english/news_e/news26_e/val_20nov26_564_e.htm",
-      "published": "2026-11-20T00:00:00Z",
-      "summary": "WTO members reviewed compliance with notification obligations under the Customs Valuation Agreement at a meeting on 20 November, at which the Chair highlighted progress in new submissions, while noting persistent gaps. Members also agreed on further work re...",
-      "image": "",
-      "category": "news",
-      "locationLabel": "World Trade Organization",
-      "flagCode": "",
-      "imageCredit": "",
-      "imageType": ""
-    },
-    {
-      "source": "ungeneva",
-      "publisher": "UN Geneva",
-      "title": "Experts of the Committee against Torture Commend Norway’s Ban on Conversion Therapy, Raise Questions on the Identification of Torture Survivors in the Asylum Process and the Use of Mechanical Restraints in Psychiatric Institutions",
-      "url": "https://www.ungeneva.org/en/news-media/meeting-summary/2026/11/examen-de-la-norvege-au-comite-contre-la-torture-les-experts-du",
-      "published": "2026-11-19T20:09:08Z",
-      "summary": "The Committee against Torture today concluded its consideration of the ninth periodic report of Norway, with Committee Experts commending Norway’s progress on gender, including amending the Penal Code to ban conversion therapy, while raising questions on id...",
-      "image": "",
-      "category": "news",
-      "locationLabel": "UN Geneva",
-      "flagCode": "",
-      "imageCredit": "",
-      "imageType": ""
     }
   ],
   "status": "partial",
-  "media_count": 157,
+  "media_count": 164,
   "sources": [
+    "un",
     "bbc",
     "ungeneva",
     "geneva_meetings",
