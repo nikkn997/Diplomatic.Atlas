@@ -1,6 +1,295 @@
 {
-  "updated_at": "2026-11-28T23:52:12Z",
+  "updated_at": "2026-11-29T04:48:15Z",
   "items": [
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
+      "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-29T04:12:53Z",
+      "summary": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/db77/live/eabc95a0-eb98-11f1-bdd0-e527ae0222ff.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-29T04:48:15Z",
+      "translations": {
+        "ru": {
+          "title": "Израильские лидеры ведут критические переговоры, чтобы выйти из тупика на выборах",
+          "summary": "Премьер-министр Биньямин Нетаньяху встретится с Гади Айзенкотом, у которого есть неделя, чтобы сформировать администрацию.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Les dirigeants israéliens rivaux à tenir des pourparlers critiques pour sortir de l'impasse électorale",
+          "summary": "Le Premier ministre gardien Benjamin Netanyahu rencontrera Gadi Eisenkot, qui a une semaine pour former une administration.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Los líderes israelíes rivales para mantener conversaciones críticas para romper el estancamiento electoral",
+          "summary": "El primer ministro de carrera Benjamin Netanyahu se reunirá con Gadi Eisenkot, quien tiene una semana para formar una administración.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "منافسو القيادة الإسرائيلية لإجراء محادثات حاسمة لكسر جمود الانتخابات",
+          "summary": "سيلتقي رئيس الوزراء، بنجامين نيتانياهو، غادي ايزنكو، الذي لديه أسبوع لتشكيل إدارة.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "以色列领导人对手举行关键会谈以打破选举僵局",
+          "summary": "看守人总理本雅明·内塔尼亚胡将会见加迪·艾森科特,他有一周时间组建一个行政机构.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Google halts 'illegal construction' of Belgian AI data centre",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-29T02:28:05Z",
+      "summary": "The legal row comes as global backlash against data centres grows over environmental concerns.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9724/live/16d95450-eb87-11f1-931d-d5519b9b6f5c.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-29T04:48:15Z",
+      "translations": {
+        "ru": {
+          "title": "Google приостановила «незаконное строительство» бельгийского центра обработки данных",
+          "summary": "Юридический скандал возникает, когда глобальная реакция на центры обработки данных растет из-за экологических проблем.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Google arrête 'la construction illégale' du centre de données IA belge",
+          "summary": "La ligne juridique vient à mesure que la réaction mondiale contre les centres de données augmente par rapport aux préoccupations environnementales.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Google detiene 'construcción ilegal' del centro de datos belga AI",
+          "summary": "La fila legal viene como reacción global contra los centros de datos crece sobre las preocupaciones ambientales.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "Google halt 'illegal construction' of Belgian AI data centre",
+          "summary": "The legal row comes as global backlash against data centres grows over environmental concerns.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "Google 停止“非法建造”比利时AI数据中心",
+          "summary": "随着全球对数据中心的反弹在环境问题上增加,法律排行随之而来。",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+      "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-29T02:17:31Z",
+      "summary": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0581/live/5cbbafc0-eb93-11f1-a094-5fdc692f3e33.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-29T04:48:15Z",
+      "translations": {
+        "ru": {
+          "title": "Оппозиция Тайваня отбивается от пекинского критика, чтобы удержать мэрию Тайбэя",
+          "summary": "Но правящая партия DPP, которую Пекин считает сепаратистами, победила в других областях, которые считаются опорными пунктами для оппозиции.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "L'opposition taïwanaise s'oppose au critique de Pékin pour maintenir la mayoralité de Taipei",
+          "summary": "Mais le DPP au pouvoir, parti que Pékin considère comme séparatiste, a gagné dans d'autres domaines considérés comme des bastions pour l'opposition.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "La oposición de Taiwán rechaza a la crítica de Beijing para mantener al alcalde Taipei",
+          "summary": "Pero el gobernante DPP, partido que Beijing considera separatistas, ganó en otras áreas consideradas fortalezas para la oposición.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "معارضة (تايوان) ضد ناقدي (بكين) لحمل عمدة (تايبي)",
+          "summary": "غير أن حزب الشعب الديمقراطي الحاكم، وهو حزب يعتبره بيجين من الانفصاليين، فاز في مجالات أخرى يعتبر من العواقل القوية للمعارضة.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "台湾的反对派抵挡了北京批评家的统治",
+          "summary": "但执政的民进党——北京视其为分裂主义分子的政党——在其他地区获胜,被认为是反对派的据点.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Watch: Flight aborts landing at LAX due to earthquake",
+      "url": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-29T00:15:37Z",
+      "summary": "Video captures the moment a magnitude 5.0 earthquake forced a Delta Air Lines flight to abort its landing.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6b80/live/6ecbe860-eb89-11f1-a059-171d3f7979fd.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-29T04:48:15Z",
+      "translations": {
+        "ru": {
+          "title": "Полет прервал посадку в Лос-Анджелесе из-за землетрясения",
+          "summary": "Видео показывает момент, когда землетрясение магнитудой 5,0 заставило самолет авиакомпании Delta Air Lines прервать посадку.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Attention : Avortement des vols à LAX en raison du tremblement de terre",
+          "summary": "La vidéo capture le moment où un tremblement de terre de magnitude 5.0 a forcé un vol de Delta Air Lines à avorter de son atterrissage.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Reloj: Vuelo aborta aterrizando en LAX debido al terremoto",
+          "summary": "El video captura el momento en que un terremoto de magnitud 5.0 obligó a un vuelo de Delta Air Lines a abortar su aterrizaje.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "Watch: Flight aborts landing at LAX due toزل",
+          "summary": "يلتقط الفيديو اللحظة التي أجبر فيها زلزال بحجم 5.0 طائرة من طراز دلتا للخطوط الجوية على إجهاض هبوطها.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "观察:由于地震,航班中止在洛杉矶机场降落",
+          "summary": "视频记录了5.0级地震迫使德尔塔航空公司航班中止降落的瞬间.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+      "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-28T23:14:55Z",
+      "summary": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6e29/live/615389e0-ea3f-11f1-9fc4-ef897a334b75.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-29T04:48:15Z",
+      "translations": {
+        "ru": {
+          "title": "Они просто продолжали убивать: Суд по делу об убийстве экс-президента возобновит воспоминания о войне с наркотиками",
+          "summary": "Он предлагает тысячам жертв антинаркотической кампании Родриго Дутерте ответственность, отрицаемую с начала убийств.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Ils ont continué à tuer. Le procès pour meurtre de l'ex-président pour rouvrir les souvenirs de la guerre violente contre la drogue",
+          "summary": "Il offre aux milliers de victimes de la campagne antidrogue de Rodrigo Duterte la responsabilité refusée depuis le début des meurtres.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "'Seguiron matando': El juicio de asesinato del ex presidente para reabrir recuerdos de la guerra violenta contra las drogas",
+          "summary": "Ofrece a miles de víctimas de la campaña antidrogas de Rodrigo Duterte la responsabilidad negada desde que comenzaron los asesinatos.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "لقد استمروا بالقتل محاكمة قتل الرئيس السابق لإعادة فتح ذكريات حرب المخدرات العنيفة",
+          "summary": "إنها تقدم الآلاف من ضحايا حملة (رودريغو دوترتي) المضادة للدراجات والمحاسبة التي رفضت منذ بدء عمليات القتل",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "\"他们继续杀人\": 前总统谋杀案重开暴力毒品战争的记忆",
+          "summary": "它为成千上万的罗德里戈·杜特尔特禁毒运动的受害者提供了自杀戮开始以来否认的责任。",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Costa Rica bars UN Special Rapporteur from entering country for award",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-28T20:57:51Z",
+      "summary": "Francesca Albanese, an outspoken critic of Israel's conduct in Gaza, was set to receive an honorary university doctorate, but was stopped at the airport.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/79ab/live/08daa260-eb3b-11f1-b514-bbaea63b50f5.png",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-29T04:48:15Z",
+      "translations": {
+        "ru": {
+          "title": "Коста-Рика запретила Специальному докладчику ООН въезжать в страну для получения награды",
+          "summary": "Франческа Альбанезе, откровенный критик поведения Израиля в Газе, должна была получить почетную докторскую степень в университете, но была остановлена в аэропорту.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Le Costa Rica empêche le Rapporteur spécial de l'ONU d'entrer dans le pays pour être récompensé",
+          "summary": "Francesca Albanese, critique ouvertement de la conduite d'Israël à Gaza, devait recevoir un doctorat universitaire honorifique, mais a été arrêtée à l'aéroport.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Costa Rica bars Relator Especial de la ONU de entrar en país para premio",
+          "summary": "Francesca Albanese, un crítico franco de la conducta de Israel en Gaza, fue establecida para recibir un doctorado universitario honorario, pero fue detenido en el aeropuerto.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "哥斯达黎加禁止联合国特别报告员进入该国获奖",
+          "summary": "Francesca Albanese是一名直言不讳地批评以色列在加沙的行为的人,他被安排获得荣誉大学博士学位,但在机场被拦截。",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+      "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-28T19:54:16Z",
+      "summary": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9d67/live/78face10-eb5b-11f1-9cf7-135cfa88f02c.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-29T04:48:15Z",
+      "translations": {
+        "ru": {
+          "title": "Парад в честь Дня благодарения Мэйси возвращается на 100-й год после исторической отсрочки",
+          "summary": "После задержки из-за погоды парад прошел через Нью-Йорк с гигантскими воздушными шарами, марширующими группами и знаменитостями.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Macy's Thanksgiving Day Parade revient pour 100e année après un report historique",
+          "summary": "Après avoir été retardé en raison de la météo, le défilé a traversé New York avec des ballons géants, des groupes de marche et des interprètes de célébrités.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "El desfile del Día de Acción de Gracias de Macy regresa por 100 años después del aplazamiento histórico",
+          "summary": "Después de ser retrasado debido al tiempo, el desfile hizo su camino a través de Nueva York con globos gigantes, bandas de marcha y artistas de celebridades.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "يوم عيد الشكر لـ(مايسي) يعود لـ 100 عام بعد التأجيل التاريخي",
+          "summary": "بعد أن تأخرنا بسبب الطقس، قطعت الموكب طريقها إلى مدينة نيويورك مع بالونات العملاقة، وفرق مسيرة، وأداء المشاهير.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "梅西的感恩节游行 在历史性的推迟之后 返回了第100年",
+          "summary": "游行队伍在因天气而推迟后,与巨型气球,游行乐队和名人表演者一起穿过纽约市.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
     {
       "source": "bbc",
       "publisher": "BBC News",
@@ -14,7 +303,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T23:52:12Z",
+      "imageCheckedAt": "2026-11-29T04:48:15Z",
       "translations": {
         "ru": {
           "title": "Предложение Аргентины остановить бурение на Фолклендских островах отвергнуто",
@@ -56,7 +345,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T23:52:12Z",
+      "imageCheckedAt": "2026-11-29T04:48:15Z",
       "translations": {
         "ru": {
           "title": "Десятки убитых в Мьянме военных нанесли удары по месту проведения свадьбы и школе",
@@ -93,7 +382,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T23:52:12Z",
+      "imageCheckedAt": "2026-11-29T04:48:15Z",
       "translations": {
         "ru": {
           "title": "Клиника переоценивает людей с СДВГ и аутизмом, но критики опасаются, что это может усугубить стигму.",
@@ -130,7 +419,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T23:52:12Z",
+      "imageCheckedAt": "2026-11-29T04:48:15Z",
       "translations": {
         "ru": {
           "title": "Семь студентов погибли и почти 100 получили ранения в результате взрыва в Афганистане",
@@ -172,7 +461,7 @@
       "flagCode": "",
       "imageCredit": "",
       "imageType": "",
-      "imageCheckedAt": "2026-11-28T23:52:12Z",
+      "imageCheckedAt": "2026-11-29T04:48:15Z",
       "translations": {
         "ru": {
           "title": "Трибунал отклонил заявку Аргентины на прекращение бурения нефтяных скважин на Фолклендских островах (Мальвинас)",
@@ -214,7 +503,7 @@
       "flagCode": "",
       "imageCredit": "",
       "imageType": "",
-      "imageCheckedAt": "2026-11-28T23:52:12Z",
+      "imageCheckedAt": "2026-11-29T04:48:15Z",
       "translations": {
         "ru": {
           "title": "Плавание в Ормузском проливе: Льюис Пью о пропущенных экологических потерях войны",
@@ -256,7 +545,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T23:52:12Z",
+      "imageCheckedAt": "2026-11-29T04:48:15Z",
       "translations": {
         "ru": {
           "title": "OpenAI обвинила Apple в краже коммерческой тайны",
@@ -293,7 +582,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T23:52:12Z",
+      "imageCheckedAt": "2026-11-29T04:48:15Z",
       "translations": {
         "ru": {
           "title": "Два сотрудника погибли в результате израильского удара по медицинской клинике в Газе, сообщает MSF",
@@ -330,7 +619,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T23:52:12Z",
+      "imageCheckedAt": "2026-11-29T04:48:15Z",
       "translations": {
         "ru": {
           "title": "Австралийский борец Бронсон Рид умер в возрасте 38 лет",
@@ -498,7 +787,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T23:52:12Z",
+      "imageCheckedAt": "2026-11-29T04:48:15Z",
       "translations": {
         "ru": {
           "title": "«Окончательно трудный человек» Нигерии стал онлайн-мемом",
@@ -582,7 +871,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T23:52:12Z",
+      "imageCheckedAt": "2026-11-29T04:48:15Z",
       "translations": {
         "ru": {
           "title": "Индийская королева Тамаша, фанаты которой заплатили за шоу, которого никогда не было",
@@ -624,7 +913,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T23:52:12Z",
+      "imageCheckedAt": "2026-11-29T04:48:15Z",
       "translations": {
         "ru": {
           "title": "За впечатляющим подъемом Китая голоса, которые бросили ему вызов, говорят, что их заглушают.",
@@ -792,7 +1081,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T23:52:12Z",
+      "imageCheckedAt": "2026-11-29T04:48:15Z",
       "translations": {
         "ru": {
           "title": "Утомленный войной, но без признаков отступления, Киеву грозит еще одна карательная зима",
@@ -960,7 +1249,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T23:52:12Z",
+      "imageCheckedAt": "2026-11-29T04:48:15Z",
       "translations": {
         "ru": {
           "title": "Сильные штормы на День благодарения оставляют дороги затопленными, а деревья упали",
@@ -1086,7 +1375,7 @@
       "flagCode": "",
       "imageCredit": "",
       "imageType": "",
-      "imageCheckedAt": "2026-11-28T23:52:12Z",
+      "imageCheckedAt": "2026-11-29T04:48:15Z",
       "translations": {
         "ru": {
           "title": "Смертность от кори достигла исторического минимума, но США, Мексика и Боливия теряют статус элиминации.",
@@ -1128,7 +1417,7 @@
       "flagCode": "",
       "imageCredit": "",
       "imageType": "",
-      "imageCheckedAt": "2026-11-28T23:52:12Z",
+      "imageCheckedAt": "2026-11-29T04:48:15Z",
       "translations": {
         "ru": {
           "title": "World News in Brief: глава ООН осуждает атаки беспилотников в Кувейте, очаги голода, перемещение Кордофана, албанцы отказали Коста-Рике во въезде",
@@ -1160,7 +1449,7 @@
       "flagCode": "",
       "imageCredit": "",
       "imageType": "",
-      "imageCheckedAt": "2026-11-28T23:52:12Z",
+      "imageCheckedAt": "2026-11-29T04:48:15Z",
       "translations": {
         "ru": {
           "title": "16 дней активизма: УВКБ ООН предупреждает о значительном сокращении финансирования жизненно важных работ по защите",
@@ -1202,7 +1491,7 @@
       "flagCode": "",
       "imageCredit": "",
       "imageType": "",
-      "imageCheckedAt": "2026-11-28T23:52:12Z",
+      "imageCheckedAt": "2026-11-29T04:48:15Z",
       "translations": {
         "ru": {
           "title": "Помещение выживших в центр служб по борьбе с гендерным насилием",
@@ -1617,6 +1906,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-29T04:48:15Z",
       "translations": {
         "ru": {
           "title": "«Это невозможно»: Молодежь Испании в жилье накануне воскресных выборов",
@@ -2036,6 +2326,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-29T04:48:15Z",
       "translations": {
         "ru": {
           "title": "Зеленский задает вопросы о «странной дружбе» Трампа и Путина в интервью BBC",
@@ -2443,6 +2734,7 @@
       "flagCode": "",
       "imageCredit": "",
       "imageType": "",
+      "imageCheckedAt": "2026-11-29T04:48:15Z",
       "translations": {
         "ru": {
           "title": "«Приходите прямо сейчас»: Кризисный центр в Самарканде помогает женщинам избежать насилия",
@@ -7338,108 +7630,10 @@
       "flagCode": "",
       "imageCredit": "",
       "imageType": ""
-    },
-    {
-      "source": "un",
-      "publisher": "UN News",
-      "title": "World’s top court finds Myanmar guilty of genocide against Rohingya",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168836",
-      "published": "2026-11-19T12:00:00Z",
-      "summary": "The International Court of Justice, the principal judicial organ of the UN, delivered its judgment on Thursday in the case of The Gambia v. Myanmar on the application of the Genocide Convention, finding Myanmar responsible for the crime against the country’...",
-      "image": "",
-      "category": "news",
-      "locationLabel": "UN News",
-      "flagCode": "",
-      "imageCredit": "",
-      "imageType": ""
-    },
-    {
-      "source": "wto",
-      "publisher": "World Trade Organization",
-      "title": "Panama submits request to join Expansion of the Information Technology Agreement",
-      "url": "https://www.wto.org/english/news_e/news26_e/ita_19nov26_560_e.htm",
-      "published": "2026-11-19T00:00:00Z",
-      "summary": "Panama has submitted a request to join the 2015 Expansion of the Information Technology Agreement (ITA II), the Chair of the Committee of Participants on the Expansion of Trade in Information Technology Products, Mr Shih-Chun Weng of Chinese Taipei, informe...",
-      "image": "",
-      "category": "news",
-      "locationLabel": "World Trade Organization",
-      "flagCode": "",
-      "imageCredit": "",
-      "imageType": ""
-    },
-    {
-      "source": "wto",
-      "publisher": "World Trade Organization",
-      "title": "Applications open for WIPO-WTO Executive Programme on Intellectual Property Issues",
-      "url": "https://www.wto.org/english/news_e/news26_e/trip_19nov26_557_e.htm",
-      "published": "2026-11-19T00:00:00Z",
-      "summary": "The Secretariat of the World Intellectual Property Organization (WIPO) and the Secretariat of the World Trade Organization (WTO) are now accepting applications for the WIPO-WTO Executive Programme on Intellectual Property Issues for Senior Government Offici...",
-      "image": "",
-      "category": "news",
-      "locationLabel": "World Trade Organization",
-      "flagCode": "",
-      "imageCredit": "",
-      "imageType": ""
-    },
-    {
-      "source": "wto",
-      "publisher": "World Trade Organization",
-      "title": "Spotlight on trade fundamentals at annual WTO student event",
-      "url": "https://www.wto.org/english/news_e/news26_e/stud_19nov26_558_e.htm",
-      "published": "2026-11-19T00:00:00Z",
-      "summary": "Over 200 students joined policymakers, executives and thought leaders on 18 November at the WTO to discuss trade fundamentals at the WTO's annual student-only event on trade, titled WTO 101: Trade Rules!. Now in its third year, the event saw spirited discus...",
-      "image": "",
-      "category": "news",
-      "locationLabel": "World Trade Organization",
-      "flagCode": "",
-      "imageCredit": "",
-      "imageType": ""
-    },
-    {
-      "source": "ungeneva",
-      "publisher": "UN Geneva",
-      "title": "In Dialogue with the Republic of Moldova, Experts of the Committee against Torture Praise Protection Measures for Ukrainian Refugees, Ask about the Accommodation of Asylum Seekers and Prison Overcrowding",
-      "url": "https://www.ungeneva.org/en/news-media/meeting-summary/2026/11/examen-de-la-republique-de-moldova-au-comite-contre-la-torture",
-      "published": "2026-11-18T18:49:09Z",
-      "summary": "The Committee against Torture today concluded its consideration of the fourth periodic report of the Republic of Moldova, with Committee Experts praising the State’s protection measures for Ukrainian refugees and raising questions about the accommodation of...",
-      "image": "",
-      "category": "news",
-      "locationLabel": "UN Geneva",
-      "flagCode": "",
-      "imageCredit": "",
-      "imageType": ""
-    },
-    {
-      "source": "un",
-      "publisher": "UN News",
-      "title": "COP31 deadlock persists as countries launch new ‘climate reality check’",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168833",
-      "published": "2026-11-18T12:00:00Z",
-      "summary": "With the clock running down at COP31 in Antalya, countries on Wednesday launched a new global check on whether climate promises are being kept, even as ministers remained deadlocked over some of the summit’s toughest questions: who pays, how fast the world...",
-      "image": "",
-      "category": "news",
-      "locationLabel": "UN News",
-      "flagCode": "",
-      "imageCredit": "",
-      "imageType": ""
-    },
-    {
-      "source": "un",
-      "publisher": "UN News",
-      "title": "Patients running out of options as antibiotics stop working against common infections",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168832",
-      "published": "2026-11-18T12:00:00Z",
-      "summary": "Common bacteria are becoming highly resistant to front-line and even “last-resort” antibiotics, the UN World Health Organization (WHO) said on Wednesday, warning that the situation today is worse than it was in 2019.",
-      "image": "",
-      "category": "news",
-      "locationLabel": "UN News",
-      "flagCode": "",
-      "imageCredit": "",
-      "imageType": ""
     }
   ],
   "status": "partial",
-  "media_count": 145,
+  "media_count": 152,
   "sources": [
     "un",
     "bbc",
