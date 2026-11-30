@@ -1,6 +1,169 @@
 {
-  "updated_at": "2026-11-30T12:57:30Z",
+  "updated_at": "2026-11-30T16:20:07Z",
   "items": [
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss",
+      "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T15:46:43Z",
+      "summary": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ba17/live/1999d790-ecbe-11f1-99a1-253766e7ad8b.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-30T16:20:07Z",
+      "translations": {
+        "ru": {
+          "title": "Правые партии Испании стремятся сформировать коалицию, поскольку Санчес покидает Социалистическую партию из-за проигрыша на выборах",
+          "summary": "Народная партия Альберто Нуньеса Фейоо может получить большинство в Испании, если она будет работать с антииммиграционным Vox.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Les partis de droite espagnols cherchent à former une coalition alors que Sánchez quitte le Parti socialiste pour des pertes électorales",
+          "summary": "Le Parti populaire d'Alberto Núñez Feijóo peut commander une majorité en Espagne s'il travaille avec le Vox anti-immigration.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Los partidos de derecha de España buscan formar coalición mientras Sánchez renuncia al Partido Socialista por la pérdida electoral",
+          "summary": "El Partido Popular de Alberto Núñez Feijóo puede ordenar una mayoría en España si funciona con el Vox anti-inmigración.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "أحزاب (أسبانيا) يتطلعون لتشكيل تحالف بينما (سانشيز) يستقيل من الحزب الاشتراكي بسبب فقدان الإنتخابات",
+          "summary": "حزب شعب ألبرتو نونيز فيجو يمكن أن يكون الأغلبية في إسبانيا إذا كان يعمل مع مكافحة الهجرة فوكس.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "西班牙的右翼政党希望组成联盟,",
+          "summary": "Alberto Núñez Feijóo's People's Party 如果与反移民的Vox合作,则在西班牙可以控制多数.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
+      "url": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T15:42:06Z",
+      "summary": "The former French president was convicted of attempting to secure money from Libya for an election campaign.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e02e/live/cfe9fdc0-eccf-11f1-9bde-a990e3a760d4.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-30T16:20:07Z",
+      "translations": {
+        "ru": {
+          "title": "Суд отклонил апелляцию Саркози по делу о финансировании кампании в Ливии",
+          "summary": "Экс-президент Франции был осужден за попытку получить деньги из Ливии для избирательной кампании.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "La Cour rejette l'appel de Sarkozy dans l'affaire du financement de la campagne en Libye",
+          "summary": "L'ancien président français a été condamné pour avoir tenté d'obtenir de l'argent de la Libye pour une campagne électorale.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Tribunal rechaza la apelación de Sarkozy en el caso de financiación de la campaña en Libia",
+          "summary": "El ex presidente francés fue condenado por intentar obtener dinero de Libia para una campaña electoral.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "المحكمة ترفض استئناف ساركوزي في قضية تمويل الحملة في ليبيا",
+          "summary": "وأدين الرئيس الفرنسي السابق بمحاولة تأمين أموال من ليبيا من أجل حملة انتخابية.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "法院驳回萨科齐在利比亚竞选筹资案中的上诉",
+          "summary": "法国前总统被判定试图从利比亚获得竞选资金.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Spain's likely new leader looks to his right as coalition looms",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1pjx4nrqo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T15:36:37Z",
+      "summary": "Ties between the two forces must now intensify in order to form a new government - but their past relationship has been bumpy.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7cca/live/5c27db10-ecce-11f1-9bde-a990e3a760d4.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-30T16:20:07Z",
+      "translations": {
+        "ru": {
+          "title": "Новый лидер Испании смотрит вправо, когда надвигается коалиция",
+          "summary": "Связи между двумя силами должны усилиться, чтобы сформировать новое правительство, но их прошлые отношения были неровными.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Le nouveau leader de l'Espagne regarde à droite comme une coalition",
+          "summary": "Les liens entre les deux forces doivent maintenant s'intensifier pour former un nouveau gouvernement - mais leurs relations passées ont été cahoteuses.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Es probable que el nuevo líder de España se vea a su derecha mientras la coalición se teme",
+          "summary": "Los puntos entre las dos fuerzas deben intensificarse para formar un nuevo gobierno - pero su relación pasada ha sido conmovedora.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "قائد إسبانيا الجديد على الأرجح يتطلع إلى حقه كتحالف",
+          "summary": "ويجب الآن أن تكثف الحواجز بين القوتين من أجل تشكيل حكومة جديدة - ولكن علاقتهما السابقة كانت مأساوية.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "西班牙可能的新领导人视他为右派 联盟即将来临",
+          "summary": "两支部队之间现在必须加紧联系,以便组建新政府——但他们过去的关系一直很不顺利。",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
+      "url": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T14:28:39Z",
+      "summary": "Banning reports about the impact of attacks on critical infrastructure was unlikely to be effective, critics say.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3e4e/live/42f9ab40-eccf-11f1-99b6-a35a62fa4264.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-30T16:20:07Z",
+      "translations": {
+        "ru": {
+          "title": "Украина обуздала новостные сообщения о российских ударах, критикуемых группой свободы прессы",
+          "summary": "Запрет сообщений о влиянии атак на критическую инфраструктуру вряд ли будет эффективным, говорят критики.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Ukraine arrêt des reportages sur les grèves russes critiquées par le groupe de la liberté de la presse",
+          "summary": "Selon les critiques, il était peu probable que les rapports d'interdiction sur l'impact des attaques sur les infrastructures essentielles soient efficaces.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Ucrania detiene noticias sobre huelgas rusas criticadas por el grupo de libertad de prensa",
+          "summary": "Es poco probable que la prohibición de los informes sobre el impacto de los ataques en la infraestructura crítica sea eficaz, dicen los críticos.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "乌克兰遏制受到新闻自由团体批评的俄罗斯罢工新闻报道",
+          "summary": "批评者说,禁止攻击对关键基础设施的影响的报告不太可能有效。",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
     {
       "source": "bbc",
       "publisher": "BBC News",
@@ -14,7 +177,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T12:57:30Z",
+      "imageCheckedAt": "2026-11-30T16:20:07Z",
       "translations": {
         "ru": {
           "title": "Гана ограничивает вывод средств из банков кибератаками, нацеленными на финансовую систему",
@@ -46,7 +209,7 @@
     {
       "source": "bbc",
       "publisher": "BBC News",
-      "title": "New Mexico recaptures pregnant inmate who took control of police vehicle",
+      "title": "Pregnant inmate who took police vehicle recaptured in New Mexico",
       "url": "https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&at_campaign=rss",
       "published": "2026-11-30T12:15:33Z",
       "summary": "Rebecca Taylor made her escape last week while being taken back to prison from a prenatal appointment.",
@@ -56,7 +219,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T12:57:30Z",
+      "imageCheckedAt": "2026-11-30T16:20:07Z",
       "translations": {
         "ru": {
           "title": "В Нью-Мексико задержана беременная заключенная, взявшая под контроль полицейский автомобиль",
@@ -77,6 +240,179 @@
           "title": "新墨西哥州抓获控制警车的孕妇",
           "summary": "丽贝卡 Taylor上星期在被送回监狱时逃跑了",
           "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "سجين حامل اختطف سيارة شرطة في نيو مكسيكو",
+          "summary": "ريبيكا تايلور) جعلتها تهرب الأسبوع الماضي) بينما أعيدت للسجن من موعد ما قبل الولادة",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Russian tourist killed in South Africa hippo attack",
+      "url": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T12:09:09Z",
+      "summary": "The woman's husband witnessed the attack but he was unharmed, an official tells the BBC.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e16b/live/98721330-ecb3-11f1-8c26-c73f200610dd.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-30T16:20:07Z",
+      "translations": {
+        "ru": {
+          "title": "Российский турист погиб в Южной Африке в результате нападения гиппопотама",
+          "summary": "Муж женщины стал свидетелем нападения, но он был невредим, сообщает BBC.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Touriste russe tué en Afrique du Sud attaque hippo",
+          "summary": "Le mari de la femme a été témoin de l'attaque mais il n'a pas été blessé, dit un fonctionnaire à la BBC.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Turista ruso asesinado en Sudáfrica hipopótamo ataque",
+          "summary": "El marido de la mujer fue testigo del ataque, pero no fue herido, un oficial le dice a la BBC.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "سائح روسي قُتل في جنوب أفريقيا",
+          "summary": "زوج الإمرأة شهد الهجوم لكنه لم يصب بأذى، مسؤول يُخبر (بي بي سي).",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "在南非被击毙的俄罗斯游客",
+          "summary": "这名妇女的丈夫目睹了袭击,但他没有受到伤害,一位官员告诉了英国广播公司。",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "un",
+      "publisher": "UN News",
+      "title": "Security Council LIVE: First foreign troops cleared for Gaza as peace plan hangs in the balance",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168899",
+      "published": "2026-11-30T12:00:00Z",
+      "summary": "A year after the Security Council endorsed a US-brokered plan to end the war in Gaza overseen by a US-led Board of Peace, Israel has cleared the first international troops to enter the enclave – but only to disarm Hamas. Strikes continue, aid remains restri...",
+      "image": "",
+      "category": "news",
+      "locationLabel": "UN News",
+      "flagCode": "",
+      "imageCredit": "",
+      "imageType": "",
+      "imageCheckedAt": "2026-11-30T16:20:07Z",
+      "translations": {
+        "ru": {
+          "title": "Совет Безопасности: первые иностранные войска были выведены в Газу, поскольку мирный план висит на волоске",
+          "summary": "Спустя год после того, как Совет Безопасности одобрил план при посредничестве США по прекращению войны в Газе, контролируемый возглавляемым США Советом мира, Израиль освободил первые международные войска для входа в анклав, но только для разоружения ХАМАСа. Забастовки продолжаются, помощь остается на прежнем уровне...",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Conseil de sécurité EN VIGUEUR : Les premières troupes étrangères dédouanées pour Gaza alors que le plan de paix est en place",
+          "summary": "Un an après l'approbation par le Conseil de sécurité d'un plan négocié par les États-Unis pour mettre fin à la guerre à Gaza sous la supervision d'un conseil de paix dirigé par les États-Unis, Israël a libéré les premières troupes internationales à entrer dans l'enclave – mais seulement pour désarmer le Hamas. Les grèves se poursuivent, l'aide reste...",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Consejo de Seguridad VIVO: Primeras tropas extranjeras despejadas para Gaza mientras el plan de paz cuelga en el equilibrio",
+          "summary": "Un año después de que el Consejo de Seguridad aprobara un plan de Estados Unidos para poner fin a la guerra en Gaza supervisada por una Junta de Paz dirigida por Estados Unidos, Israel ha despejado a las primeras tropas internacionales para entrar en el enclave, pero sólo para desarmar a Hamas. Continúan las huelgas, la ayuda sigue descansando...",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "مجلس الأمن الخامس: القوات الأجنبية الأولى التي تمت تطهيرها من غزة كخطة سلام معلقة في التوازن",
+          "summary": "وبعد عام من إقرار مجلس الأمن خطة من الولايات المتحدة لإنهاء الحرب في غزة يشرف عليها مجلس السلام بقيادة الولايات المتحدة، قامت إسرائيل بتطهير أول قوات دولية من دخول الجيب - ولكن فقط لنزع سلاح حماس. الضربات مستمرة، المعونة لا تزال باقية...",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "安全理事会现场调查:第一批外国部队被清空加沙,因为和平计划悬于平衡之中",
+          "summary": "在安全理事会批准由美国调停的结束由美国领导的和平委员会监督的加沙战争的计划一年后,以色列清除了第一批进入飞地的国际部队 — — 但只是为了解除哈马斯的武装。 罢工还在继续 援助依然在继续...",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "un",
+      "publisher": "UN News",
+      "title": "Yemen: WFP scales up emergency aid as conflict fuels hunger and displacement",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168898",
+      "published": "2026-11-30T12:00:00Z",
+      "summary": "The UN World Food Programme (WFP) is ramping up emergency food and nutrition assistance in three governorates in southern Yemen as escalating conflict drives up hunger and displacement, it said on Monday.",
+      "image": "",
+      "category": "news",
+      "locationLabel": "UN News",
+      "flagCode": "",
+      "imageCredit": "",
+      "imageType": "",
+      "imageCheckedAt": "2026-11-30T16:20:07Z",
+      "translations": {
+        "ru": {
+          "title": "Йемен: ВПП расширяет масштабы чрезвычайной помощи, поскольку конфликты способствуют голоду и перемещению населения",
+          "summary": "Всемирная продовольственная программа ООН (ВПП) наращивает чрезвычайную продовольственную помощь и помощь в области питания в трех мухафазах на юге Йемена, поскольку эскалация конфликта приводит к голоду и перемещению населения.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Yémen : Le PAM étend l ' aide d ' urgence au fur et à mesure que les conflits alimentent la faim et les déplacements",
+          "summary": "Le Programme alimentaire mondial (PAM) des Nations Unies intensifie l'aide alimentaire et nutritionnelle d'urgence dans trois gouvernorats du sud du Yémen, alors que l'escalade du conflit entraîne la faim et le déplacement, a déclaré lundi.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Yemen: El PMA amplía la ayuda de emergencia a medida que alimenta el hambre y el desplazamiento de los conflictos",
+          "summary": "El Programa Mundial de Alimentos de las Naciones Unidas (PMA) está aumentando la asistencia alimentaria y nutricional de emergencia en tres provincias del sur del Yemen, ya que la intensificación de los conflictos aumenta el hambre y el desplazamiento, dijo el lunes.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "اليمن: يعمل برنامج الأغذية العالمي على توسيع نطاق المعونة في حالات الطوارئ حيث يغذي الصراع الجوع والتشريد",
+          "summary": "ويقوم برنامج الأغذية العالمي التابع للأمم المتحدة بحشد مساعدات غذائية وتغذية طارئة في ثلاث محافظات في جنوب اليمن، حيث يؤدي تصاعد النزاع إلى زيادة الجوع والتشريد، وهو ما قاله يوم الاثنين.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "也门:粮食计划署扩大紧急援助,因为冲突助长饥饿和流离失所",
+          "summary": "联合国世界粮食计划署(粮食计划署)正在也门南部三个省加强紧急粮食和营养援助,因为冲突升级会加剧饥饿和流离失所。",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "un",
+      "publisher": "UN News",
+      "title": "Ukraine: Thousands of homes at risk of confiscation in occupied regions",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168897",
+      "published": "2026-11-30T12:00:00Z",
+      "summary": "Thousands of Ukrainians who fled their homes during the full-scale Russian invasion now face having their property confiscated illegally, UN human rights monitors said on Monday.",
+      "image": "",
+      "category": "news",
+      "locationLabel": "UN News",
+      "flagCode": "",
+      "imageCredit": "",
+      "imageType": "",
+      "imageCheckedAt": "2026-11-30T16:20:07Z",
+      "translations": {
+        "ru": {
+          "title": "Украина: тысячи домов рискуют быть конфискованными в оккупированных регионах",
+          "summary": "Тысячи украинцев, которые покинули свои дома во время полномасштабного российского вторжения, теперь сталкиваются с незаконной конфискацией их имущества, заявили в понедельник наблюдатели ООН по правам человека.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Ukraine : Des milliers de foyers menacés de confiscation dans les régions occupées",
+          "summary": "Des milliers d'Ukrainiens qui ont fui leurs maisons lors de l'invasion russe à grande échelle se voient confisquer illégalement leurs biens, a déclaré lundi les observateurs des droits humains de l'ONU.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Ucrania: miles de hogares en riesgo de confiscación en las regiones ocupadas",
+          "summary": "Miles de ucranianos que huyeron de sus hogares durante la invasión rusa a gran escala enfrentan ahora haber confiscado ilegalmente sus bienes, dijeron los observadores de derechos humanos de las Naciones Unidas el lunes.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "أوكرانيا: آلاف المنازل المعرضة للمصادرة في المناطق المحتلة",
+          "summary": "The thousands of Ukrainians who fled their homes during the full-scale Russian invasion now face having their property confiscated illegally, UN human rights monitors said on Monday.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "乌克兰:被占领地区有被没收危险的数千所住房",
+          "summary": "在俄罗斯全面入侵期间逃离家园的数千名乌克兰人现在面临被非法没收财产,",
+          "method": "Argos Translate (machine translation; unofficial)"
         }
       }
     },
@@ -93,7 +429,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T12:57:30Z",
+      "imageCheckedAt": "2026-11-30T16:20:07Z",
       "translations": {
         "ru": {
           "title": "Почему президент Сенегала угрожает распустить парламент",
@@ -129,13 +465,13 @@
       "url": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
       "published": "2026-11-30T10:37:42Z",
       "summary": "Expert suggest the follow-up quakes after Saturday's tremors could last a week or two, while weakening over time.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5607/live/2a68dea0-eca9-11f1-b49d-d3d9eece4b14.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5ad6/live/264a1350-ecc4-11f1-99b6-a35a62fa4264.jpg",
       "category": "news",
       "locationLabel": "BBC News",
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T12:57:30Z",
+      "imageCheckedAt": "2026-11-30T16:20:07Z",
       "translations": {
         "ru": {
           "title": "Более 100 подземных толчков зафиксировано после землетрясения в Лос-Анджелесе",
@@ -177,7 +513,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T12:57:30Z",
+      "imageCheckedAt": "2026-11-30T16:20:07Z",
       "translations": {
         "ru": {
           "title": "Три вопроса, стоящие перед Дженсеном Хуангом из Nvidia, когда он предстает перед Конгрессом",
@@ -219,7 +555,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T12:57:30Z",
+      "imageCheckedAt": "2026-11-30T16:20:07Z",
       "translations": {
         "ru": {
           "title": "Моди возрождает законопроект, чтобы кардинально перекроить политическую карту Индии",
@@ -261,7 +597,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T12:57:30Z",
+      "imageCheckedAt": "2026-11-30T16:20:07Z",
       "translations": {
         "ru": {
           "title": "Ким Чен Ын посетит Китай, сообщают государственные СМИ",
@@ -345,7 +681,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T12:57:30Z",
+      "imageCheckedAt": "2026-11-30T16:20:07Z",
       "translations": {
         "ru": {
           "title": "Уилл Ким Чен Ын Визит ООН в Китай назначил встречу Трампа?",
@@ -387,7 +723,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T12:57:30Z",
+      "imageCheckedAt": "2026-11-30T16:20:07Z",
       "translations": {
         "ru": {
           "title": "Легенда Бразилии Неймар забил 500 голов",
@@ -429,7 +765,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T12:57:30Z",
+      "imageCheckedAt": "2026-11-30T16:20:07Z",
       "translations": {
         "ru": {
           "title": "Летать или летать? Как прошел чемпионат регби в дебютном году?",
@@ -471,7 +807,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T12:57:30Z",
+      "imageCheckedAt": "2026-11-30T16:20:07Z",
       "translations": {
         "ru": {
           "title": "В Чили арестовали 14 французских спортсменов за осквернение археологических памятников",
@@ -513,7 +849,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T12:57:30Z",
+      "imageCheckedAt": "2026-11-30T16:20:07Z",
       "translations": {
         "ru": {
           "title": "Sandpapergate: Может ли статистика отслеживания мяча рассказать нам, что произошло и когда?",
@@ -555,7 +891,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T12:57:30Z",
+      "imageCheckedAt": "2026-11-30T16:20:07Z",
       "translations": {
         "ru": {
           "title": "Крайне правые силы Испании впервые за 51 год",
@@ -597,7 +933,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T12:57:30Z",
+      "imageCheckedAt": "2026-11-30T16:20:07Z",
       "translations": {
         "ru": {
           "title": "\"Я не вернусь - я чуть не потерял свою жизнь\" Выжившие рассказали о переправах через Канарские острова",
@@ -681,7 +1017,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T12:57:30Z",
+      "imageCheckedAt": "2026-11-30T16:20:07Z",
       "translations": {
         "ru": {
           "title": "Что нужно знать об историческом суде над Родриго Дутерте",
@@ -718,7 +1054,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T12:57:30Z",
+      "imageCheckedAt": "2026-11-30T16:20:07Z",
       "translations": {
         "ru": {
           "title": "Мусетти лидирует в Италии в четвертом подряд Кубке Дэвиса",
@@ -760,7 +1096,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T12:57:30Z",
+      "imageCheckedAt": "2026-11-30T16:20:07Z",
       "translations": {
         "ru": {
           "title": "Северокорейский бум барбекю указывает на приток денежных средств от войны и киберпреступности",
@@ -886,7 +1222,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T12:57:30Z",
+      "imageCheckedAt": "2026-11-30T16:20:07Z",
       "translations": {
         "ru": {
           "title": "Около 2000 мигрантов прибывают на Крит на лодке с пятницы, сообщают греческие чиновники.",
@@ -1054,7 +1390,7 @@
       "flagCode": "",
       "imageCredit": "",
       "imageType": "",
-      "imageCheckedAt": "2026-11-30T12:57:30Z",
+      "imageCheckedAt": "2026-11-30T16:20:07Z",
       "translations": {
         "ru": {
           "title": "Каждая капля имеет значение: Почему мир собирается в Абу-Даби, чтобы поговорить о воде",
@@ -1096,7 +1432,7 @@
       "flagCode": "",
       "imageCredit": "",
       "imageType": "",
-      "imageCheckedAt": "2026-11-30T12:57:30Z",
+      "imageCheckedAt": "2026-11-30T16:20:07Z",
       "translations": {
         "ru": {
           "title": "Глава ООН «возмущен» убийством двух сотрудников MSF в больнице Газы",
@@ -1133,7 +1469,6 @@
       "flagCode": "",
       "imageCredit": "",
       "imageType": "",
-      "imageCheckedAt": "2026-11-30T12:57:30Z",
       "translations": {
         "ru": {
           "title": "От Балтимора до Таджикистана: как молодой инноватор борется с глобальным водным кризисом",
@@ -1212,7 +1547,6 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T12:57:30Z",
       "translations": {
         "ru": {
           "title": "Почему выборы в Испании так важны",
@@ -1548,7 +1882,6 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T12:57:30Z",
       "translations": {
         "ru": {
           "title": "Полет прервал посадку в Лос-Анджелесе из-за землетрясения",
@@ -1911,7 +2244,6 @@
       "flagCode": "",
       "imageCredit": "",
       "imageType": "",
-      "imageCheckedAt": "2026-11-30T12:57:30Z",
       "translations": {
         "ru": {
           "title": "Трибунал отклонил заявку Аргентины на прекращение бурения нефтяных скважин на Фолклендских островах (Мальвинас)",
@@ -3711,6 +4043,47 @@
       }
     },
     {
+      "source": "wto",
+      "publisher": "World Trade Organization",
+      "title": "Plastics Dialogue concludes first round of technical discussions after MC14",
+      "url": "https://www.wto.org/english/news_e/news26_e/ppesp_27nov26_568_e.htm",
+      "published": "2026-11-27T00:00:00Z",
+      "summary": "At a meeting on 27 November, WTO members participating in the Dialogue on Plastics Pollution and Environmentally Sustainable Plastics Trade (DPP) concluded the first round of technical discussions for 2026, following discussions on three areas of work: sust...",
+      "image": "",
+      "category": "news",
+      "locationLabel": "World Trade Organization",
+      "flagCode": "",
+      "imageCredit": "",
+      "imageType": "",
+      "translations": {
+        "ru": {
+          "title": "Plastics Dialogue завершил первый раунд технических дискуссий после MC14",
+          "summary": "На встрече 27 ноября члены ВТО, участвующие в Диалоге по загрязнению пластмасс и экологически устойчивой торговле пластмассами (DPP), завершили первый раунд технических дискуссий на 2026 год, после обсуждения трех областей работы:",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Plastics Dialogue conclut la première série de discussions techniques après MC14",
+          "summary": "Lors d'une réunion tenue le 27 novembre, les membres de l'OMC participant au Dialogue sur la pollution des plastiques et le commerce durable des plastiques dans l'environnement (DPP) ont conclu la première série de discussions techniques pour 2026, à la suite de discussions...",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Diálogo de plástico concluye la primera ronda de discusiones técnicas después del MC14",
+          "summary": "En una reunión celebrada el 27 de noviembre, los miembros de la OMC que participaron en el Diálogo sobre la Contaminación del Plástico y el Comercio de Plásticos Ambientalmente Sostenibles (DPP) concluyeron la primera ronda de debates técnicos para 2026, tras las deliberaciones sobre tres esferas de trabajo: sust...",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "يختتم الحوار البلاستيكي الجولة الأولى من المناقشات التقنية بعد انعقاد الدورة الرابعة عشرة للمؤتمر الوزاري العالمي",
+          "summary": "وفي اجتماع عُقد في 27 تشرين الثاني/نوفمبر، اختتم أعضاء منظمة التجارة العالمية المشاركون في الحوار بشأن التلوث البلاستيكي والتجارة البلاستيكية المستدامة بيئياً الجولة الأولى من المناقشات التقنية لعام 2026، عقب مناقشات أجريت بشأن ثلاثة مجالات عمل هي:",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "MC14后第一轮技术讨论结束",
+          "summary": "在11月27日的一次会议上,参加关于可塑性污染和环境上可持续的可塑性贸易的对话的世贸组织成员在讨论了三个工作领域之后,结束了2026年的第一轮技术讨论:sust.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
       "source": "bbc",
       "publisher": "BBC News",
       "title": "My dad's watch stopped the moment he died - I found it in the ashes of Hong Kong tower fire",
@@ -3926,7 +4299,29 @@
       "locationLabel": "UN Geneva",
       "flagCode": "",
       "imageCredit": "",
-      "imageType": ""
+      "imageType": "",
+      "translations": {
+        "ru": {
+          "title": "Эксперты Комитета против пыток хвалят Анголу за подготовку национальной полиции по вопросам запрещения пыток, поднимают вопросы по обвинениям в чрезмерном применении силы против протестующих и переполненности тюрем",
+          "summary": "Сегодня Комитет против пыток завершил рассмотрение первоначального доклада Анголы, в котором эксперты Комитета хвалят Анголу за включение образования в области прав человека в учебную программу национальной полиции, включая запрещение пыток.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Des experts du Comité contre la torture louent l'Angola pour la formation de la police nationale sur l'interdiction de la torture, soulèvent des questions sur les allégations d'usage excessif de la force contre les manifestants et la surpopulation carcérale",
+          "summary": "Le Comité contre la torture a achevé aujourd'hui l'examen du rapport initial de l'Angola, les experts du Comité louant l'Angola pour avoir intégré l'éducation aux droits de l'homme dans les programmes de la police nationale, y compris l'interdiction de la torture...",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Expertos del Comité contra la Tortura elogian a Angola por capacitar a la Policía Nacional sobre la Prohibición de la Tortura, plantear preguntas sobre las denuncias de uso excesivo de la fuerza contra los manifestantes y el hacinamiento en las cárceles",
+          "summary": "El Comité contra la Tortura concluyó hoy su examen del informe inicial de Angola, y los expertos del Comité encomiaron a Angola por incorporar la educación en materia de derechos humanos en el plan de estudios de la policía nacional, incluida la prohibición de la tortura...",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "安哥拉对国家警察进行禁止酷刑的培训,就对抗议者和监狱过度拥挤者过度使用武力的指控提出问题。",
+          "summary": "禁止酷刑委员会今天结束了对安哥拉初次报告的审议,委员会专家赞扬安哥拉将人权教育纳入国家警察的课程,包括禁止酷刑.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
     },
     {
       "source": "bbc",
@@ -3982,7 +4377,34 @@
       "locationLabel": "UN Geneva",
       "flagCode": "",
       "imageCredit": "",
-      "imageType": ""
+      "imageType": "",
+      "translations": {
+        "ru": {
+          "title": "Международный день солидарности с палестинским народом будет отмечаться во Дворце Наций 30 ноября 2026 года.",
+          "summary": "В понедельник, 30 ноября, во Дворце Наций состоится специальная встреча, посвященная ежегодному празднованию Международного дня солидарности с палестинским народом. Генеральный директор Отделения Организации Объединенных Наций в Женеве Татьяна Валовая...",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Journée internationale de solidarité avec le peuple palestinien devant être célébrée au Palais des Nations le 30 novembre 2026",
+          "summary": "Une réunion spéciale aura lieu au Palais des Nations le lundi 30 novembre pour marquer la célébration annuelle de la Journée internationale de solidarité avec le peuple palestinien. Tatiana Valovaya, Directrice générale de l'Office des Nations Unies à Genève,...",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Día Internacional de Solidaridad con el Pueblo Palestino que se celebrará en el Palacio de las Naciones el 30 de noviembre de 2026",
+          "summary": "El lunes 30 de noviembre se celebrará en el Palacio de las Naciones una reunión especial para conmemorar la celebración anual del Día Internacional de Solidaridad con el Pueblo Palestino. Tatiana Valovaya, Directora General de la Oficina de las Naciones Unidas en Ginebra,...",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "اليوم الدولي للتضامن مع الشعب الفلسطيني الذي سيحتفل به في قصر الأمم في 30 تشرين الثاني/نوفمبر 2026",
+          "summary": "سيعقد اجتماع خاص في قصر الأمم يوم الاثنين، ٣٠ تشرين الثاني/نوفمبر للاحتفال السنوي باليوم الدولي للتضامن مع الشعب الفلسطيني. تاتيانا فالوفايا، المدير العام لمكتب الأمم المتحدة في جنيف،",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "2026年11月30日在万国宫纪念声援巴勒斯坦人民国际日",
+          "summary": "定于11月30日星期一在万国宫举行一次特别会议,纪念声援巴勒斯坦人民国际日。 联合国日内瓦办事处总干事塔蒂安娜·瓦洛瓦亚将.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
     },
     {
       "source": "bbc",
@@ -5181,6 +5603,47 @@
       }
     },
     {
+      "source": "wto",
+      "publisher": "World Trade Organization",
+      "title": "Members consider pragmatic approaches to talks on special and differential treatment",
+      "url": "https://www.wto.org/english/news_e/news26_e/devel_26nov26_567_e.htm",
+      "published": "2026-11-26T00:00:00Z",
+      "summary": "Following decisions taken earlier this year at the 14th Ministerial Conference (MC14) and by the General Council on special and different treatment (S&DT), WTO members met on 26 November 2026 to consider practical approaches to two proposals from the Group...",
+      "image": "",
+      "category": "news",
+      "locationLabel": "World Trade Organization",
+      "flagCode": "",
+      "imageCredit": "",
+      "imageType": "",
+      "translations": {
+        "ru": {
+          "title": "Участники рассматривают прагматичные подходы к переговорам по особому и дифференцированному обращению",
+          "summary": "После решений, принятых ранее в этом году на 14-й Министерской конференции (MC14) и Генеральным советом по специальному и различному режиму (S&DT), члены ВТО встретились 26 ноября 2026 года для рассмотрения практических подходов к двум предложениям Группы.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Les membres envisagent des approches pragmatiques des discussions sur le traitement spécial et différencié",
+          "summary": "Suite aux décisions prises plus tôt cette année lors de la 14e Conférence ministérielle (MC14) et par le Conseil général sur le traitement spécial et différent (S&DT), les membres de l'OMC se sont réunis le 26 novembre 2026 pour examiner les approches pratiques de deux propositions du Groupe...",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Los miembros consideran enfoques pragmáticos para las conversaciones sobre el trato especial y diferenciado",
+          "summary": "A raíz de las decisiones adoptadas a principios de este año en la 14a Conferencia Ministerial (MC14) y por el Consejo General sobre un trato especial y diferente (S sensibleDT), los miembros de la OMC se reunieron el 26 de noviembre de 2026 para examinar enfoques prácticos de dos propuestas del Grupo...",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "ينظر الأعضاء في النهج العملية للمحادثات بشأن المعاملة الخاصة والتفضيلية",
+          "summary": "وفي أعقاب القرارات التي اتخذت في وقت سابق من هذا العام في المؤتمر الوزاري الرابع عشر والمجلس العام المعني بالمعاملة الخاصة والمختلفة (SDT)، اجتمع أعضاء منظمة التجارة العالمية في 26 تشرين الثاني/نوفمبر 2026 للنظر في النهج العملية لمقترحين من الفريق.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "成员们考虑就特殊和差别待遇问题采取务实办法",
+          "summary": "继今年早些时候第十四届部长级会议(MC14)和总理事会就特殊和不同待遇(特殊和差别待遇)作出决定后,世贸组织成员于2026年11月26日举行会议,审议对专家组的两项建议采取的实际做法.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
       "source": "bbc",
       "publisher": "BBC News",
       "title": "A renovation was meant to improve these Hong Kong homes - it ended in a blaze that killed 168",
@@ -5567,7 +6030,29 @@
       "locationLabel": "UN Geneva",
       "flagCode": "",
       "imageCredit": "",
-      "imageType": ""
+      "imageType": "",
+      "translations": {
+        "ru": {
+          "title": "В диалоге с Белизом эксперты Комитета против пыток приветствуют усилия по созданию национального правозащитного учреждения, спрашивают о задержаниях в условиях чрезвычайного положения и тюремных условий.",
+          "summary": "Сегодня Комитет против пыток завершил рассмотрение второго периодического доклада Белиза, в котором эксперты Комитета приветствовали усилия государства по созданию национального правозащитного учреждения и подняли вопросы о задержаниях под стражей.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "En dialogue avec le Belize, les experts du Comité contre la torture se félicitent des efforts déployés pour créer une institution nationale des droits de l ' homme, s ' enquérir des détentions dans les conditions d ' urgence et de détention",
+          "summary": "Le Comité contre la torture a achevé aujourd'hui l'examen du deuxième rapport périodique du Belize, les experts du Comité se félicitant des efforts déployés par l'État pour créer une institution nationale des droits de l'homme et soulevant des questions sur les détentions en vertu du ...",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "En diálogo con Belice, los expertos del Comité contra la Tortura acogen con beneplácito los esfuerzos por establecer una institución nacional de derechos humanos, preguntan sobre las detenciones en el marco del estado de emergencia y las condiciones penitenciarias",
+          "summary": "El Comité contra la Tortura concluyó hoy su examen del segundo informe periódico de Belice, y los expertos del Comité acogieron con beneplácito los esfuerzos del Estado por establecer una institución nacional de derechos humanos y plantear preguntas sobre las detenciones...",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "在与伯利兹的对话中,禁止酷刑委员会的专家欢迎努力建立一个国家人权机构,询问紧急状态和监狱条件下的拘留情况。",
+          "summary": "禁止酷刑委员会今天结束了对伯利兹第二次定期报告的审议,委员会专家欢迎该国努力建立一个国家人权机构,并提出了根据C.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
     },
     {
       "source": "bbc",
@@ -6781,7 +7266,34 @@
       "locationLabel": "World Trade Organization",
       "flagCode": "",
       "imageCredit": "World Trade Organization",
-      "imageType": "publisher-selected page image"
+      "imageType": "publisher-selected page image",
+      "translations": {
+        "ru": {
+          "title": "Услуги отечественного регулирования вступают в силу для Казахстана",
+          "summary": "25 ноября Казахстан уведомил членов ВТО о том, что после завершения процедур внутреннего утверждения дисциплины внутреннего регулирования в сфере услуг вступили в законную силу и были включены в график Казахстана в соответствии с Общим регламентом.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Les disciplines de réglementation nationale des services entrent en vigueur pour le Kazakhstan",
+          "summary": "Le 25 novembre, le Kazakhstan a notifié aux membres de l'OMC qu'à la suite de l'achèvement de ses procédures d'approbation intérieure, les disciplines relatives à la réglementation intérieure des services avaient pris effet sur le plan juridique et avaient été incorporées à la liste du Kazakhstan dans le cadre de l'Accord général...",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Los servicios de regulación interna entran en vigor para Kazajstán",
+          "summary": "El 25 de noviembre, Kazajstán notificó a los miembros de la OMC que, tras la conclusión de sus procedimientos nacionales de aprobación, las disciplinas sobre los servicios de regulación interna habían tenido efecto legal y se habían incorporado al programa de Kazajstán en el marco del...",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "بدء نفاذ ضوابط التنظيم المحلي للخدمات في كازاخستان",
+          "summary": "وفي 25 تشرين الثاني/نوفمبر، أخطرت كازاخستان أعضاء منظمة التجارة العالمية بأنه، بعد الانتهاء من إجراءات الموافقة المحلية، أصبحت الضوابط المفروضة على التنظيم المحلي للخدمات سارية قانوناً وأُدمجت في جدول كازاخستان بموجب البند العام.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "服务业 国内监管纪律对哈萨克斯坦生效",
+          "summary": "11月25日,哈萨克斯坦通知世贸组织成员国,国内审批程序结束后,服务业国内监管的纪律已产生法律效力,并被纳入了\"通则Agr\"下哈萨克斯坦的时间表. .",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
     },
     {
       "source": "bbc",
@@ -7709,422 +8221,10 @@
           "method": "Argos Translate (machine translation; unofficial)"
         }
       }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "What Jensen Huang's return teaches China's Xi about Trump",
-      "url": "https://www.bbc.co.uk/news/articles/c63rgpy50x98o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-24T07:26:27Z",
-      "summary": "Huang being back at the helm of Nvidia is no guarantee of relief for Beijing.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/47a8/live/2d61caf0-e7d5-11f1-939f-471cde339c0e.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "translations": {
-        "ru": {
-          "title": "Чему возвращение Дженсена Хуана учит Си Цзиньпина о Трампе",
-          "summary": "Возвращение Хуана во главе Nvidia не является гарантией облегчения для Пекина.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Ce que le retour de Jensen Huang enseigne au Chinois Xi sur Trump",
-          "summary": "Le retour de Huang à la tête de Nvidia n'est pas une garantie de secours pour Pékin.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Lo que el regreso de Jensen Huang enseña a Xi de China sobre Trump",
-          "summary": "Huang volviendo al frente de Nvidia no es garantía de alivio para Beijing.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "ما تعلمه عودة (جينسن هوانغ) عن (ترامب)",
-          "summary": "(هوانغ) يعود إلى (نافيديا) ليس ضماناً لراحة (بكين)",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "Jensen Huang的归来让中国习近平了解特朗普",
-          "summary": "黄帝重掌恩维地亚,不能保证北京得到平息.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "Bangladesh's ex-PM Sheikh Hasina says she plans to return on 16 December",
-      "url": "https://www.bbc.co.uk/news/articles/c60rk1yj07xeo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-24T06:23:01Z",
-      "summary": "Hasina has spoken several times of her desire to return, but this is the first time she has set a date.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5191/live/b1f565b0-e7c1-11f1-b55c-09f84acff1b4.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "translations": {
-        "ru": {
-          "title": "Экс-премьер Бангладеш Шейх Хасина планирует вернуться 16 декабря",
-          "summary": "Хасина несколько раз говорила о своем желании вернуться, но это первый раз, когда она назначила дату.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "L'ex-PM du Bangladesh Sheikh Hasina dit qu'elle prévoit de rentrer le 16 décembre",
-          "summary": "Hasina a parlé plusieurs fois de son désir de revenir, mais c'est la première fois qu'elle fixe une date.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "La ex-PM de Bangladesh Sheikh Hasina dice que planea regresar el 16 de diciembre",
-          "summary": "Hasina ha hablado varias veces de su deseo de regresar, pero esta es la primera vez que ha fijado una cita.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "رئيس وزراء بنغلاديش السابق الشيخ (هاسينا) تقول أنها تخطط للعودة في 16 كانون الأول/ديسمبر",
-          "summary": "لقد تحدثت هاسينا عدة مرات عن رغبتها في العودة، ولكن هذه هي المرة الأولى التي تحدد فيها موعدا.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "孟加拉国前人民党主席谢赫·哈西娜表示,她计划于12月16日回国。",
-          "summary": "哈西娜多次表示她希望回归,但这是她第一次设定约会.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "Cheers and applause as Jensen Huang returns to Nvidia office",
-      "url": "https://www.bbc.co.uk/news/videos/ckedq2edqegzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-24T01:21:41Z",
-      "summary": "BBC's Lily Jamali reports from Nvidia's headquarters, where she gauges the reaction to Huang's return after Trump says he brokered a deal.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/59b8/live/43f09a20-e808-11f1-99b6-a35a62fa4264.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "translations": {
-        "ru": {
-          "title": "Веселье и аплодисменты, когда Дженсен Хуанг возвращается в офис Nvidia",
-          "summary": "Лили Джамали из BBC сообщает из штаб-квартиры Nvidia, где она оценивает реакцию на возвращение Хуанга после того, как Трамп сказал, что он заключил сделку.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Santé et applaudissements comme Jensen Huang revient au bureau de Nvidia",
-          "summary": "Lily Jamali de la BBC rapporte du siège de Nvidia, où elle mesure la réaction au retour de Huang après Trump dit avoir négocié un marché.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Saludos y aplausos mientras Jensen Huang regresa a la oficina de Nvidia",
-          "summary": "Lily Jamali de BBC reporta desde la sede de Nvidia, donde valora la reacción al regreso de Huang después de que Trump diga que ha negociado un trato.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "نخب وتصفيق عودة جينسين هوانغ إلى مكتب نفيديا",
-          "summary": "(بي بي سي) أبلغت (ليلي جامالي) من مقر (نافيديا) حيث تقيّم ردّة فعل عودة (هانغ) بعد أن قالت (ترامب) أنّه عقد صفقة",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "黄詹森回到恩维迪亚办公室时干杯并鼓掌",
-          "summary": "BBC的Lily Jamali从Nvidia总部报道,她在特朗普称他促成交易后,对黄帝归来的反应进行了度量.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "King Charles and Elton John pay tribute to Australian music legend Molly Meldrum",
-      "url": "https://www.bbc.co.uk/news/articles/c3qj57rkd2k1o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-24T00:23:25Z",
-      "summary": "The promoter and broadcaster helped define the music tastes of Australians for decades.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0cfc/live/c3bcfc70-e6ce-11f1-a9db-c39c38a2d17c.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "translations": {
-        "ru": {
-          "title": "Король Чарльз и Элтон Джон почтили память австралийской музыкальной легенды Молли Мелдрум",
-          "summary": "Промоутер и телеведущий десятилетиями определяли музыкальные вкусы австралийцев.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Le roi Charles et Elton John rendent hommage à la légende musicale australienne Molly Meldrum",
-          "summary": "Le promoteur et le radiodiffuseur ont contribué à définir les goûts musicaux des Australiens pendant des décennies.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "El rey Carlos y Elton John rinden homenaje a la leyenda de música australiana Molly Meldrum",
-          "summary": "El promotor y emisor ayudó a definir los gustos musicales de los australianos durante décadas.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "الملك (تشارلز) و(إلتون جون) يشيدان بالأسطورة الموسيقية الأسترالية (مولي ميلدروم)",
-          "summary": "The promoter and broadcaster helped define the music whs of Australians for decades.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "查尔斯国王和埃尔顿约翰向澳大利亚音乐传奇莫利·梅尔德鲁姆致敬",
-          "summary": "推动者和播音员帮助定义了几十年来澳大利亚人的音乐口味.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "Dad who discovered daughter's murder on Facebook feels ignored by South African police",
-      "url": "https://www.bbc.co.uk/news/articles/cqglr0d5jejxo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-24T00:02:15Z",
-      "summary": "South African communities tell the BBC of measures they're taking to keep women safe after a wave of horrific killings.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2542/live/90680630-e737-11f1-99a1-253766e7ad8b.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "translations": {
-        "ru": {
-          "title": "Отец, который обнаружил убийство дочери на Facebook, чувствует себя проигнорированным южноафриканской полицией",
-          "summary": "Южноафриканские общины сообщают Би-би-си о мерах, которые они принимают для обеспечения безопасности женщин после волны ужасных убийств.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Papa qui a découvert le meurtre de sa fille sur Facebook se sent ignoré par la police sud-africaine",
-          "summary": "Les communautés sud-africaines disent à la BBC qu'elles prennent des mesures pour protéger les femmes après une vague de meurtres horribles.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Papá que descubrió el asesinato de hija en Facebook se siente ignorado por la policía sudafricana",
-          "summary": "Las comunidades sudafricanas informan a la BBC de las medidas que están tomando para mantener a las mujeres a salvo después de una ola de asesinatos horribles.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "أبي الذي اكتشف مقتل ابنته في الفيسبوك يشعر بالتجاهل من شرطة جنوب أفريقيا",
-          "summary": "المجتمعات المحلية في جنوب أفريقيا تخبر هيئة الإذاعة البريطانية عن التدابير التي تتخذها للحفاظ على سلامة النساء بعد موجة من القتل الرهيب.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "在Facebook上发现女儿被谋杀的爸爸觉得被南非警方忽略了",
-          "summary": "南非社区告诉英国广播公司,他们正在采取措施,在恐怖的杀戮浪潮后保障妇女的安全。",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "wto",
-      "publisher": "World Trade Organization",
-      "title": "Brazil requests dispute panel regarding additional duties imposed by the United States",
-      "url": "https://www.wto.org/english/news_e/news26_e/dsb_24nov26_563_e.htm",
-      "published": "2026-11-24T00:00:00Z",
-      "summary": "At a meeting of the Dispute Settlement Body (DSB) on 24 November, members considered a request from Brazil for the establishment of a dispute panel to review additional US duties on products originating in Brazil as a result of two investigations by the Uni...",
-      "image": "https://www.wto.org/images/img_index/photos/gavel-and-scales-of-justice-on-a-desk-2026-09-22-07-31-15-utc_lg.jpg",
-      "category": "news",
-      "locationLabel": "World Trade Organization",
-      "flagCode": "",
-      "imageCredit": "World Trade Organization",
-      "imageType": "publisher-selected page image",
-      "translations": {
-        "ru": {
-          "title": "Бразилия просит комиссию по спорам о дополнительных пошлинах, введенных Соединенными Штатами",
-          "summary": "На заседании органа по разрешению споров (DSB) 24 ноября члены рассмотрели просьбу Бразилии о создании группы по рассмотрению споров для рассмотрения дополнительных пошлин США на продукты, происходящие из Бразилии, в результате двух расследований, проведенных организацией.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Le Brésil demande à un groupe spécial de connaître des droits supplémentaires imposés par les États-Unis",
-          "summary": "Lors d'une réunion de l'Organe de règlement des différends (ORD), le 24 novembre, les membres ont examiné une demande du Brésil en vue de la création d'un groupe spécial de règlement des différends chargé d'examiner les droits additionnels des États-Unis sur les produits originaires du Brésil à la suite de deux enquêtes...",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Brasil solicita un panel de disputas sobre las obligaciones adicionales impuestas por los Estados Unidos",
-          "summary": "En una reunión del Órgano de Solución de Diferencias, celebrada el 24 de noviembre, los miembros examinaron una solicitud del Brasil de que se estableciera un grupo de debate para examinar las obligaciones adicionales de los Estados Unidos en relación con los productos originarios del Brasil como resultado de dos investigaciones realizadas por la...",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "تطلب البرازيل إلى فريق المنازعات بشأن الواجبات الإضافية التي تفرضها الولايات المتحدة",
-          "summary": "وفي اجتماع لهيئة تسوية المنازعات، عقد في 24 تشرين الثاني/نوفمبر، نظر الأعضاء في طلب من البرازيل بإنشاء فريق نزاع لاستعراض واجبات الولايات المتحدة الإضافية على المنتجات الناشئة في البرازيل نتيجة تحقيقين أجراهما الاتحاد.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "巴西请求就美国规定的额外义务问题设立争端小组。",
-          "summary": "在11月24日的争端解决机构(DSB)一次会议上,成员们审议了巴西的请求,即设立一个争端小组,审查美国对Uni公司两次调查后产自巴西的产品的额外关税.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "Outrage after ICE arrest father and daughter at Seattle airport",
-      "url": "https://www.bbc.co.uk/news/videos/crd910g5x882o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-23T22:59:07Z",
-      "summary": "ICE officers arrested two passengers, a father and daughter, as they were boarding a flight in Seattle on Saturday.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1167/live/142d5c60-e790-11f1-99a1-253766e7ad8b.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-24T23:40:00Z",
-      "translations": {
-        "ru": {
-          "title": "Возмущение после ареста отца и дочери в аэропорту Сиэтла",
-          "summary": "Сотрудники ICE арестовали двух пассажиров, отца и дочь, когда они садились на рейс в Сиэтле в субботу.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Outrage après l'arrestation du père et de la fille de l'ICE à l'aéroport de Seattle",
-          "summary": "Les officiers de l'ICE ont arrêté deux passagers, un père et une fille, alors qu'ils embarquaient à Seattle samedi.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Extranjero después de la detención de ICE padre e hija en el aeropuerto de Seattle",
-          "summary": "Los oficiales de ICE arrestaron a dos pasajeros, un padre e hija, mientras viajaban en Seattle el sábado.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "غضب بعد إلقاء القبض على الأب وابنته في مطار سياتل",
-          "summary": "اعتقل ضابطان من الشرطة الدولية مسافرين، أب وابنة، لأنهم كانوا يستقلون رحلة في سياتل يوم السبت.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "ICE在西雅图机场逮捕父女之后的愤怒",
-          "summary": "ICE官员逮捕了两名乘客,一名父亲和女儿,因为他们星期六在西雅图登机.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "Gisèle Pelicot 'humiliated' after nude photos sent to media to promote book",
-      "url": "https://www.bbc.co.uk/news/articles/cm3eg502nxw2o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-23T21:24:47Z",
-      "summary": "The publisher of an essay on coercive control apologises for \"an unfortunate and inappropriate communication\".",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b1cd/live/0fff68f0-e776-11f1-a8a9-d7c9e8a923b4.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "translations": {
-        "ru": {
-          "title": "Жизель Пеликот «унижена» после обнаженных фотографий, отправленных в СМИ для продвижения книги",
-          "summary": "Издатель эссе о принудительном контроле извиняется за «неприятное и неуместное общение».",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Gisèle Pelicot 'humilié' après des photos nues envoyées aux médias pour promouvoir le livre",
-          "summary": "L'éditeur d'un essai sur le contrôle coercitif s'excuse pour \"une communication malheureuse et inappropriée\".",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Gisèle Pelicot 'humiliated' después de las fotos desnudas enviadas a los medios para promover el libro",
-          "summary": "El editor de un ensayo sobre disculpas de control coercitivo por \"una comunicación desafortunada e inapropiada\".",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "(جيزيل بيليشوت) تم إهانته بعد إرسال صور عارية إلى وسائل الإعلام",
-          "summary": "ناشر مقالة عن السيطرة الإجبارية يعتذر عن اتصال سيء وغير لائق",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "Gisèle Pelicot在给媒体宣传书籍的裸照后,",
-          "summary": "一篇关于强制控制的文章的出版者对\"不幸而不当的沟通\"表示歉意.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "UK sanctions top Myanmar military leaders after Rohingya genocide ruling",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy4ng1rznxo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-23T21:03:34Z",
-      "summary": "The UK is joined by several other nations in recognising an ICJ ruling that Myanmar carried out genocide.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/46f8/live/11f74480-e77a-11f1-978f-df545a5c5c20.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-24T15:35:04Z",
-      "translations": {
-        "ru": {
-          "title": "Британские санкции возглавили военные лидеры Мьянмы после решения о геноциде рохинджа",
-          "summary": "К Великобритании присоединились несколько других стран, признавших решение Международного суда о том, что Мьянма осуществила геноцид.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Le Royaume-Uni sanctionne les dirigeants militaires du Myanmar après le génocide de Rohingya",
-          "summary": "Le Royaume-Uni est rejoint par plusieurs autres nations pour reconnaître une décision de la CIJ selon laquelle le Myanmar a commis un génocide.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "El Reino Unido impone sanciones a los líderes militares de Myanmar después del fallo del genocidio de Rohingya",
-          "summary": "El Reino Unido se une a varias otras naciones para reconocer un fallo de la CIJ que Myanmar llevó a cabo el genocidio.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "الجزاءات التي تفرضها المملكة المتحدة على كبار القادة العسكريين في ميانمار بعد حكم روهينغيا بالإبادة الجماعية",
-          "summary": "وانضمت إلى المملكة المتحدة عدة دول أخرى في الاعتراف بقرار من محكمة العدل الدولية بأن ميانمار نفذت الإبادة الجماعية.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "在罗辛亚种族灭绝统治后,",
-          "summary": "联合王国与其他一些国家一道承认国际法院关于缅甸实施种族灭绝的裁决。",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "What strike on Russian ship in Libya says about spread of Ukraine war",
-      "url": "https://www.bbc.co.uk/news/articles/cm894p88jzxpo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-23T20:48:35Z",
-      "summary": "Ukraine's sinking of a Russian battleship at a port in Libya raises the stakes of the war a notch, writes Frank Gardner.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/363b/live/dab0da20-e771-11f1-99a1-253766e7ad8b.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "translations": {
-        "ru": {
-          "title": "Что удар по российскому кораблю в Ливии говорит о распространении войны на Украине",
-          "summary": "Потопление Украиной российского линкора в порту в Ливии повышает ставки войны, пишет Фрэнк Гарднер.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Ce que frappe sur le navire russe en Libye dit de la propagation de la guerre en Ukraine",
-          "summary": "Le naufrage par l'Ukraine d'un navire de guerre russe dans un port de Libye soulève les enjeux de la guerre, écrit Frank Gardner.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Qué huelga en el barco ruso en Libia dice sobre la propagación de la guerra de Ucrania",
-          "summary": "El hundimiento de un buque de combate ruso en un puerto en Libia eleva las apuestas de la guerra un poco, escribe Frank Gardner.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "أي ضربة على السفينة الروسية في ليبيا تقول عن انتشار حرب أوكرانيا",
-          "summary": "غرق (أوكرانيا) سفينة حربية روسية في ميناء في (ليبيا) يزيد من مخاطر الحرب",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "在利比亚的俄舰受到的打击对乌克兰战争的蔓延有何影响?",
-          "summary": "乌克兰将一艘俄国战列舰沉入利比亚港口,",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
     }
   ],
   "status": "partial",
-  "media_count": 172,
+  "media_count": 167,
   "sources": [
     "un",
     "bbc",
