@@ -38,11 +38,17 @@ const locationTranslations={
 };
 const localizedLocation=(label,lang)=>(locationTranslations[lang]||{})[label]||label;
 const translated=(item,lang)=>{
- if(lang==='en')return {title:item.title,summary:item.summary,translated:true};
- const corpus=window.ATLAS_NEWS_TRANSLATIONS?.[item.url]?.[lang];
- const value=item.translations?.[lang]||corpus;
- return {title:value?.title||item.title,summary:value?.summary||item.summary,translated:!!(value?.title&&value?.summary)};
+ if(lang==='en')return {title:item.title,summary:item.summary,translated:true,titleLang:'en',summaryLang:'en'};
+ const corpus=window.ATLAS_NEWS_TRANSLATIONS?.[item.url]?.[lang]||{};
+ const live=item.translations?.[lang]||{};
+ const valid=(v,original)=>typeof v==='string'&&v.trim().length>0&&v.trim().toLowerCase()!==String(original||'').trim().toLowerCase();
+ const title=[live.title,corpus.title].find(v=>valid(v,item.title));
+ const summary=[live.summary,corpus.summary].find(v=>valid(v,item.summary));
+ return {title:title||item.title,summary:summary||item.summary,translated:!!title&&(!item.summary||!!summary),partial:!!title!==!!summary&&!!item.summary,titleLang:title?lang:'en',summaryLang:summary?lang:'en'};
 };
+const partialLabels={en:'Partial translation',ru:'Частичный перевод',fr:'Traduction partielle',es:'Traducción parcial',ar:'ترجمة جزئية',zh:'部分翻译'};
+const translationLabels={fr:['Original anglais','Traduction non officielle'],es:['Original en inglés','Traducción no oficial'],ar:['النص الإنجليزي الأصلي','ترجمة غير رسمية'],zh:['英文原文','非官方译文']};
+for(const [lang,labels] of Object.entries(translationLabels)){locales[lang].original=labels[0];locales[lang].unofficial=labels[1];}
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const label=(lang,key)=>((locales[lang]||locales.en)[key]||locales.en[key]||key);
 const DEFAULT_IMAGE='assets/images/world-overview.webp';
@@ -99,12 +105,12 @@ function mergedItems(){
  return [...map.values()];
 }
 function sourceList(items,lang){const out=[];const seen=new Set();for(const item of items){if(seen.has(item.source))continue;seen.add(item.source);out.push({source:item.source,label:localizedPublisher(item,lang)});}return out}
-function filterItems(items){const now=Date.now();
+function filterItems(items,lang){const now=Date.now();
  const ordered=items.filter(item=>{
   if(filter!=='all'&&item.source!==filter)return false;
   if(savedOnly&&!saved.has(item.url))return false;
-  const hay=`${item.title} ${item.publisher} ${item.locationLabel||''} ${item.summary||''}`.toLowerCase();
-  if(query&&!hay.includes(query.toLowerCase()))return false;
+  const copy=translated(item,lang);const hay=`${item.title} ${item.publisher} ${item.locationLabel||''} ${item.summary||''} ${copy.title} ${copy.summary} ${localizedPublisher(item,lang)} ${localizedLocation(item.locationLabel,lang)}`.toLocaleLowerCase(lang);
+  if(query&&!hay.includes(query.toLocaleLowerCase(lang)))return false;
   const published=new Date(item.published).getTime();
   if(period==='day'&&now-published>86400000)return false;
   if(period==='week'&&now-published>604800000)return false;
@@ -141,7 +147,7 @@ function chooseStoryPhoto(item,used){
 function storyCard(item,l,lang,lead=false,used=new Set()){
  const photo=chooseStoryPhoto(item,used);
  const copy=translated(item,lang),summary=copy.summary||l.summaryFallback;
- const badge=lang==='en'?'':`<span class="news-translation-badge">${esc(l[copy.translated?'unofficial':'original'])}</span>`;
+ const badge=lang==='en'?'':`<span class="news-translation-badge">${esc(copy.partial?partialLabels[lang]:l[copy.translated?'unofficial':'original'])}</span>`;
  const publisher=localizedPublisher(item,lang);
  const flagCode=resolveFlagCode(item);
  const flagBadge=flagCode?`<img class="newsroom-flag-badge flat" src="${esc(badgeFlagPath(flagCode))}" alt="" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${esc(localFlagPath(flagCode))}'">`:'';
@@ -161,8 +167,8 @@ function storyCard(item,l,lang,lead=false,used=new Set()){
  return `<article class="newsroom-article ${lead?'newsroom-lead-article':''} ${photo?'has-photo':'no-photo'} ${photo?.type==='related'?'related-photo':''}">
   ${photoMarkup}<div class="newsroom-article-body">
    <div class="newsroom-article-meta"><span>${esc(publisher)}</span><time style="font-size:10px;white-space:normal;text-align:end" title="${esc((briefingLabels[lang]||briefingLabels.en)[2])}" datetime="${esc(item.published)}">${esc(publicationLabel(item,lang))}</time></div>
-   ${badge}<h3 lang="${copy.translated?esc(lang):'en'}"><a href="${esc(item.url)}" rel="noopener noreferrer" target="_blank">${esc(copy.title)}</a></h3>
-   <p class="newsroom-article-summary">${esc(summary)}</p>
+   ${badge}<h3 lang="${esc(copy.titleLang)}"><a href="${esc(item.url)}" rel="noopener noreferrer" target="_blank">${esc(copy.title)}</a></h3>
+   <p class="newsroom-article-summary" lang="${esc(copy.summary?copy.summaryLang:lang)}">${esc(summary)}</p>
    <div class="newsroom-article-extra">${item.locationLabel?`<span><b>${esc(l.location)}:</b> ${esc(location)}</span>`:''}<span><b>${esc(l.category)}:</b> ${esc(categoryText)}</span></div>
    <div class="newsroom-article-bottom"><a href="${esc(item.url)}" rel="noopener noreferrer" target="_blank">${esc(l.view)} ↗</a><button type="button" data-save-news="${esc(item.url)}" title="${esc(l[saved.has(item.url)?'unsave':'save'])}" aria-pressed="${saved.has(item.url)}" aria-label="${esc(l[saved.has(item.url)?'unsave':'save'])}">${saved.has(item.url)?'★':'☆'}</button></div>
   </div>
@@ -189,7 +195,7 @@ function render({state}){
  const l={...locales.en,...(locales[state.lang]||{})};
  const rows=mergedItems();
  const publishers=sourceList(rows,state.lang);
- const filtered=filterItems(rows);
+ const filtered=filterItems(rows,state.lang);
  const first=filtered[0];
  const visible=filtered.slice(1,visibleLimit+1);
  const usedPhotoUrls=new Set();
@@ -197,7 +203,7 @@ function render({state}){
  const statusText=(snapshot.status==='partial'||snapshot.status==='error')?l.partial:(snapshot.status==='seeded'||snapshot.status==='awaiting_first_run'||!(snapshot.items||[]).length)?l.archiveReady:l.full;
  const archiveEvents=(window.ATLAS_EVENTS||[]).slice().sort((a,b)=>b.date.localeCompare(a.date)).slice(0,4);
  return `<section class="news-page newsroom-v11"><div class="news-head"><p class="eyebrow">RESEARCH / WORLD BRIEFING</p><h1>${esc(l.title)}<span class="accent">.</span></h1><p>${esc(l.lead)}</p><div class="news-caption"><span class="live-pulse"></span>${esc(l.badge)}</div></div>
- <div class="newsroom-status-bar"><div><span>${esc(l.updated)}</span><strong>${valid&&snapshot.status!=='seeded'?esc(date.toLocaleString(state.lang,{dateStyle:'medium',timeStyle:'short'})):'—'}</strong></div><div><span>${esc(l.sourceStatus)}</span><strong>${esc(statusText)}</strong></div><div><span>${esc(l.now)}</span><strong>${rows.length} ${esc(l.total)} · ${publishers.length} publishers</strong></div><button class="btn pale" id="news-reload" type="button">↻ ${esc(l.refresh)}</button></div>
+ <div class="newsroom-status-bar"><div><span>${esc(l.updated)}</span><strong>${valid&&snapshot.status!=='seeded'?esc(date.toLocaleString(state.lang,{dateStyle:'medium',timeStyle:'short'})):'—'}</strong></div><div><span>${esc(l.sourceStatus)}</span><strong>${esc(statusText)}</strong></div><div><span>${esc(l.now)}</span><strong>${rows.length} ${esc(l.total)} · ${publishers.length} ${esc(l.publisher)}</strong></div><button class="btn pale" id="news-reload" type="button">↻ ${esc(l.refresh)}</button></div>
  ${age!==null&&age>72?`<p class="news-warning" role="status">${esc(l.stale)}</p>`:''}${location.protocol==='file:'?`<p class="news-notice">${esc(l.local)}</p>`:''}
  <section class="newsroom-main"><div class="newsroom-editorial"><p class="eyebrow">${esc(l.sourceDesk.toUpperCase())}</p><h2>${esc(l.sourceDesk)}</h2><p>${esc(l.next)}</p><div class="newsroom-wordmark"><span>DA</span><div><strong>WORLD</strong><small>BRIEFING · SOURCE LINKED</small></div></div></div><div class="newsroom-feed-top">${first?storyCard(first,l,state.lang,true,usedPhotoUrls):`<div class="newsroom-empty"><h2>${esc(l.notReady)}</h2><a href="#signals" class="btn gold">${esc(l.more)} ↗</a></div>`}</div></section>
  <div class="newsroom-controls"><div class="news-tabs" role="group" aria-label="${esc(l.publisher)}"><button data-news-source="all" class="${filter==='all'?'selected':''}">${esc(l.all)}</button>${publishers.map(p=>`<button data-news-source="${esc(p.source)}" class="${filter===p.source?'selected':''}">${esc(p.label)}</button>`).join('')}</div><div class="newsroom-toolbar"><input id="news-search" type="search" value="${esc(query)}" placeholder="${esc(l.search)}" aria-label="${esc(l.search)}"><div class="newsroom-time-tabs" role="group" aria-label="${esc(l.period)}">${[['all','allTime'],['day','day'],['week','week'],['month2','month2']].map(([v,k])=>`<button type="button" data-news-period="${v}" class="${period===v?'active':''}">${esc(l[k])}</button>`).join('')}</div><button type="button" id="news-saved-only" class="${savedOnly?'active':''}">${esc(l.savedOnly)} (${saved.size})</button><select id="news-sort" aria-label="${esc(l.recent)}"><option value="balanced" ${sort==='balanced'?'selected':''}>${esc((briefingLabels[state.lang]||briefingLabels.en)[0])}</option><option value="new" ${sort==='new'?'selected':''}>${esc(l.recent)}</option><option value="old" ${sort==='old'?'selected':''}>${esc(l.oldest)}</option></select></div></div>

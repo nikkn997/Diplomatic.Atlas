@@ -31,7 +31,7 @@ function language(){
 function localize(root,l){
  const walk=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);
  for(let n=walk.nextNode();n;n=walk.nextNode()){
-  const parent=n.parentElement;if(!parent||parent.closest('textarea,input,script,style,code,pre,[contenteditable],#atlas-freshness,.newsroom-editorial'))continue;
+  const parent=n.parentElement;if(!parent||parent.closest('textarea,input,script,style,code,pre,[contenteditable],#atlas-freshness,.newsroom-editorial,.newsroom-article h3,.newsroom-article-summary'))continue;
   const previous=knownNodes.get(n);
   const original=previous&&n.nodeValue===previous.rendered?previous.original:n.nodeValue;
   const trimmed=original.trim();

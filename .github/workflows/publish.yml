@@ -183,7 +183,6 @@ jobs:
           (cd site && python scripts/update_events.py --from-news-snapshot) || echo "No new city-verified meeting locations."
 
       - name: Cache free translation models
-        if: steps.news.outputs.changed == 'true'
         uses: actions/cache@v4
         with:
           path: ~/.local/share/argos-translate
@@ -191,15 +190,15 @@ jobs:
           restore-keys: argos-unofficial-language-models-
 
       - name: Install optional free translation engine
-        if: steps.news.outputs.changed == 'true'
         run: python -m pip install --disable-pip-version-check 'argostranslate>=1.10,<2'
         timeout-minutes: 5
         continue-on-error: true
 
       - name: Translate new publisher headlines when offline models exist
-        if: steps.news.outputs.changed == 'true'
         working-directory: site
-        run: python scripts/update_translations.py --install-models
+        run: |
+          cp ../deploy/update_translations.py scripts/update_translations.py
+          python scripts/update_translations.py --install-models
         timeout-minutes: 10
         continue-on-error: true
 
