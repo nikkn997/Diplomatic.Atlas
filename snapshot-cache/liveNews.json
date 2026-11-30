@@ -1,6 +1,127 @@
 {
-  "updated_at": "2026-11-29T21:29:30Z",
+  "updated_at": "2026-11-30T02:54:38Z",
   "items": [
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Kim Jong Un to visit China, says state media",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T02:41:45Z",
+      "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-30T02:54:38Z",
+      "translations": {
+        "ru": {
+          "title": "Ким Чен Ын посетит Китай, сообщают государственные СМИ",
+          "summary": "Эта поездка станет второй встречей Кима с Си в этом году после визита Си в Пхеньян в июне.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Kim Jong Un pour visiter la Chine, dit les médias d'État",
+          "summary": "Ce voyage marquerait la deuxième rencontre de Kim avec Xi cette année, après la visite de Xi à Pyongyang en juin.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Kim Jong Un para visitar China, dice los medios estatales",
+          "summary": "Este viaje marcaría la segunda reunión de Kim con Xi este año, tras la visita de Xi a Pyongyang en junio.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "كيم جونغ أون لزيارة الصين يقول وسائل الإعلام",
+          "summary": "هذه الرحلة ستقيم لقاء (كيم) الثاني مع (زي) هذا العام (بعد زيارة (شي لـ(بيونغ يانغ في حزيران",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "金正恩访问中国,",
+          "summary": "这次旅行将标志着金正日今年6月习近平访问平壤后与习近平的第二次会议.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "What you need to know about Rodrigo Duterte’s historic ICC trial",
+      "url": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T02:00:50Z",
+      "summary": "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6120/live/2bd554a0-ec61-11f1-a094-5fdc692f3e33.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-30T02:54:38Z",
+      "translations": {
+        "ru": {
+          "title": "Что нужно знать об историческом суде над Родриго Дутерте",
+          "summary": "Джонатан Хед из Би-би-си объясняет, почему бывший президент Филиппин предстал перед Международным уголовным судом по обвинению в преступлениях против человечности.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Ce que vous devez savoir sur le procès historique de la CPI de Rodrigo Duterte",
+          "summary": "Jonathan Head de la BBC explique pourquoi l'ancien président philippin est en procès pour crimes présumés contre l'humanité devant la Cour pénale internationale.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Lo que necesita saber sobre el histórico juicio ICC de Rodrigo Duterte",
+          "summary": "El Jefe Jonathan de la BBC explica por qué el ex presidente filipino está en juicio por presuntos crímenes de lesa humanidad ante la Corte Penal Internacional.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "关于罗德里戈·杜特尔特的历史性国际刑事法院审判,你需要了解什么?",
+          "summary": "BBC的乔纳森·赫德(Jonathan Head)解释了为什么前菲律宾总统因被指控的危害人类罪在国际刑事法院受审.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-29T23:19:35Z",
+      "summary": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/de0c/live/e16a33d0-e711-11f1-8eab-2f1116919fa3.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-30T02:54:38Z",
+      "translations": {
+        "ru": {
+          "title": "Северокорейский бум барбекю указывает на приток денежных средств от войны и киберпреступности",
+          "summary": "Ряд дорогих новых ресторанов барбекю рассматривается как признак растущего класса потребления.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "L'essor du barbecue en Corée du Nord indique un afflux de fonds provenant de la guerre et de la cybercriminalité",
+          "summary": "Une série de nouveaux restaurants de barbecue coûteux est considérée comme un signe d'une classe de consommation en plein essor.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "El boom de la barbacoa norcoreana apunta a la afluencia en efectivo de la guerra y el cibercrimen",
+          "summary": "Una cadena de nuevos restaurantes de barbacoa caros se ve como un signo de una clase de consumo burgeoning.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "يشير ازدهار الشواء الكوري الشمالي إلى تدفق نقدي من الحرب والجرائم السيبرانية",
+          "summary": "يُنظر إلى سلسلة من مطاعم الشواء الجديدة باهظة التكلفة على أنها علامة على طبقة استهلاكية مزدهرة.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "朝鲜烧烤热潮指战争和网络犯罪带来的现金流入",
+          "summary": "一连串昂贵的新烧烤餐厅被视为一个新兴消费阶层的标志.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
     {
       "source": "bbc",
       "publisher": "BBC News",
@@ -14,7 +135,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T21:29:30Z",
+      "imageCheckedAt": "2026-11-30T02:54:38Z",
       "translations": {
         "ru": {
           "title": "Хуситы говорят, что они нацелились на саудовские газовые объекты и порт Джидда",
@@ -56,7 +177,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T21:29:30Z",
+      "imageCheckedAt": "2026-11-30T02:54:38Z",
       "translations": {
         "ru": {
           "title": "Фанат Гарри Стайлса получил травму после падения с балкона на концерте",
@@ -98,7 +219,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T21:29:30Z",
+      "imageCheckedAt": "2026-11-30T02:54:38Z",
       "translations": {
         "ru": {
           "title": "Около 2000 мигрантов прибывают на Крит на лодке с пятницы, сообщают греческие чиновники.",
@@ -140,7 +261,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T21:29:30Z",
+      "imageCheckedAt": "2026-11-30T02:54:38Z",
       "translations": {
         "ru": {
           "title": "Соперники израильского руководства стремятся «преодолеть существенные разногласия»",
@@ -182,7 +303,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T21:29:30Z",
+      "imageCheckedAt": "2026-11-30T02:54:38Z",
       "translations": {
         "ru": {
           "title": "Швейцария проголосовала за смягчение жестких правил экспорта оружия",
@@ -212,6 +333,48 @@
       }
     },
     {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Catherine wipes away tears listening to her children's messages during mountain challenge",
+      "url": "https://www.bbc.co.uk/news/videos/cm205vl77x57o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-29T12:45:33Z",
+      "summary": "\"Hello, Mummy. I love you so much\", Princess Charlotte tells her mother in a motivational voice note featured in a new BBC documentary.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/eb63/live/a8ab8480-ebef-11f1-a13d-afbe46c7013a.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-30T02:54:38Z",
+      "translations": {
+        "ru": {
+          "title": "Кэтрин стирает слезы, слушая сообщения своих детей во время горных испытаний",
+          "summary": "\"Привет, мамочка. Я так сильно тебя люблю, - говорит принцесса Шарлотта своей матери в мотивационной голосовой записке, показанной в новом документальном фильме BBC.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Catherine essuie les larmes en écoutant les messages de ses enfants pendant le défi de montagne",
+          "summary": "\"Bonjour, maman. Je t'aime tellement », raconte la princesse Charlotte dans une note vocale motivée présentée dans un nouveau documentaire de la BBC.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Catherine limpia las lágrimas escuchando los mensajes de sus hijos durante el desafío de la montaña",
+          "summary": "\"Hola, mamá. Te amo tanto\", la Princesa Charlotte le dice a su madre en una nota de voz motivacional ofrecida en un nuevo documental de la BBC.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "(كاثرين) تمسح الدموع وتستمع لرسائل أطفالها أثناء تحدي الجبال",
+          "summary": "مرحباً يا أمي أنا أحبك كثيراً، الأميرة (تشارلوت) تخبر أمها بملاحظة صوتية تحفيزية متضمنة في فيلم وثائقي جديد",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "Catherine在山上挑战时 偷听孩子的留言 抹掉眼泪",
+          "summary": "\"你好,妈妈。 夏洛特公主在BBC新纪录片中,",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
       "source": "un",
       "publisher": "UN News",
       "title": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
@@ -224,7 +387,7 @@
       "flagCode": "",
       "imageCredit": "",
       "imageType": "",
-      "imageCheckedAt": "2026-11-29T21:29:30Z",
+      "imageCheckedAt": "2026-11-30T02:54:38Z",
       "translations": {
         "ru": {
           "title": "Глава ООН «возмущен» убийством двух сотрудников MSF в больнице Газы",
@@ -261,7 +424,7 @@
       "flagCode": "",
       "imageCredit": "",
       "imageType": "",
-      "imageCheckedAt": "2026-11-29T21:29:30Z",
+      "imageCheckedAt": "2026-11-30T02:54:38Z",
       "translations": {
         "ru": {
           "title": "От Балтимора до Таджикистана: как молодой инноватор борется с глобальным водным кризисом",
@@ -298,7 +461,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T21:29:30Z",
+      "imageCheckedAt": "2026-11-30T02:54:38Z",
       "translations": {
         "ru": {
           "title": "Сооснователь The Beach Boys Майк Лав умер в возрасте 85 лет",
@@ -340,7 +503,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T21:29:30Z",
+      "imageCheckedAt": "2026-11-30T02:54:38Z",
       "translations": {
         "ru": {
           "title": "Почему выборы в Испании так важны",
@@ -424,7 +587,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T21:29:30Z",
+      "imageCheckedAt": "2026-11-30T02:54:38Z",
       "translations": {
         "ru": {
           "title": "Герой стрельбы на пляже Бонди удостоен высшей награды за храбрость в Австралии",
@@ -508,7 +671,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T21:29:30Z",
+      "imageCheckedAt": "2026-11-30T02:54:38Z",
       "translations": {
         "ru": {
           "title": "Google приостановила «незаконное строительство» бельгийского центра обработки данных",
@@ -550,7 +713,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T21:29:30Z",
+      "imageCheckedAt": "2026-11-30T02:54:38Z",
       "translations": {
         "ru": {
           "title": "Оппозиция Тайваня отбивается от пекинского критика, чтобы удержать мэрию Тайбэя",
@@ -592,7 +755,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T21:29:30Z",
+      "imageCheckedAt": "2026-11-30T02:54:38Z",
       "translations": {
         "ru": {
           "title": "Лос-Анджелес пострадал от землетрясения магнитудой 5,0 и множественных подземных толчков",
@@ -634,7 +797,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T21:29:30Z",
+      "imageCheckedAt": "2026-11-30T02:54:38Z",
       "translations": {
         "ru": {
           "title": "Может ли растущая политическая звезда Кении превратить популярность в президентскую заявку?",
@@ -676,7 +839,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T21:29:30Z",
+      "imageCheckedAt": "2026-11-30T02:54:38Z",
       "translations": {
         "ru": {
           "title": "Полет прервал посадку в Лос-Анджелесе из-за землетрясения",
@@ -718,7 +881,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T21:29:30Z",
+      "imageCheckedAt": "2026-11-30T02:54:38Z",
       "translations": {
         "ru": {
           "title": "Реформировать или нарушить обещание? Спор вокруг ирландского \"тройного замка\" объяснили",
@@ -760,7 +923,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T21:29:30Z",
+      "imageCheckedAt": "2026-11-30T02:54:38Z",
       "translations": {
         "ru": {
           "title": "Они просто продолжали убивать: Суд по делу об убийстве экс-президента возобновит воспоминания о войне с наркотиками",
@@ -802,7 +965,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T21:29:30Z",
+      "imageCheckedAt": "2026-11-30T02:54:38Z",
       "translations": {
         "ru": {
           "title": "Коста-Рика запретила Специальному докладчику ООН въезжать в страну для получения награды",
@@ -839,7 +1002,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T21:29:30Z",
+      "imageCheckedAt": "2026-11-30T02:54:38Z",
       "translations": {
         "ru": {
           "title": "Парад в честь Дня благодарения Мэйси возвращается на 100-й год после исторической отсрочки",
@@ -881,7 +1044,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T21:29:30Z",
+      "imageCheckedAt": "2026-11-30T02:54:38Z",
       "translations": {
         "ru": {
           "title": "Предложение Аргентины остановить бурение на Фолклендских островах отвергнуто",
@@ -923,7 +1086,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T21:29:30Z",
+      "imageCheckedAt": "2026-11-30T02:54:38Z",
       "translations": {
         "ru": {
           "title": "Десятки убитых в Мьянме военных нанесли удары по месту проведения свадьбы и школе",
@@ -960,7 +1123,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T21:29:30Z",
+      "imageCheckedAt": "2026-11-30T02:54:38Z",
       "translations": {
         "ru": {
           "title": "Клиника переоценивает людей с СДВГ и аутизмом, но критики опасаются, что это может усугубить стигму.",
@@ -997,7 +1160,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T21:29:30Z",
+      "imageCheckedAt": "2026-11-30T02:54:38Z",
       "translations": {
         "ru": {
           "title": "Семь студентов погибли и почти 100 получили ранения в результате взрыва в Афганистане",
@@ -1039,7 +1202,7 @@
       "flagCode": "",
       "imageCredit": "",
       "imageType": "",
-      "imageCheckedAt": "2026-11-29T21:29:30Z",
+      "imageCheckedAt": "2026-11-30T02:54:38Z",
       "translations": {
         "ru": {
           "title": "Трибунал отклонил заявку Аргентины на прекращение бурения нефтяных скважин на Фолклендских островах (Мальвинас)",
@@ -1081,7 +1244,6 @@
       "flagCode": "",
       "imageCredit": "",
       "imageType": "",
-      "imageCheckedAt": "2026-11-29T21:29:30Z",
       "translations": {
         "ru": {
           "title": "Плавание в Ормузском проливе: Льюис Пью о пропущенных экологических потерях войны",
@@ -1123,7 +1285,6 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T21:29:30Z",
       "translations": {
         "ru": {
           "title": "OpenAI обвинила Apple в краже коммерческой тайны",
@@ -1160,7 +1321,6 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T21:29:30Z",
       "translations": {
         "ru": {
           "title": "Два сотрудника погибли в результате израильского удара по медицинской клинике в Газе, сообщает MSF",
@@ -1197,7 +1357,6 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T21:29:30Z",
       "translations": {
         "ru": {
           "title": "Австралийский борец Бронсон Рид умер в возрасте 38 лет",
@@ -7923,93 +8082,10 @@
           "method": "Argos Translate (machine translation; unofficial)"
         }
       }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "'Danger seems greater all the time': Ukrainians search for missing after Russian strikes",
-      "url": "https://www.bbc.co.uk/news/videos/cre3dvd1k9y1o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-22T22:37:43Z",
-      "summary": "The BBC's Sarah Rainsford reports from the scene of a collapsed residential building in Ukraine's Kyiv region.",
-      "image": "",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "",
-      "imageType": "",
-      "translations": {
-        "ru": {
-          "title": "\"Опасность все время кажется большей\": Украинцы ищут пропавших без вести после российских ударов",
-          "summary": "Корреспондент Би-би-си Сара Рейнсфорд сообщает со сцены обрушения жилого дома в Киевской области Украины.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Le danger semble toujours plus grand : Les Ukrainiens cherchent disparu après les grèves russes",
-          "summary": "Sarah Rainsford de la BBC rapporte de la scène d'un immeuble résidentiel effondré dans la région de Kiev en Ukraine.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "\"El hambre parece mayor todo el tiempo\": Los ucranianos buscan perderse después de huelgas rusas",
-          "summary": "Sarah Rainsford de la BBC reporta desde la escena de un edificio residencial colapsado en la región de Kiev de Ucrania.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "\"الرجل يبدو أكبر طوال الوقت\" الأوكرانيون يبحثون عن المفقودين بعد الضربات الروسية",
-          "summary": "تقارير (سارة رينزفورد) من موقع مبنى سكني منهار في منطقة (أوكرانيا)",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "\"危险似乎总是更大\": 乌克兰人在俄罗斯罢工后寻找失踪",
-          "summary": "BBC的\"莎拉·雷恩斯福德\"(Sarah Rainsford)报道了乌克兰基辅地区一座倒塌的住宅建筑的现场.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "un",
-      "publisher": "UN News",
-      "title": "Guterres laments COP31 outcome, urges climate justice from Barbados",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168856",
-      "published": "2026-11-22T12:00:00Z",
-      "summary": "Secretary-General António Guterres on Sunday expressed deep disappointment over the collapse of COP31 climate negotiations, using a visit to Barbados to call for stronger action on fossil fuels, climate finance and support for vulnerable nations.",
-      "image": "",
-      "category": "news",
-      "locationLabel": "UN News",
-      "flagCode": "",
-      "imageCredit": "",
-      "imageType": ""
-    },
-    {
-      "source": "un",
-      "publisher": "UN News",
-      "title": "‘I had a better life in Iran’: Afghan women forced home struggle to rebuild",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168852",
-      "published": "2026-11-22T12:00:00Z",
-      "summary": "For five years, Zahra cared for an elderly woman in Iran and earned enough to get by. Now back in Herat, western Afghanistan, the 28-year-old trained midwife is unemployed. She lives with her parents and siblings, apart from her six-year-old son, who lives...",
-      "image": "",
-      "category": "news",
-      "locationLabel": "UN News",
-      "flagCode": "",
-      "imageCredit": "",
-      "imageType": ""
-    },
-    {
-      "source": "un",
-      "publisher": "UN News",
-      "title": "COP31 ends without climate pact as UN chief warns there is ‘no ambiguity in the science’",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168855",
-      "published": "2026-11-22T12:00:00Z",
-      "summary": "COP31 ended on Sunday without a climate pact after negotiators failed to overcome divisions over fossil fuels, bringing two weeks of talks and two days of overtime to a close that UN Secretary-General António Guterres described as a “deeply disappointing” s...",
-      "image": "",
-      "category": "news",
-      "locationLabel": "UN News",
-      "flagCode": "",
-      "imageCredit": "",
-      "imageType": ""
     }
   ],
   "status": "partial",
-  "media_count": 164,
+  "media_count": 168,
   "sources": [
     "un",
     "bbc",
