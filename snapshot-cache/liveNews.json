@@ -1,12 +1,259 @@
 {
-  "updated_at": "2026-11-30T02:54:38Z",
+  "updated_at": "2026-11-30T12:57:30Z",
   "items": [
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Ghana limits bank withdrawals over cyber-attack targeting financial system",
+      "url": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T12:45:13Z",
+      "summary": "The move follows days of disruption to digital payments through banks and payment platforms.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/57ce/live/85a76860-ecb6-11f1-a8c7-b773761fc200.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-30T12:57:30Z",
+      "translations": {
+        "ru": {
+          "title": "Гана ограничивает вывод средств из банков кибератаками, нацеленными на финансовую систему",
+          "summary": "Этот шаг последовал за днями нарушения цифровых платежей через банки и платежные платформы.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Le Ghana limite les retraits bancaires sur la cyberattaque ciblant le système financier",
+          "summary": "Le déménagement fait suite à des journées de perturbation des paiements numériques par les banques et les plateformes de paiement.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Ghana limita la retirada bancaria del sistema financiero de ciberataque",
+          "summary": "El movimiento sigue días de perturbación a los pagos digitales a través de bancos y plataformas de pago.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "تحد غانا من السحب المصرفي على الحزمة الإلكترونية التي تستهدف النظام المالي",
+          "summary": "وتتبع هذه الخطوة أيام تعطيل المدفوعات الرقمية عن طريق المصارف ومنابر الدفع.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "加纳限制银行对针对金融系统的网络攻击进行提款",
+          "summary": "此举是在数日内通过银行和支付平台中断数字支付之后进行的。",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "New Mexico recaptures pregnant inmate who took control of police vehicle",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T12:15:33Z",
+      "summary": "Rebecca Taylor made her escape last week while being taken back to prison from a prenatal appointment.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2a82/live/12edd180-ecb4-11f1-a094-5fdc692f3e33.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-30T12:57:30Z",
+      "translations": {
+        "ru": {
+          "title": "В Нью-Мексико задержана беременная заключенная, взявшая под контроль полицейский автомобиль",
+          "summary": "Ребекка Тейлор совершила побег на прошлой неделе, когда ее вернули в тюрьму после родов.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Le Nouveau-Mexique reprend une détenue enceinte qui a pris le contrôle d'un véhicule de police",
+          "summary": "Rébecca Taylor s'est échappée la semaine dernière alors qu'elle était renvoyée en prison d'un rendez-vous prénatal.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Nuevo México recaptura a reclusos embarazadas que tomaron el control del vehículo policial",
+          "summary": "Rebecca Taylor hizo que escapara la semana pasada mientras estaba siendo llevado a prisión de una cita prenatal.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "新墨西哥州抓获控制警车的孕妇",
+          "summary": "丽贝卡 Taylor上星期在被送回监狱时逃跑了",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Why Senegal's president is threatening to dissolve parliament",
+      "url": "https://www.bbc.co.uk/news/articles/ckge3rzjv0wvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T11:35:34Z",
+      "summary": "Senegal's proposed $2.2bn IMF loan remains pending amid disputes over its budget and debt plans",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9d97/live/9d0e5cd0-ea30-11f1-b33b-b39c81e690e4.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-30T12:57:30Z",
+      "translations": {
+        "ru": {
+          "title": "Почему президент Сенегала угрожает распустить парламент",
+          "summary": "Предложенный Сенегалом кредит МВФ в размере $2,2 млрд остается на рассмотрении на фоне споров по поводу его бюджета и долговых планов.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Pourquoi le président sénégalais menace de dissoudre le parlement",
+          "summary": "Le prêt proposé par le Sénégal de 2,2 milliards de dollars du FMI reste en suspens dans les différends relatifs à son budget et à ses plans d'endettement",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "¿Por qué el presidente de Senegal amenaza con disolver el parlamento?",
+          "summary": "El préstamo propuesto por Senegal sigue pendiente en medio de disputas sobre sus planes de presupuesto y deuda",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "لماذا رئيس السنغال يهدد بحل البرلمان",
+          "summary": "قرض صندوق النقد الدولي المقترح للسنغال (2.2 دولار) لا يزال معلقاً في وسط نزاعات على ميزانيته وخطط ديونه",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "为什么塞内加尔总统威胁要解散议会?",
+          "summary": "塞内加尔提议的2.2bn货币基金组织贷款在预算和债务计划争端中尚待解决",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
+      "url": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T10:37:42Z",
+      "summary": "Expert suggest the follow-up quakes after Saturday's tremors could last a week or two, while weakening over time.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5607/live/2a68dea0-eca9-11f1-b49d-d3d9eece4b14.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-30T12:57:30Z",
+      "translations": {
+        "ru": {
+          "title": "Более 100 подземных толчков зафиксировано после землетрясения в Лос-Анджелесе",
+          "summary": "Эксперты предполагают, что последующие землетрясения после субботних толчков могут длиться неделю или две, но со временем ослабевают.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Plus de 100 répliques enregistrées après le tremblement de terre de Los Angeles",
+          "summary": "L'expert suggère que les secousses de suivi après les tremblements de samedi pourraient durer une semaine ou deux, tout en s'affaiblissant avec le temps.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Más de 100 aftershocks hasta ahora registrados después del terremoto de Los Ángeles",
+          "summary": "Experto sugiere que los terremotos de seguimiento después de los temblores del sábado podrían durar una semana o dos, mientras se debilitan con el tiempo.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "أكثر من 100 ظبي سُجل حتى الآن بعد زلزال لوس أنجلوس",
+          "summary": "يَقترحُ الخبيرُ مُتابعَةَ كُفْسَ بعدَ هُزاتِ السّبتِ يُمْكِنُ أَنْ تَدْومَ إسبوع أَو إثنان، بينما يَضعفُ بمرور الوقت.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "洛杉矶地震后至今已记录到100多次余震",
+          "summary": "专家建议,周六震后的后续地震可能持续一两周,同时随时间推移减弱.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+      "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T10:17:10Z",
+      "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c0e8/live/1e985050-ecaa-11f1-99b6-a35a62fa4264.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-30T12:57:30Z",
+      "translations": {
+        "ru": {
+          "title": "Три вопроса, стоящие перед Дженсеном Хуангом из Nvidia, когда он предстает перед Конгрессом",
+          "summary": "Восстановленный босс компании по производству чипов ИИ будет зажарен американскими законодателями за закрытыми дверями.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Trois questions auxquelles doit faire face Jensen Huang de Nvidia alors qu'il comparaît devant le Congrès",
+          "summary": "Le patron réintégré de la société de fabrication de puces AI sera grillé par des législateurs américains derrière des portes fermées.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Tres preguntas frente al Jensen Huang de Nvidia mientras aparece ante el Congreso",
+          "summary": "El jefe reinstalado de la empresa de fabricación de chips AI será asado por legisladores estadounidenses detrás de puertas cerradas.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "ثلاث أسئلة تواجه (نافيديا) (جينسن هوانغ) كما يظهر أمام الكونغرس",
+          "summary": "رئيس شركة (آي آي) المُعاد تشكيله سيُقتل من قبل مُشرعين أمريكيين خلف أبواب مغلقة",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "Nvidia的Jensen Huang在国会面前面对的三个问题",
+          "summary": "AI芯片制造公司重任的老板 将被美国立法者关起来烤烤.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Modi revives bill to dramatically redraw India's political map",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T10:07:27Z",
+      "summary": "The government has tabled a revised bill to increase the number of seats in parliament and redraw India's electoral map.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/40fb/live/6b798430-eca9-11f1-b49d-d3d9eece4b14.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-30T12:57:30Z",
+      "translations": {
+        "ru": {
+          "title": "Моди возрождает законопроект, чтобы кардинально перекроить политическую карту Индии",
+          "summary": "Правительство представило пересмотренный законопроект об увеличении числа мест в парламенте и перекройке избирательной карты Индии.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Modi relance le projet de loi pour redessiner radicalement la carte politique de l'Inde",
+          "summary": "Le gouvernement a déposé un projet de loi révisé pour augmenter le nombre de sièges au Parlement et redessiner la carte électorale de l'Inde.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Modi revive la ley para redireccionar dramáticamente el mapa político de la India",
+          "summary": "El gobierno ha presentado un proyecto de ley revisado para aumentar el número de escaños en el parlamento y redireccionar el mapa electoral de la India.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "مشروع قانون (مودي) لإعادة رسم خريطة الهند السياسية",
+          "summary": "الحكومة قدمت مشروع قانون منقح لزيادة عدد المقاعد في البرلمان وإعادة رسم خريطة الهند الانتخابية",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "莫迪重振法案,",
+          "summary": "政府提出了增加议会席位的修订法案,并重新绘制印度的选举地图.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
     {
       "source": "bbc",
       "publisher": "BBC News",
       "title": "Kim Jong Un to visit China, says state media",
       "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-30T02:41:45Z",
+      "published": "2026-11-30T09:53:36Z",
       "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
       "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg",
       "category": "news",
@@ -14,7 +261,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T02:54:38Z",
+      "imageCheckedAt": "2026-11-30T12:57:30Z",
       "translations": {
         "ru": {
           "title": "Ким Чен Ын посетит Китай, сообщают государственные СМИ",
@@ -46,17 +293,395 @@
     {
       "source": "bbc",
       "publisher": "BBC News",
-      "title": "What you need to know about Rodrigo Duterte’s historic ICC trial",
-      "url": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-30T02:00:50Z",
-      "summary": "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6120/live/2bd554a0-ec61-11f1-a094-5fdc692f3e33.jpg",
+      "title": "Powerful Alaska earthquake prompts brief tsunami warning",
+      "url": "https://www.bbc.co.uk/news/articles/cq39g7dxl293o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T09:52:09Z",
+      "summary": "The Bering Sea quake triggered a warning for the Aleutian Islands chain, where several thousand people live.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3e0a/live/cc649670-eca1-11f1-b49d-d3d9eece4b14.jpg",
       "category": "news",
       "locationLabel": "BBC News",
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T02:54:38Z",
+      "imageCheckedAt": "2026-11-30T12:57:30Z",
+      "translations": {
+        "ru": {
+          "title": "Мощное землетрясение на Аляске вызвало короткое предупреждение о цунами",
+          "summary": "Землетрясение в Беринговом море вызвало предупреждение о цепочке Алеутских островов, где проживает несколько тысяч человек.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Un puissant tremblement de terre en Alaska déclenche un bref avertissement de tsunami",
+          "summary": "Le séisme de la mer de Béring a déclenché un avertissement pour la chaîne des îles Aléoutiennes, où vivent plusieurs milliers de personnes.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "El poderoso terremoto de Alaska provoca una breve advertencia de tsunami",
+          "summary": "El terremoto del Mar Bering provocó una advertencia para la cadena de las Islas Aleutianas, donde viven varios miles de personas.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "زلزال (ألاسكا) القوي يحفز على تحذير موجة تسونامي",
+          "summary": "(حجر بحر (بيرنغ أطلق تحذيراً لسلسلة جزر (اليوتيان حيث يعيش عدة آلاف من الناس",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "强烈的阿拉斯加地震引发了短暂的海啸警报",
+          "summary": "白令海地震引发了对数千人居住的阿留申群岛链条的警告.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Will Kim Jong Un's visit to China set up Trump meeting?",
+      "url": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T09:12:54Z",
+      "summary": "China correspondent Laura Bicker looks at Kim's trip to China, and what it could mean for US-North Korean relations.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3dd9/live/c0544430-ec9b-11f1-a094-5fdc692f3e33.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-30T12:57:30Z",
+      "translations": {
+        "ru": {
+          "title": "Уилл Ким Чен Ын Визит ООН в Китай назначил встречу Трампа?",
+          "summary": "Китайский корреспондент Лора Бикер рассматривает поездку Ким Чен Ына в Китай и то, что это может означать для американо-северокорейских отношений.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Will Kim Jong Une visite en Chine a organisé la réunion de Trump ?",
+          "summary": "La correspondante chinoise Laura Bicker examine le voyage de Kim en Chine, et ce que cela pourrait signifier pour les relations entre les États-Unis et la Corée du Nord.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Will Kim Jong ¿La visita de Un a China creó la reunión de Trump?",
+          "summary": "La corresponsal de China, Laura Bicker, mira el viaje de Kim a China y lo que podría significar para las relaciones entre Estados Unidos y Corea del Norte.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "ويل كيم جونغ زيارة (الصين) أقامت اجتماع (ترامب)؟",
+          "summary": "مراسلة الصين (لورا بيكر) تنظر إلى رحلة (كيم) إلى (الصين) وما قد يعنيه ذلك لعلاقات كوريا الشمالية",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "将金钟 乌恩访华设特朗普会议?.",
+          "summary": "中国记者劳拉·比克看金赴华之旅,对美朝鲜关系可能意味着什么.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Brazil legend Neymar passes 500 career goals",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T08:07:46Z",
+      "summary": "Neymar says \"500 goals for a winger or a midfielder is no easy feat\" after scoring twice in a 3-2 win for Santos.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/8385/live/1c46b370-ec8f-11f1-bf89-5bbb1169d5f9.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-30T12:57:30Z",
+      "translations": {
+        "ru": {
+          "title": "Легенда Бразилии Неймар забил 500 голов",
+          "summary": "Неймар говорит, что «500 голов для вингера или полузащитника — нелегкий подвиг» после того, как дважды забил в матче 3:2 за «Сантос».",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "La légende brésilienne Neymar passe 500 buts de carrière",
+          "summary": "Neymar dit \"500 buts pour un ailier ou un milieu de terrain n'est pas un exploit facile\" après avoir marqué deux fois dans une victoire 3-2 pour Santos.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "La leyenda de Brasil Neymar aprueba 500 objetivos de carrera",
+          "summary": "Neymar dice que \"500 goles para un alambrador o un mediocampista no es fácil\" después de anotar dos veces en una victoria de 3-2 para Santos.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "أسطورة البرازيل (نيمار) تتجاوز 500 هدف مهني",
+          "summary": "يقول (نيمار) أنّ الـ500 هدف لـ (جناح) أو (منتصففيلدر) ليس سهلاً بعد أن يرتجف مرّتين في فوز 3-2 لـ(سانتوس).",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "巴西传奇尼玛通过500个职业进球",
+          "summary": "内马尔表示,在对桑托斯的3比2的比赛中两次打进两球后,\"给一个翼手或中场选手500个进球并不容易\".",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Flop or fly? How did rugby union's Nations Championship fare in debut year?",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cw8dvrq9q032o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T07:52:13Z",
+      "summary": "The Nations Championship's first year was marked by a new structure and a fantastic final.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/b691/live/b8df3350-ec45-11f1-ba15-df0a292b8db2.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-30T12:57:30Z",
+      "translations": {
+        "ru": {
+          "title": "Летать или летать? Как прошел чемпионат регби в дебютном году?",
+          "summary": "Первый год чемпионата был отмечен новой структурой и фантастическим финалом.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Flop ou vol ? Comment s'est déroulé le championnat des nations du rugby en première année?",
+          "summary": "La première année du Championnat des nations a été marquée par une nouvelle structure et une finale fantastique.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "¿Fundar o volar? ¿Cómo fue la tarifa del Campeonato de Naciones del sindicato de rugby en el año debut?",
+          "summary": "El primer año del Campeonato de las Naciones fue marcado por una nueva estructura y una fantástica final.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "منحدر أو ذبابة؟ كيف كانت أجرة بطولة (بوغبي) في السنة الأولى؟",
+          "summary": "السنة الأولى لبطولة الأمم تم تأليفها بهيكل جديد ونهاية رائعة",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "飞还是飞? 橄榄球联盟的国锦赛今年的票价如何?",
+          "summary": "国家锦标赛第一年的标志是新结构和精彩的决赛.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
+      "url": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T06:29:34Z",
+      "summary": "The Atacama Giant, which lies in a protected area of the Atacama Desert, is thought to be between 600 and 1,000 years old.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2025/live/80463340-ec27-11f1-99a1-253766e7ad8b.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-30T12:57:30Z",
+      "translations": {
+        "ru": {
+          "title": "В Чили арестовали 14 французских спортсменов за осквернение археологических памятников",
+          "summary": "Считается, что гиганту Атакама, который находится в заповедной зоне пустыни Атакама, от 600 до 1000 лет.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Le Chili arrête 14 athlètes français pour avoir profané un site archéologique",
+          "summary": "Le géant d'Atacama, qui se trouve dans une zone protégée du désert d'Atacama, aurait entre 600 et 1000 ans.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Chile arresta a 14 atletas franceses por supuestamente desapareciendo el sitio arqueológico",
+          "summary": "El gigante Atacama, que se encuentra en una zona protegida del desierto de Atacama, se cree que tiene entre 600 y 1.000 años.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "اعتقلت شيلي 14 رياضيا فرنسيا بتهمة تدنيس الموقع الأثري",
+          "summary": "The Atacama Giant, which lies in a protected area of the Atacama Desert, is thought to be between 600 and 1,000 years old.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "智利逮捕了14名法国运动员,罪名是亵渎考古遗址",
+          "summary": "位于阿塔卡马沙漠保护区的阿塔卡马巨人被认为有600到1000年的历史.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Sandpapergate: Can ball-tracking stats tell us what happened and when?",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cx5y1e4v68l5o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T06:28:29Z",
+      "summary": "As accusations and denials swirl, BBC Sport looks at ball-tracking data in the search for clues over what went on during Australia's ball-tampering scandal.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/9b03/live/3f79f630-ea65-11f1-ad88-915444d789fa.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-30T12:57:30Z",
+      "translations": {
+        "ru": {
+          "title": "Sandpapergate: Может ли статистика отслеживания мяча рассказать нам, что произошло и когда?",
+          "summary": "По мере того, как обвинения и отрицания кружатся, BBC Sport изучает данные отслеживания мячей в поисках подсказок о том, что происходило во время скандала с подделкой мяча в Австралии.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Sandpapergate: Est-ce que les statistiques de suivi de balle peuvent nous dire ce qui s'est passé et quand?",
+          "summary": "Alors que les accusations et les dénégations tourbillonnent, BBC Sport regarde les données de piste dans la recherche d'indices sur ce qui s'est passé pendant le scandale de la balle en Australie.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Sandpapergate: ¿Pueden las estadísticas de seguimiento de bolas decirnos qué pasó y cuándo?",
+          "summary": "Como acusaciones y negaciones swirl, BBC Sport mira los datos de rastreo de bolas en la búsqueda de pistas sobre lo que pasó durante el escándalo de Australia.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "هل يمكن أن تخبرنا الإحصائيات عن ماذا حدث ومتى؟",
+          "summary": "كإتهامات و إنكارات تَنْفخُ، BBC الرياضة تَنْظرُ إلى بياناتِ تَعقُّب الكرةِ في البحث عن أدلةِ على ما ذَهِبَ أثناء فضيحةِ إستراليةِ",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "沙纸门:球追踪数据能告诉我们发生了什么,什么时候吗?",
+          "summary": "作为指责和否认的扭曲,BBC Sport在寻找有关澳洲扑球丑闻发生时的线索时,关注球轨数据.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Spain's far right eyeing role in power for first time in 51 years",
+      "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T06:03:19Z",
+      "summary": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8ef7/live/e898f4a0-ec90-11f1-99a1-253766e7ad8b.png",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-30T12:57:30Z",
+      "translations": {
+        "ru": {
+          "title": "Крайне правые силы Испании впервые за 51 год",
+          "summary": "Народная партия Испании и крайне правая партия Vox находятся на пути к тому, чтобы занять большинство мест, если они согласятся на коалицию.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Le rôle d'extrême droite de l'Espagne au pouvoir pour la première fois depuis 51 ans",
+          "summary": "Le Parti populaire espagnol et le parti d'extrême droite Vox sont sur la bonne voie pour détenir une majorité de sièges s'ils acceptent une coalition.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "El papel de ojo derecho de España en el poder por primera vez en 51 años",
+          "summary": "El Partido Popular de España y el partido Vox de extrema derecha están en camino para tener una mayoría de asientos si están de acuerdo con una coalición.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "دور (أسبانيا) الأيمن في السلطة لأول مرة في 51 سنة",
+          "summary": "حزب الشعب الإسباني وحزب (فوكس) المتطرفين على الطريق لعقد أغلبية المقاعد إذا وافقوا على تحالف",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "西班牙51年来第一次在权力中扮演极右视的角色",
+          "summary": "西班牙人民党和极右翼的沃克斯党,如果同意联合,就有望占据多数席位.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings",
+      "url": "https://www.bbc.co.uk/news/articles/cm792ldwj01do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T05:46:03Z",
+      "summary": "Young West African migrants are taking a deadly gamble on the Atlantic crossing which can take up to two weeks.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3a6c/live/0902e760-ec9a-11f1-a094-5fdc692f3e33.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-30T12:57:30Z",
+      "translations": {
+        "ru": {
+          "title": "\"Я не вернусь - я чуть не потерял свою жизнь\" Выжившие рассказали о переправах через Канарские острова",
+          "summary": "Молодые западноафриканские мигранты играют в смертельную авантюру на Атлантическом переходе, который может занять до двух недель.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "J'ai failli perdre la vie. Les survivants racontent des traversées mortelles des îles Canaries",
+          "summary": "Les jeunes migrants d'Afrique de l'Ouest prennent un pari mortel sur la traversée de l'Atlantique qui peut prendre jusqu'à deux semaines.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "'No voy a regresar - casi perdí mi vida': Los sobrevivientes cuentan de cruces mortales de Islas Canarias",
+          "summary": "Los jóvenes migrantes de África Occidental están tomando un ataque mortal en el cruce atlántico que puede durar hasta dos semanas.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "أنا لن أعود لقد كدت أفقد حياتي الناجين يقولون عن عبور جزر الكناري المميت",
+          "summary": "ويأخذ المهاجرون الشباب من غرب أفريقيا قمارا مميتا على معبر المحيط الأطلسي يمكن أن يستغرق أسبوعين.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "\"我不会回去,我差点失去生命\": 幸存者讲述致命的加那利群岛过境",
+          "summary": "年轻的西非移民正在大西洋过境点赌博,赌博时间可长达两周。",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Spain's conservatives celebrate win, but can they reach deal to govern with Vox?",
+      "url": "https://www.bbc.co.uk/news/articles/cwp9d7yn5rygo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T05:19:34Z",
+      "summary": "The PP already works with the far right party in four regions, but governing nationally would be very different.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/94d7/live/b8263000-eca7-11f1-99a1-253766e7ad8b.png",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-30T12:57:30Z",
+      "translations": {
+        "ru": {
+          "title": "Испанские консерваторы празднуют победу, но смогут ли они договориться с Vox?",
+          "summary": "Партия уже работает с крайне правой партией в четырех регионах, но управление на национальном уровне будет совсем другим.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Les conservateurs espagnols célèbrent la victoire, mais peuvent-ils conclure un accord pour gouverner avec Vox ?",
+          "summary": "Le PP travaille déjà avec le parti d'extrême droite dans quatre régions, mais gouverner au niveau national serait très différent.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Los conservadores españoles celebran la victoria, pero ¿pueden llegar a un acuerdo para gobernar con Vox?",
+          "summary": "El PP ya trabaja con el partido de extrema derecha en cuatro regiones, pero gobernar a nivel nacional sería muy diferente.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "المحافظين الأسبانيين يحتفلون بالفوز لكن هل يمكنهم الوصول إلى صفقة يحكمون (فوكس)؟",
+          "summary": "The PP already works with the far right party in four regions, but governing nationally would be very different.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "西班牙保守派庆祝胜利,但他们能否达成与沃克斯执政的协议?",
+          "summary": "人民党已经在四个地区与极右翼政党合作,但国家治理却大不相同。",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "What you need to know about Rodrigo Duterte’s historic ICC trial",
+      "url": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T02:00:50Z",
+      "summary": "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1cf3/live/39b075d0-eca9-11f1-a094-5fdc692f3e33.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-30T12:57:30Z",
       "translations": {
         "ru": {
           "title": "Что нужно знать об историческом суде над Родриго Дутерте",
@@ -83,7 +708,49 @@
     {
       "source": "bbc",
       "publisher": "BBC News",
-      "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+      "title": "Musetti leads Italy to fourth straight Davis Cup",
+      "url": "https://www.bbc.co.uk/sport/tennis/articles/c6174941dke1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-29T23:53:23Z",
+      "summary": "Italy extend their extraordinary recent Davis Cup dominance by beating Carlos Alcaraz's Spain in a deciding doubles match to win a fourth successive title.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/fb7e/live/2dcbebf0-ec4a-11f1-ab49-81fc5f09120f.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-11-30T12:57:30Z",
+      "translations": {
+        "ru": {
+          "title": "Мусетти лидирует в Италии в четвертом подряд Кубке Дэвиса",
+          "summary": "Италия расширяет свое экстраординарное недавнее доминирование в Кубке Дэвиса, обыграв Испанию Карлоса Алькараза в решающем парном матче, чтобы выиграть четвертый подряд титул.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Musetti mène l'Italie à la quatrième Coupe Davis consécutive",
+          "summary": "L'Italie étend son extraordinaire domination de la Coupe Davis en battant l'Espagne de Carlos Alcaraz dans un match décisif en double pour remporter un quatrième titre successif.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Musetti conduce Italia a la cuarta Copa Davis recta",
+          "summary": "Italia extiende su extraordinario predominio de la Copa Davis golpeando la España de Carlos Alcaraz en un partido de dobles decisivos para ganar un cuarto título sucesivo.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "(ماوستي) يقود (إيطاليا) إلى رابع (دايفيس كوب)",
+          "summary": "ايطاليا تمدّد سيطرتها الأخيرة على كأس ديفيس بضرب أسبانيا كارلوس ألكاراز في مضاعفات القرار",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "穆塞蒂带领意大利获得第四届戴维斯杯冠军",
+          "summary": "意大利延长了他们最近非凡的戴维斯杯的统治地位,在决赛双打中击败卡洛斯·阿尔卡拉兹的西班牙,连续获得第四名头衔.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "BBQ restaurants are a sign of new wealth in North Korea - but where is the money from?",
       "url": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
       "published": "2026-11-29T23:19:35Z",
       "summary": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
@@ -93,7 +760,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T02:54:38Z",
+      "imageCheckedAt": "2026-11-30T12:57:30Z",
       "translations": {
         "ru": {
           "title": "Северокорейский бум барбекю указывает на приток денежных средств от войны и киберпреступности",
@@ -171,13 +838,13 @@
       "url": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
       "published": "2026-11-29T21:00:57Z",
       "summary": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ee43/live/e511b200-ec35-11f1-99b6-a35a62fa4264.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/23ae/live/c8be25b0-ec8b-11f1-99a1-253766e7ad8b.jpg",
       "category": "news",
       "locationLabel": "BBC News",
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T02:54:38Z",
+      "imageCheckedAt": "2026-11-30T12:57:30Z",
       "translations": {
         "ru": {
           "title": "Фанат Гарри Стайлса получил травму после падения с балкона на концерте",
@@ -219,7 +886,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T02:54:38Z",
+      "imageCheckedAt": "2026-11-30T12:57:30Z",
       "translations": {
         "ru": {
           "title": "Около 2000 мигрантов прибывают на Крит на лодке с пятницы, сообщают греческие чиновники.",
@@ -261,7 +928,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T02:54:38Z",
+      "imageCheckedAt": "2026-11-30T12:57:30Z",
       "translations": {
         "ru": {
           "title": "Соперники израильского руководства стремятся «преодолеть существенные разногласия»",
@@ -377,6 +1044,48 @@
     {
       "source": "un",
       "publisher": "UN News",
+      "title": "Every drop counts: Why the world is gathering in Abu Dhabi to talk about water",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168890",
+      "published": "2026-11-29T12:00:00Z",
+      "summary": "Water is the first thing a newborn baby needs – and the last thing any of us can live without. It is the liquid which hydrates us, it grows the rice and wheat which feeds the world, keeps clinics clean and factories running.",
+      "image": "",
+      "category": "news",
+      "locationLabel": "UN News",
+      "flagCode": "",
+      "imageCredit": "",
+      "imageType": "",
+      "imageCheckedAt": "2026-11-30T12:57:30Z",
+      "translations": {
+        "ru": {
+          "title": "Каждая капля имеет значение: Почему мир собирается в Абу-Даби, чтобы поговорить о воде",
+          "summary": "Вода – это первое, в чем нуждается новорожденный ребенок, и последнее, без чего может жить каждый из нас. Это жидкость, которая увлажняет нас, она выращивает рис и пшеницу, которые кормят мир, поддерживают клиники в чистоте и заводы работают.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Chaque goutte compte : Pourquoi le monde se rassemble à Abu Dhabi pour parler de l'eau",
+          "summary": "L'eau est la première chose dont un nouveau-né a besoin – et la dernière chose que nous pouvons vivre sans. C'est le liquide qui nous hydrate, il cultive le riz et le blé qui nourrit le monde, maintient les cliniques propres et les usines en marche.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Cada gota cuenta: ¿Por qué el mundo se reúne en Abu Dhabi para hablar sobre el agua",
+          "summary": "El agua es lo primero que un bebé recién nacido necesita – y lo último que cualquiera de nosotros puede vivir sin. Es el líquido que nos hidrata, crece el arroz y el trigo que alimenta el mundo, mantiene las clínicas limpias y las fábricas funcionando.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "كل قطرة تُحسب: لماذا يتجمع العالم في أبو ظبي للحديث عن المياه",
+          "summary": "الماء هو أول شيء يحتاجه طفل حديث الولادة وآخر شيء يمكن لأي منا أن يعيش بدونه إنه السائل الذي يهدرنا، ينمو الأرز والقمح الذي يغذي العالم، ويبقي العيادات نظيفة والمصانع تعمل.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "每滴数 : 为什么世界聚集在阿布扎比谈论水",
+          "summary": "水是新生婴儿需要的第一件事,也是我们任何人都无法忍受的最后一件事。 正是这种液体将我们水分化,它种植大米和小麦,供养世界,使诊所保持清洁和工厂运转。",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "un",
+      "publisher": "UN News",
       "title": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
       "url": "https://news.un.org/feed/view/en/story/2026/11/1168896",
       "published": "2026-11-29T12:00:00Z",
@@ -387,7 +1096,7 @@
       "flagCode": "",
       "imageCredit": "",
       "imageType": "",
-      "imageCheckedAt": "2026-11-30T02:54:38Z",
+      "imageCheckedAt": "2026-11-30T12:57:30Z",
       "translations": {
         "ru": {
           "title": "Глава ООН «возмущен» убийством двух сотрудников MSF в больнице Газы",
@@ -424,7 +1133,7 @@
       "flagCode": "",
       "imageCredit": "",
       "imageType": "",
-      "imageCheckedAt": "2026-11-30T02:54:38Z",
+      "imageCheckedAt": "2026-11-30T12:57:30Z",
       "translations": {
         "ru": {
           "title": "От Балтимора до Таджикистана: как молодой инноватор борется с глобальным водным кризисом",
@@ -503,7 +1212,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T02:54:38Z",
+      "imageCheckedAt": "2026-11-30T12:57:30Z",
       "translations": {
         "ru": {
           "title": "Почему выборы в Испании так важны",
@@ -839,7 +1548,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T02:54:38Z",
+      "imageCheckedAt": "2026-11-30T12:57:30Z",
       "translations": {
         "ru": {
           "title": "Полет прервал посадку в Лос-Анджелесе из-за землетрясения",
@@ -1202,7 +1911,7 @@
       "flagCode": "",
       "imageCredit": "",
       "imageType": "",
-      "imageCheckedAt": "2026-11-30T02:54:38Z",
+      "imageCheckedAt": "2026-11-30T12:57:30Z",
       "translations": {
         "ru": {
           "title": "Трибунал отклонил заявку Аргентины на прекращение бурения нефтяных скважин на Фолклендских островах (Мальвинас)",
@@ -7412,680 +8121,10 @@
           "method": "Argos Translate (machine translation; unofficial)"
         }
       }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "First Lady Melania Trump welcomes this year's White House Christmas tree",
-      "url": "https://www.bbc.co.uk/news/videos/c51k9vp48d2vo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-23T18:49:19Z",
-      "summary": "The official 2026 White House Christmas tree is an 18-foot fir from Silent Night Evergreens, a farm in Endeavor, Wisconsin.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cda1/live/ad61f0f0-e76b-11f1-a094-5fdc692f3e33.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "translations": {
-        "ru": {
-          "title": "Первая леди США Мелания Трамп приветствует рождественскую елку в Белом доме",
-          "summary": "Официальная рождественская елка Белого дома 2026 года представляет собой 18-футовую пихту с фермы Silent Night Evergreens в Эндеворе, штат Висконсин.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "La Première Dame Melania Trump accueille l'arbre de Noël de la Maison Blanche cette année",
-          "summary": "L'arbre de Noël officiel de la Maison Blanche 2026 est un sapin de 18 pieds de Silent Night Evergreens, une ferme à Endeavor, Wisconsin.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Primera Dama Melania Trump acoge el árbol de Navidad de la Casa Blanca de este año",
-          "summary": "El árbol oficial de Navidad de la Casa Blanca 2026 es un abeto de 18 pies de Silent Night Evergreens, una granja en Endeavor, Wisconsin.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "السيدة الأولى ميلانيا ترامب ترحب بشجرة عيد الميلاد في البيت الأبيض",
-          "summary": "شجره عيد الميلاد في البيت الأبيض عام 2026 هي خطف ذو 18 قدماً من ليلة (إففرغرينس)، مزرعة في (إنديفور)، (ويسكونسن).",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "第一夫人梅拉尼亚·特朗普 欢迎今年的白宫圣诞树",
-          "summary": "2026年正月白宫圣诞树是一棵出自威斯康辛州Endeavor的农场\"寂静之夜\"(Silent Night Evergreens)的18英尺长的花花.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "Iranian authorities flog singer who performed without hijab, lawyers say",
-      "url": "https://www.bbc.co.uk/news/articles/cq1j6585l5g6o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-23T18:04:20Z",
-      "summary": "Parastoo Ahmadi, three musicians and a producer were reportedly given 74 lashes in Qom.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6a11/live/e201bf70-bb4c-11f1-bc1f-3f186ca4140c.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "translations": {
-        "ru": {
-          "title": "Иранские власти пороли певицу, которая выступала без хиджаба, говорят юристы",
-          "summary": "Парасту Ахмади, три музыканта и продюсер получили 74 удара плетью в Куме.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Les autorités iraniennes flog chanteur qui a joué sans hijab, avocats disent",
-          "summary": "Parastoo Ahmadi, trois musiciens et un producteur auraient reçu 74 coups de fouet à Qom.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Autoridades iraníes cantante de flog que realizó sin hijab, los abogados dicen",
-          "summary": "Parastoo Ahmadi, three musicians and a product were reportedly given 74 lashes in Qom.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "السلطات الإيرانية تهرّب المغني الذي أدّى بدون هيجاب، المحامين يقولون",
-          "summary": "Parastoo Ahmadi, three musicians and a producer were reportedly given 74 lashes in Qom.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "律师们说,",
-          "summary": "据报告,三名音乐家和一名制片人在库姆被鞭打74下。",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "Comedian impersonates Trump's dance moves, mocks trade talks at Canada press dinner",
-      "url": "https://www.bbc.co.uk/news/articles/cr930y92dyx4o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-23T17:14:50Z",
-      "summary": "The impersonator, Canadian comedian Mark Critch, poked fun at the US president's search for a new press secretary and US-Canada trade talks.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9f36/live/7d4e5560-e758-11f1-b407-33329b1ec67a.png",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "translations": {
-        "ru": {
-          "title": "Комик выдает себя за танцевальные движения Трампа, высмеивает торговые переговоры на пресс-ужине в Канаде",
-          "summary": "Олицетворение, канадский комик Марк Крич, высмеял поиск президентом США нового пресс-секретаря и торговые переговоры между США и Канадой.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Le comédien incarne les mouvements de danse de Trump, se moque des discussions commerciales au dîner de presse du Canada",
-          "summary": "L'imitateur, le comédien canadien Mark Critch, s'est amusé à la recherche d'un nouveau secrétaire de presse et de négociations commerciales entre les États-Unis et le Canada.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "El comediante imita los movimientos de baile de Trump, charlas comerciales de mocks en Canadá",
-          "summary": "El imitador, el comediante canadiense Mark Critch, se divirtió en la búsqueda del presidente estadounidense de un nuevo secretario de prensa y conversaciones comerciales entre Estados Unidos y Canadá.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "(كوميديان) ينتحل حركات رقص (ترامب) ويسخر من المحادثات التجارية في (كندا)",
-          "summary": "المُنتَزِق، المُذَلِم الكوميدي الكندي مارك كريتش، سخرَ في بحثِ الرئيسِ الأمريكي عن سكرتير صحافي جديد ومُحادثات تجارية بين الولايات المتحدة وكندا",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "喜剧演员冒充特朗普的舞蹈动作,嘲弄在加拿大的贸易谈判 新闻晚宴",
-          "summary": "冒名顶替的加拿大喜剧演员马克·克里奇(Mark Critch)在美国总统寻找新新闻秘书和美加贸易谈判时,",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "The rise and fall and rise again of Jensen Huang",
-      "url": "https://www.bbc.co.uk/news/articles/cmze750zg0jeo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-23T15:49:52Z",
-      "summary": "Days after resigning while mired in scandal of extra-marital affairs, Nvidia's Jensen Huang is making a remarkable return.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/38db/live/e8339120-deb0-11f1-93e1-3b657b665bcf.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "translations": {
-        "ru": {
-          "title": "Взлет, падение и подъем Дженсена Хуанга",
-          "summary": "Через несколько дней после отставки, погрязнув в скандале внебрачных отношений, Дженсен Хуанг из Nvidia делает замечательное возвращение.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "La montée, la baisse et la montée de Jensen Huang",
-          "summary": "Quelques jours après avoir démissionné alors que le scandale des affaires extra-conjugales était entaché, le Jensen Huang de Nvidia fait un retour remarquable.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "El ascenso y la caída y el ascenso de Jensen Huang",
-          "summary": "Días después de dimitir mientras se miró en escándalo de asuntos extramatrimoniales, Jensen Huang de Nvidia está haciendo un retorno notable.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "ارتفاع وسقوط وارتفاع مرة أخرى",
-          "summary": "بعد أيام من الإستقالة بينما تُجرّد فضيحة للشؤون خارج الزواج، (نافيديا) تعود بشكل ملحوظ.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "黄詹森的起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起起",
-          "summary": "辞职几天后 却陷入婚外情的丑闻 Nvidia的Jensen Huang 正在取得令人瞩目的回报",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "'I want to destroy capitalism, not France': On the streets with the French ultra left",
-      "url": "https://www.bbc.co.uk/news/articles/cw074km48myeo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-23T13:09:52Z",
-      "summary": "The BBC meets the far-left protesters French President Emmanuel Macron says are trying to bring down the Republic.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/87ae/live/24717fd0-e73f-11f1-802a-678be58471bb.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "translations": {
-        "ru": {
-          "title": "Я хочу уничтожить капитализм, а не Францию. На улицах с французским ультралевым",
-          "summary": "Би-би-си встречается с крайне левыми протестующими, которые, по словам президента Франции Эммануэля Макрона, пытаются свергнуть Республику.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Je veux détruire le capitalisme, pas la France. Dans les rues avec l'ultra gauche française",
-          "summary": "La BBC rencontre les manifestants d'extrême gauche Le président français Emmanuel Macron dit qu'ils essaient de faire tomber la République.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Quiero destruir el capitalismo, no Francia: En las calles con la ultra izquierda francesa",
-          "summary": "La BBC se reúne con los manifestantes de extrema izquierda El presidente francés Emmanuel Macron dice que están tratando de derribar la República.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "أريد تدمير الرأسمالية وليس فرنسا في الشوارع مع الموجة الفرنسية",
-          "summary": "الـ(بي بي بي سي) يلتقي بالمتظاهرين المتطرفين الرئيس الفرنسي (إيمانويل ماكرون) يقول أنهم يحاولون إسقاط الجمهورية",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "\"我想摧毁资本主义,而不是法国\": 在街上与法国超左翼",
-          "summary": "英国广播公司与法国总统埃马纽埃尔·麦克龙(Emmanuel Macron)说,",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "un",
-      "publisher": "UN News",
-      "title": "Gaza war has undone 77 years of human development, UN warns",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168862",
-      "published": "2026-11-23T12:00:00Z",
-      "summary": "The UN deputy chief urged renewed international support for a two-State solution to the Israel-Palestine conflict on Monday, warning that Palestinians continue to face violence, displacement and dire living conditions despite the October 2025 ceasefire in G...",
-      "image": "",
-      "category": "news",
-      "locationLabel": "UN News",
-      "flagCode": "",
-      "imageCredit": "",
-      "imageType": "",
-      "translations": {
-        "ru": {
-          "title": "Война в Газе разрушила 77 лет человеческого развития",
-          "summary": "Заместитель главы ООН призвал возобновить международную поддержку решения израильско-палестинского конфликта с двумя государствами в понедельник, предупредив, что палестинцы продолжают сталкиваться с насилием, перемещением и тяжелыми условиями жизни, несмотря на прекращение огня в октябре 2025 года.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "La guerre de Gaza a annulé 77 ans de développement humain, l'ONU met en garde",
-          "summary": "Le chef adjoint de l'ONU a demandé un soutien international renouvelé pour une solution de deux États au conflit israélo-palestinien lundi, avertissant que les Palestiniens continuent à faire face à la violence, aux déplacements et aux conditions de vie terribles malgré le cessez-le-feu d'octobre 2025 à G...",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "La guerra de Gaza ha deshecho 77 años de desarrollo humano, advierte ONU",
-          "summary": "El jefe adjunto de la ONU instó a que se renovara el apoyo internacional para una solución biestatal al conflicto entre Israel y Palestina el lunes, advirtiendo que los palestinos siguen enfrentando violencia, desplazamiento y condiciones de vida difíciles a pesar de la cesación del fuego del...",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "إن حرب غزة قد تخلت عن 77 عاما من التنمية البشرية، وتحذر الأمم المتحدة",
-          "summary": "وحث نائب رئيس الأمم المتحدة على تجديد الدعم الدولي للتوصل إلى حل على أساس وجود دولتين للنزاع بين إسرائيل وفلسطين يوم الاثنين، محذرا من أن الفلسطينيين ما زالوا يواجهون العنف والتشريد والظروف المعيشية المؤلمة على الرغم من وقف إطلاق النار في زاي في تشرين الأول/أكتوبر 2025.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "联合国警告说,加沙战争结束了77年的人类发展。",
-          "summary": "联合国副首长促请国际社会再次支持以巴冲突的两国解决方案,",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "un",
-      "publisher": "UN News",
-      "title": "UN chief urges talks on global AI safety framework, warns of historic shift in power",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168861",
-      "published": "2026-11-23T12:00:00Z",
-      "summary": "UN Secretary-General António Guterres on Monday called on Member States to begin discussions on a multilateral framework for managing the risks of artificial intelligence (AI), warning that the technology is driving “the biggest transfer of power in the his...",
-      "image": "",
-      "category": "news",
-      "locationLabel": "UN News",
-      "flagCode": "",
-      "imageCredit": "",
-      "imageType": "",
-      "translations": {
-        "ru": {
-          "title": "Глава ООН призывает к переговорам о глобальной системе безопасности ИИ и предупреждает об историческом сдвиге власти",
-          "summary": "Генеральный секретарь ООН Антониу Гутерриш в понедельник призвал государства-члены начать обсуждение многосторонней основы управления рисками искусственного интеллекта (ИИ), предупредив, что технология стимулирует «самую большую передачу власти в его стране».",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Le chef de l'ONU appelle à des discussions sur le cadre mondial de sécurité de l'IA, met en garde contre le changement historique du pouvoir",
-          "summary": "Le Secrétaire général de l'ONU, António Guterres, a appelé lundi les États membres à entamer des discussions sur un cadre multilatéral pour la gestion des risques de l'intelligence artificielle (IA), avertissant que la technologie est à...",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "El jefe de la ONU insta a las conversaciones sobre el marco global de seguridad de la IA, advierte de cambios históricos en el poder",
-          "summary": "El lunes el Secretario General de la ONU António Guterres pidió a los Estados Miembros que iniciaran conversaciones sobre un marco multilateral para gestionar los riesgos de la inteligencia artificial (AI), advirtiendo que la tecnología está impulsando “la mayor transferencia de poder...",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "يحث رئيس الأمم المتحدة على إجراء محادثات بشأن الإطار العالمي للسلامة في مجال التنفيذ، ويحذر من التحول التاريخي في السلطة",
-          "summary": "ودعا الأمين العام للأمم المتحدة أنطونيو غوتيريس يوم الاثنين الدول الأعضاء إلى بدء مناقشات بشأن إطار متعدد الأطراف لإدارة مخاطر الاستخبارات الاصطناعية، محذرا من أن التكنولوجيا تقود &quot; أكبر نقل للسلطة في ...",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "联合国首长敦促就全球AI安全框架举行会谈,警告权力的历史性转移。",
-          "summary": "联合国秘书长安东尼奥·古特雷斯星期一呼吁会员国开始讨论管理人工智能风险的多边框架,并警告说,该技术正在推动“他......的最大权力转移......",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "un",
-      "publisher": "UN News",
-      "title": "Security Council LIVE: Winter attacks on Ukraine's power grid and Black Sea shipping threaten lives and global food supplies",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168859",
-      "published": "2026-11-23T12:00:00Z",
-      "summary": "As winter sets in, the Security Council held a high stakes meeting Monday to discuss how Russian attacks on Ukraine's energy grid are leaving civilians without heat, power and water. It will also look at how strikes on Black Sea shipping threaten grain supp...",
-      "image": "",
-      "category": "news",
-      "locationLabel": "UN News",
-      "flagCode": "",
-      "imageCredit": "",
-      "imageType": "",
-      "translations": {
-        "ru": {
-          "title": "Зимние атаки на энергосистему Украины и судоходство в Черном море угрожают жизни и мировым поставкам продовольствия",
-          "summary": "По мере приближения зимы Совет Безопасности провел в понедельник заседание с высокими ставками, чтобы обсудить, как российские атаки на энергосистему Украины оставляют гражданских лиц без тепла, энергии и воды. Он также рассмотрит, как удары по черноморскому судоходству угрожают поставкам зерна.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Conseil de sécurité LIVE : Les attaques hivernales contre le réseau électrique ukrainien et le transport maritime de la mer Noire menacent des vies et des approvisionnements alimentaires mondiaux",
-          "summary": "Alors que l'hiver commence, le Conseil de sécurité s'est réuni lundi pour discuter de la façon dont les attaques russes contre le réseau énergétique ukrainien laissent des civils sans chaleur, ni électricité ni eau. Il examinera également comment les grèves sur le transport maritime de la mer Noire menacent...",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Consejo de Seguridad LIVE: Los ataques de invierno contra la red eléctrica de Ucrania y el transporte marítimo del Mar Negro amenazan vidas y alimentos globales",
-          "summary": "Como se establece en invierno, el Consejo de Seguridad celebró una reunión de alto riesgo el lunes para discutir cómo los ataques rusos contra la red energética de Ucrania están dejando civiles sin calor, poder y agua. También mirará cómo las huelgas en el transporte marítimo del Mar Negro amenazan el...",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "هجمات الشتاء على شبكة الطاقة الأوكرانية والشحن البحري للبحر الأسود تهدد الأرواح والإمدادات الغذائية العالمية",
-          "summary": "ومع اقتراب الشتاء، عقد مجلس الأمن جلسة عالية المخاطر يوم الاثنين لمناقشة كيف أن الهجمات الروسية على شبكة الطاقة الأوكرانية تترك المدنيين دون حرارة أو قوة أو ماء. سينظر أيضاً إلى كيف تُهدد الإضرابات على سفينة (البحر الأسود) سقف الحبوب...",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "安全理事会实况:冬季袭击乌克兰电网和黑海航运威胁生命和全球粮食供应",
-          "summary": "随着冬季的到来,安全理事会星期一举行了一次重大利益会议,以讨论俄罗斯对乌克兰能源网的攻击如何使平民没有热能、电力和水。 它还将研究对黑海航运的打击如何威胁粮食供应......",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "un",
-      "publisher": "UN News",
-      "title": "Heavy fighting in Ituri traps DR Congo Ebola responders: WHO",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168858",
-      "published": "2026-11-23T12:00:00Z",
-      "summary": "Heavy fighting near a hospital in Ituri province in the Democratic Republic of the Congo (DRC) has disrupted the vital work of Ebola responders and forced emergency teams to take cover for more than 24 hours.",
-      "image": "",
-      "category": "news",
-      "locationLabel": "UN News",
-      "flagCode": "",
-      "imageCredit": "",
-      "imageType": "",
-      "translations": {
-        "ru": {
-          "title": "Тяжелые бои в Итури заманивают в ловушку реагировавших на Эболу в ДР Конго: ВОЗ",
-          "summary": "Тяжелые бои возле больницы в провинции Итури в Демократической Республике Конго (ДРК) нарушили жизненно важную работу служб реагирования на Эболу и заставили аварийные группы укрываться более 24 часов.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "De violents combats en Ituri pièges RD Congo Ebola répondeurs: OMS",
-          "summary": "De violents combats près d'un hôpital de la province de l'Ituri en République démocratique du Congo (RDC) ont perturbé le travail vital des intervenants d'Ebola et contraint les équipes d'urgence à se couvrir pendant plus de 24 heures.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Luchas pesadas en Ituri trampas DR Congo Ebola responders: OMS",
-          "summary": "Los intensos combates cerca de un hospital en la provincia de Ituri en la República Democrática del Congo (RDC) han interrumpido la labor vital de los equipos de emergencia y de emergencia forzados a cubrir durante más de 24 horas.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "قتال ثقيل في مصاعد إيبولا في إيتوري",
-          "summary": "وأدى القتال الثقيل بالقرب من مستشفى في مقاطعة إيتوري في جمهورية الكونغو الديمقراطية إلى تعطيل العمل الحيوي الذي يقوم به مستجيبو إيبولا وأفرقة الطوارئ القسرية للتغطية لأكثر من 24 ساعة.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "伊图里的激烈战斗陷阱 DR 刚果埃博拉应对者:世卫组织",
-          "summary": "刚果民主共和国伊图里省一家医院附近发生激烈战斗,干扰了埃博拉应急人员的重要工作,迫使应急小组24小时以上进行掩护。",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "un",
-      "publisher": "UN News",
-      "title": "Libya: UN mission urges probe into Benghazi port attacks",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168857",
-      "published": "2026-11-23T12:00:00Z",
-      "summary": "The UN Support Mission in Libya (UNSMIL) has called for an independent investigation into attacks carried out at Benghazi port and off the coast of the eastern city on Sunday.",
-      "image": "",
-      "category": "news",
-      "locationLabel": "UN News",
-      "flagCode": "",
-      "imageCredit": "",
-      "imageType": "",
-      "translations": {
-        "ru": {
-          "title": "Ливия: миссия ООН призывает расследовать нападения в порту Бенгази",
-          "summary": "Миссия ООН по поддержке в Ливии (МООНПЛ) призвала провести независимое расследование нападений, совершенных в порту Бенгази и у побережья восточного города в воскресенье.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Libye: la mission des Nations Unies exhorte à enquêter sur les attaques au port de Benghazi",
-          "summary": "La Mission d'appui des Nations Unies en Libye (MINUL) a appelé à une enquête indépendante sur les attaques menées dimanche au port de Benghazi et au large des côtes de la ville orientale.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Libia: Misión de las Naciones Unidas insta a la sonda en ataques portuarios de Benghazi",
-          "summary": "La Misión de Apoyo de las Naciones Unidas en Libia (UNSMIL) ha pedido una investigación independiente de los ataques realizados en el puerto de Benghazi y frente a la costa de la ciudad oriental el domingo.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "ليبيا: تحث بعثة الأمم المتحدة على التحقيق في هجمات ميناء بنغازي",
-          "summary": "ودعت بعثة الأمم المتحدة للدعم في ليبيا إلى إجراء تحقيق مستقل في الهجمات التي نفذت في ميناء بنغازي وخارج ساحل المدينة الشرقية يوم الأحد.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "利比亚:联合国特派团敦促调查班加西港口袭击",
-          "summary": "联合国利比亚支助团(联利支助团)要求独立调查星期日在班加西港和东部城市外海岸进行的袭击。",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "Ukraine shares video of strikes on Russian ships off Libya",
-      "url": "https://www.bbc.co.uk/news/videos/c6wy93q5wwqvo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-23T11:34:10Z",
-      "summary": "President Zelensky said a Russia warship was sunk, with a Russian cargo ship also hit.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9cc6/live/7a950f50-e738-11f1-99b6-a35a62fa4264.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "translations": {
-        "ru": {
-          "title": "Украина поделилась видео ударов по российским кораблям у берегов Ливии",
-          "summary": "Президент Зеленский сказал, что военный корабль России был потоплен, а российский грузовой корабль также пострадал.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "L'Ukraine partage la vidéo des frappes sur les navires russes au large de la Libye",
-          "summary": "Le président Zelensky a dit qu'un navire de guerre russe a été coulé, avec un cargo russe également touché.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Ucrania comparte video de huelgas en buques rusos fuera de Libia",
-          "summary": "El presidente Zelensky dijo que un buque de guerra ruso estaba hundido, con un buque de carga ruso también golpeó.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "تتقاسم أوكرانيا أشرطة فيديو لإضرابات على السفن الروسية من ليبيا",
-          "summary": "الرئيس (زيلينسكي) قال أن سفينة حربية روسية قد غرقت، مع ضرب سفينة شحن روسية أيضاً.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "乌克兰分享俄罗斯船只在利比亚出海被袭击的视频",
-          "summary": "泽连斯基总统说一艘俄罗斯军舰被击沉,一艘俄罗斯货船也遇袭.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "Five takeaways from the failed climate talks COP31",
-      "url": "https://www.bbc.co.uk/news/articles/cm75237wlp3lo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-23T06:33:50Z",
-      "summary": "The COP31 summit in Antalya was the longest-running climate talks in UN history.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/55f7/live/e38ff1a0-e71f-11f1-99b6-a35a62fa4264.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "translations": {
-        "ru": {
-          "title": "Пять выводов из неудачных переговоров по климату COP31",
-          "summary": "Саммит COP31 в Анталье стал самым продолжительным климатическим саммитом в истории ООН.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Cinq reprises des négociations sur le climat ratées COP31",
-          "summary": "Le sommet de la COP31 à Antalya a été la plus longue conférence sur le climat de l'histoire de l'ONU.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Cinco tomas de las conversaciones climáticas fallidas COP31",
-          "summary": "La cumbre COP31 en Antalya fue las conversaciones climáticas más largas de la historia de la ONU.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "خمسة مداخل من محادثات المناخ الفاشلة",
-          "summary": "The COP31 Summit in Antalya was the longest-running climate talks in UN history.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "气候谈判失败的5人",
-          "summary": "在安塔利亚举行的COP31峰会是联合国历史上持续时间最长的气候会谈。",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "San Francisco is enjoying an AI boom, but worries about a crash are growing",
-      "url": "https://www.bbc.co.uk/news/articles/cqe9k09j9jv4o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-23T00:08:00Z",
-      "summary": "AI employees in the industry's epicentre - San Francisco - worry that the sector is overheated.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/06d6/live/b3d40440-e712-11f1-a094-5fdc692f3e33.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "translations": {
-        "ru": {
-          "title": "Сан-Франциско переживает бум ИИ, но опасения по поводу аварии растут",
-          "summary": "Сотрудники ИИ в эпицентре отрасли — Сан-Франциско — опасаются, что сектор перегревается.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "San Francisco profite d'un boom de l'IA, mais s'inquiète d'un crash",
-          "summary": "Les employés de l'IA dans l'épicentre de l'industrie - San Francisco - craignent que le secteur soit surchauffé.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "San Francisco está disfrutando de un boom de AI, pero las preocupaciones acerca de un accidente están creciendo",
-          "summary": "Los empleados de AI en el epicentro de la industria - San Francisco - se preocupan de que el sector esté sobrecalentado.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "سان فرانسيسكو يستمتع بازدهار AI، ولكن القلق حول تحطم ينمو",
-          "summary": "موظفون في مركز الصناعة سان فرانسيسكو قلقون من أن القطاع مسخن",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "旧金山正在享受AI的兴起 但坠机的担忧却在增加",
-          "summary": "AI员工在该行业的震中 - 旧金山 - 担心该部门过热.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "wto",
-      "publisher": "World Trade Organization",
-      "title": "Members briefed on food export restrictions history, safeguard mechanism",
-      "url": "https://www.wto.org/english/news_e/news26_e/agng_23nov26_565_e.htm",
-      "published": "2026-11-23T00:00:00Z",
-      "summary": "The history of negotiations on export restrictions on food and a proposed special safeguard mechanism (SSM) for developing economies were the focus of meetings of the Committee on Agriculture's negotiations body on 23 November. This was the latest in a seri...",
-      "image": "https://www.wto.org/images/img_index/photos/Vegetable_fields_beautiful-morning-view-indonesia-panorama-landscap-2026-09-25-01-40-06-utc_lg.jpg",
-      "category": "news",
-      "locationLabel": "World Trade Organization",
-      "flagCode": "",
-      "imageCredit": "World Trade Organization",
-      "imageType": "publisher-selected page image"
-    },
-    {
-      "source": "wto",
-      "publisher": "World Trade Organization",
-      "title": "Trade-facilitating measures help offset rise in new G20 trade restrictions",
-      "url": "https://www.wto.org/english/news_e/news26_e/tmg20_23nov26_559_e.htm",
-      "published": "2026-11-23T00:00:00Z",
-      "summary": "The number of tariff increases and other non-facilitating trade measures introduced by G20 economies rose sharply in the first half of 2026, and the stockpile of such measures reached a record level, according to the WTO's latest report on G20 trade measure...",
-      "image": "https://www.wto.org/images/img_index/photos/g20_report_nov2026_20261123102524_lg.jpg",
-      "category": "news",
-      "locationLabel": "World Trade Organization",
-      "flagCode": "",
-      "imageCredit": "World Trade Organization",
-      "imageType": "publisher-selected page image",
-      "translations": {
-        "ru": {
-          "title": "Меры по содействию торговле помогают компенсировать рост новых торговых ограничений G20",
-          "summary": "В первой половине 2026 года резко возросло количество повышений тарифов и других не способствующих торговле мер, введенных экономиками G20, а запасы таких мер достигли рекордного уровня, говорится в последнем докладе ВТО о торговой мере G20.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Les mesures de facilitation du commerce contribuent à compenser la hausse des nouvelles restrictions commerciales du G20",
-          "summary": "Le nombre d'augmentations tarifaires et d'autres mesures commerciales non facilitantes introduites par les économies du G20 a fortement augmenté au cours de la première moitié de 2026, et le stock de ces mesures a atteint un niveau record, selon le dernier rapport de l'OMC sur les mesures commerciales du G20...",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Las medidas de facilitación del comercio ayudan a compensar el aumento de las nuevas restricciones comerciales del G20",
-          "summary": "El número de aumentos arancelarios y otras medidas comerciales no facilitadoras introducidas por las economías del G20 aumentó notablemente en la primera mitad de 2026, y el arsenal de esas medidas alcanzó un nivel sin precedentes, según el último informe de la OMC sobre la medida comercial del G20...",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "وتساعد تدابير تيسير التجارة في التعويض عن القيود التجارية الجديدة لمجموعة العشرين",
-          "summary": "وارتفع عدد الزيادات في التعريفات الجمركية وغيرها من التدابير التجارية غير الميسرة التي أدخلتها اقتصادات مجموعة العشرين ارتفاعاً حاداً في النصف الأول من عام 2026، ووصلت مخزون هذه التدابير إلى مستوى قياسي، وفقاً لآخر تقرير لمنظمة التجارة العالمية عن التدبير التجاري لمجموعة العشرين.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "贸易便利化措施有助于抵消20国集团新的贸易限制增加",
-          "summary": "根据世贸组织关于20国集团贸易措施的最新报告,2026年上半年,20国集团经济体实行的关税增加和其他非便利贸易措施的数量急剧上升,此类措施的库存达到创纪录水平. .",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "wto",
-      "publisher": "World Trade Organization",
-      "title": "EU launches safeguard investigation into certain composite input materials",
-      "url": "https://www.wto.org/english/news_e/news26_e/safe_eec_23nov26_561_e.htm",
-      "published": "2026-11-23T00:00:00Z",
-      "summary": "On 23 November 2026, the European Union notified the WTO’s Committee on Safeguards that it had initiated, on the same day (23 November 2026), a safeguard investigation into imports of certain composite input materials.",
-      "image": "https://www.wto.org/images/img_index/photos/wtobuilding320202_lg.jpg",
-      "category": "news",
-      "locationLabel": "World Trade Organization",
-      "flagCode": "",
-      "imageCredit": "World Trade Organization",
-      "imageType": "publisher-selected page image",
-      "translations": {
-        "ru": {
-          "title": "ЕС начинает расследование в отношении некоторых композитных материалов",
-          "summary": "23 ноября 2026 года Европейский союз уведомил Комитет ВТО по гарантиям о том, что в тот же день (23 ноября 2026 года) он инициировал расследование в отношении импорта некоторых композитных исходных материалов.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "L'UE lance une enquête de sauvegarde sur certains matériaux d'entrée composites",
-          "summary": "Le 23 novembre 2026, l'Union européenne a notifié au Comité des garanties de l'OMC qu'elle avait ouvert, le même jour (23 novembre 2026), une enquête de sauvegarde sur les importations de certains intrants composites.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "La UE pone en marcha la investigación de ciertos materiales de insumos compuestos",
-          "summary": "El 23 de noviembre de 2026, la Unión Europea notificó al Comité de Salvaguardias de la OMC que había iniciado, el mismo día (23 de noviembre de 2026), una investigación de salvaguardia de las importaciones de determinados materiales de insumos compuestos.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "عمليات الإطلاق التي يقوم بها الاتحاد الأوروبي تضمن التحقيق في بعض مواد المدخلات المركبة",
-          "summary": "وفي 23 تشرين الثاني/نوفمبر 2026، أبلغ الاتحاد الأوروبي لجنة الضمانات التابعة لمنظمة التجارة العالمية بأنها شرعت، في اليوم نفسه (23 تشرين الثاني/نوفمبر 2026)، في إجراء تحقيق ضماني في واردات بعض مواد المدخلات المركبة.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "欧盟发射保障对某些复合投入材料的调查",
-          "summary": "2026年11月23日,欧洲联盟通知世贸组织保障委员会,它已于同日(2026年11月23日)开始对进口某些复合投入材料进行保障调查。",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "wto",
-      "publisher": "World Trade Organization",
-      "title": "Agriculture group meeting weighs trends in global food market trade",
-      "url": "https://www.wto.org/english/news_e/news26_e/fsec_23nov26_562_e.htm",
-      "published": "2026-11-23T00:00:00Z",
-      "summary": "Current conditions in global agricultural commodities were the focus of a meeting of the Agricultural Market Information System (AMIS) Global Food Market Information Group, held at WTO headquarters in Geneva on 23-24 November. The AMIS, launched by the G20...",
-      "image": "https://www.wto.org/images/img_index/photos/Harvest_farmer-harvesting-grain-with-combine-harvester-on-2026-09-23-13-12-37-utc_lg.jpg",
-      "category": "news",
-      "locationLabel": "World Trade Organization",
-      "flagCode": "",
-      "imageCredit": "World Trade Organization",
-      "imageType": "publisher-selected page image",
-      "translations": {
-        "ru": {
-          "title": "Совещание группы по сельскому хозяйству взвешивает тенденции в мировой торговле продуктами питания",
-          "summary": "Текущие условия в глобальных сельскохозяйственных товарах были в центре внимания встречи Глобальной информационной группы по продовольственному рынку (AMIS), состоявшейся в штаб-квартире ВТО в Женеве 23-24 ноября. AMIS, запущенный G20",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "La réunion du groupe Agriculture évalue les tendances du commerce mondial des produits alimentaires",
-          "summary": "La situation actuelle des produits agricoles mondiaux a fait l'objet d'une réunion du Groupe d'information sur le Système d'information sur les marchés agricoles (AMIS), qui s'est tenue au siège de l'OMC à Genève les 23 et 24 novembre. L'AMIS, lancée par le G20...",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "La reunión del grupo agrícola pesa las tendencias del comercio mundial de alimentos",
-          "summary": "Las condiciones actuales de los productos básicos agrícolas mundiales fueron el centro de una reunión del Grupo Mundial de Información sobre Mercados Agrícolas, celebrada en la sede de la OMC en Ginebra los días 23 y 24 de noviembre. El AMIS, lanzado por el G20...",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "اجتماع المجموعات الزراعية يزن الاتجاهات في التجارة العالمية في أسواق الأغذية",
-          "summary": "وتمثلت الظروف الراهنة في السلع الأساسية الزراعية العالمية في تركيز اجتماع للفريق العالمي للمعلومات المتعلقة بسوق الأغذية التابع لنظام المعلومات الزراعية، عقد في مقر منظمة التجارة العالمية في جنيف في الفترة من 23 إلى 24 تشرين الثاني/نوفمبر. الـ \"أى إس\" ، الذي أطلقته مجموعة العشرين",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "农业小组会议衡量全球粮食市场贸易的趋势",
-          "summary": "全球农业商品的现状是11月23日至24日在日内瓦世贸组织总部举行的农产品市场信息系统全球粮食市场信息小组会议的重点。 20国集团发起的非盟驻苏特派团...",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
     }
   ],
   "status": "partial",
-  "media_count": 168,
+  "media_count": 172,
   "sources": [
     "un",
     "bbc",
