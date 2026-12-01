@@ -1,10 +1,551 @@
 {
-  "updated_at": "2026-11-30T16:20:07Z",
+  "updated_at": "2026-12-01T03:43:05Z",
   "items": [
     {
       "source": "bbc",
       "publisher": "BBC News",
-      "title": "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss",
+      "title": "Pregnant inmate who took police vehicle recaptured in New Mexico",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-01T03:34:54Z",
+      "summary": "Rebecca Taylor made her escape last week while being taken back to prison from a prenatal appointment.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2a82/live/12edd180-ecb4-11f1-a094-5fdc692f3e33.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-01T03:43:05Z",
+      "translations": {
+        "ru": {
+          "title": "В Нью-Мексико задержана беременная заключенная, взявшая под контроль полицейский автомобиль",
+          "summary": "Ребекка Тейлор совершила побег на прошлой неделе, когда ее вернули в тюрьму после родов.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Le Nouveau-Mexique reprend une détenue enceinte qui a pris le contrôle d'un véhicule de police",
+          "summary": "Rébecca Taylor s'est échappée la semaine dernière alors qu'elle était renvoyée en prison d'un rendez-vous prénatal.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Nuevo México recaptura a reclusos embarazadas que tomaron el control del vehículo policial",
+          "summary": "Rebecca Taylor hizo que escapara la semana pasada mientras estaba siendo llevado a prisión de una cita prenatal.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "新墨西哥州抓获控制警车的孕妇",
+          "summary": "丽贝卡 Taylor上星期在被送回监狱时逃跑了",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "سجين حامل اختطف سيارة شرطة في نيو مكسيكو",
+          "summary": "ريبيكا تايلور) جعلتها تهرب الأسبوع الماضي) بينما أعيدت للسجن من موعد ما قبل الولادة",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
+      "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-01T02:05:08Z",
+      "summary": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4493/live/d4b509d0-ed10-11f1-a32f-214c4e6a6a34.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-01T03:43:05Z",
+      "translations": {
+        "ru": {
+          "title": "Лос-Анджелес готовится к «угрожающим жизни» штормам и внезапным наводнениям",
+          "summary": "Лос-Анджелес готовится к мощному зимнему шторму через несколько дней после того, как Калифорния была потрясена мощным землетрясением и рекордно высокими приливными волнами.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Les appareils de Los Angeles pour les tempêtes et les crues éclairs",
+          "summary": "Los Angeles se prépare à une puissante tempête hivernale quelques jours après que la Californie ait été secouée par un puissant tremblement de terre et des vagues de marée records.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Brazos de Los Ángeles para tormentas de 'vivir' e inundaciones flash",
+          "summary": "Los Ángeles se jacta de una poderosa tormenta de invierno justo días después de que California fuera sacudida por un poderoso terremoto y ondas de marea alta.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "(لوس أنجليس) تُحمّل لعواصف مهدّدة للحياة والفيضانات المفاجئة",
+          "summary": "لوس انجلوس تتفاخر لعاصفة شتوية قوية بعد أيام فقط من كاليفورنيا كانت تهتز بزلزال قوي وموجات ميدالية عالية",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "洛杉矶是“威胁生命”的风暴和山洪的堡垒",
+          "summary": "洛杉矶在加利福尼亚州被强烈地震和创纪录的海啸震撼几天后 正在狂风肆虐",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "North Korea's Kim Jong Un heads to China for state visit",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-01T01:11:55Z",
+      "summary": "This would mark Kim's second meeting with Xi Jinping this year, after Xi's trip to Pyongyang in June.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3235/live/ea1accb0-ed1f-11f1-a95c-0f040ec5e70c.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-01T03:43:05Z",
+      "translations": {
+        "ru": {
+          "title": "Ким Чен Ын посетит Китай, сообщают государственные СМИ",
+          "summary": "Эта поездка станет второй встречей Кима с Си в этом году после визита Си в Пхеньян в июне.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Kim Jong Un pour visiter la Chine, dit les médias d'État",
+          "summary": "Ce voyage marquerait la deuxième rencontre de Kim avec Xi cette année, après la visite de Xi à Pyongyang en juin.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Kim Jong Un para visitar China, dice los medios estatales",
+          "summary": "Este viaje marcaría la segunda reunión de Kim con Xi este año, tras la visita de Xi a Pyongyang en junio.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "كيم جونغ أون لزيارة الصين يقول وسائل الإعلام",
+          "summary": "هذه الرحلة ستقيم لقاء (كيم) الثاني مع (زي) هذا العام (بعد زيارة (شي لـ(بيونغ يانغ في حزيران",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "金正恩访问中国,",
+          "summary": "这次旅行将标志着金正日今年6月习近平访问平壤后与习近平的第二次会议.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Bodies of woman and two children found in Sydney a day after husband drowned while fishing",
+      "url": "https://www.bbc.co.uk/news/articles/ck9d762pew2zo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-01T00:57:54Z",
+      "summary": "Two children have been found dead in an apartment hours after their mother's body was pulled from the ocean.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f487/live/91974770-ed16-11f1-8d9d-ab1261085ca0.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-01T03:43:05Z",
+      "translations": {
+        "ru": {
+          "title": "Тела женщины и двух детей нашли в Сиднее через день после того, как муж утонул во время рыбалки",
+          "summary": "Двое детей были найдены мертвыми в квартире через несколько часов после того, как тело их матери было извлечено из океана.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Corps de femme et deux enfants trouvés à Sydney un jour après la noyade du mari pendant la pêche",
+          "summary": "Deux enfants ont été retrouvés morts dans un appartement quelques heures après que le corps de leur mère ait été tiré de l'océan.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Cuerpos de mujeres y dos niños encontrados en Sydney un día después del marido ahogado mientras pescaba",
+          "summary": "Dos niños han sido encontrados muertos en un apartamento horas después de que el cuerpo de su madre fue sacado del océano.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "جثث النساء وطفلين وجدت في سيدني بعد يوم من غرق الزوج أثناء الصيد",
+          "summary": "تم العثور على طفلين في شقة بعد ساعات من سحب جثة والدتهما من المحيط",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "丈夫在捕鱼时溺死一天后在悉尼发现的妇女和两个孩子的尸体",
+          "summary": "在母亲的尸体被从海洋中拉出后数小时,发现两个孩子在公寓里死亡.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "'People made it seem like an El Dorado already': Why content creators are visiting Burkina Faso",
+      "url": "https://www.bbc.co.uk/news/articles/cv1j6wlneg4yo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-01T00:40:19Z",
+      "summary": "Despite travel warnings, content creators from around the world have been drawn to Burkina Faso.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e421/live/71998a00-ea5a-11f1-a094-5fdc692f3e33.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-01T03:43:05Z",
+      "translations": {
+        "ru": {
+          "title": "Люди уже сделали вид, что это Эльдорадо: Почему создатели контента посещают Буркина-Фасо",
+          "summary": "Несмотря на предупреждения о путешествиях, создатели контента со всего мира были привлечены в Буркина-Фасо.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Les gens ont déjà fait croire à un El Dorado : Pourquoi les créateurs de contenu visitent le Burkina Faso",
+          "summary": "Malgré les avertissements de voyage, les créateurs de contenu du monde entier ont été attirés au Burkina Faso.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "\"La gente lo hizo parecer un El Dorado ya\": Por qué los creadores de contenido visitan Burkina Faso",
+          "summary": "A pesar de las advertencias de viaje, los creadores de contenido de todo el mundo han sido atraídos a Burkina Faso.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "الناس جعلوا الأمر يبدو مثل الدورادو لماذا يزور المبدعين بوركينا فاسو",
+          "summary": "Despite travel warnings, content creators from around the world have been drawn to Burkina Faso.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "\"人们已经把它变成一个埃尔多拉多\": 内容创作者为何访问布基纳法索",
+          "summary": "尽管旅行警告,世界各地的内容创作者还是被吸引到布基纳法索。",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Eight people arrested for allegedly assisting fugitive who gunned down police",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2el4knly2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-01T00:28:30Z",
+      "summary": "Eight people have been arrested across three Australian states for assisting fugitive murderer Dezi Freeman.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9e0a/live/f7f38500-0d5c-11f1-b5e2-dd58fc65f0f6.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-01T03:43:05Z",
+      "translations": {
+        "ru": {
+          "title": "Восемь человек арестованы за помощь беглецу, который застрелил полицейских",
+          "summary": "Восемь человек были арестованы в трех австралийских штатах за помощь беглому убийце Дези Фриман.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Huit personnes arrêtées pour avoir aidé un fugitif qui aurait abattu la police",
+          "summary": "Huit personnes ont été arrêtées dans trois États australiens pour avoir aidé le meurtrier fugitif Dezi Freeman.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "ثمانية أشخاص ألقي القبض عليهم بتهمة مساعدة الهاربين الذين أطلقوا النار على الشرطة",
+          "summary": "اعتقل ثمانية أشخاص عبر ثلاث ولايات استرالية لمساعدة القاتل الهارب ديزي فريمان.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "8人因据称协助逃犯枪杀警察而被捕",
+          "summary": "澳洲三个州共有8人因协助逃犯凶手德齐·弗里曼被捕.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+      "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-01T00:21:48Z",
+      "summary": "Nidal Hasan was scheduled to be executed 3 December for the 2009 attack, during which he shot and killed 13 unarmed soldiers and injured dozens of others.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/925e/live/a14aee40-ed13-11f1-99a1-253766e7ad8b.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-01T03:43:05Z",
+      "translations": {
+        "ru": {
+          "title": "Судья США приостановил запланированную расстрельную казнь нападавшего на Форт-Худ",
+          "summary": "Нидал Хасан должен был быть казнен 3 декабря 2009 года за нападение, в ходе которого он застрелил 13 безоружных солдат и ранил десятки других.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Le juge américain arrête l'exécution prévue de l'assaillant de Fort Hood",
+          "summary": "Nidal Hasan devait être exécuté le 3 décembre pour l'attaque de 2009, au cours de laquelle il a tué 13 soldats non armés et en a blessé des dizaines.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "El juez de EE.UU. detiene la ejecución del equipo de disparos de ataque de Fort Hood",
+          "summary": "Nidal Hasan fue ejecutado el 3 de diciembre para el ataque de 2009, durante el cual disparó y mató a 13 soldados desarmados e hirió a decenas de otros.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "قاضي الولايات المتحدة توقف عن التخطيط لإطلاق النار",
+          "summary": "ومن المقرر أن يُعدم ندال حسن في 3 كانون الأول/ديسمبر بسبب هجوم عام 2009، الذي أطلق خلاله النار على 13 جنديا غير مسلحين وقتل عشرات آخرين.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "美国法官暂停处决胡德堡袭击者的计划",
+          "summary": "尼达尔·哈桑原定于12月3日因2009年袭击而被处决,期间他开枪打死了13名手无寸铁的士兵,并打伤数十人.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Estonia's border shutdown with Russia poses dilemma for families",
+      "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T22:03:24Z",
+      "summary": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/464b/live/0cef0450-ed0b-11f1-80a2-134e283dd7fd.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-01T03:43:05Z",
+      "translations": {
+        "ru": {
+          "title": "Закрытие границы Эстонии с Россией ставит семьи перед дилеммой",
+          "summary": "Эстония закрыла свои автомобильные и пешеходные пограничные переходы с Россией по крайней мере на шесть месяцев из-за проблем национальной безопасности.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "L'arrêt de la frontière avec la Russie pose un dilemme pour les familles",
+          "summary": "L'Estonie a fermé ses frontières routières et piétonnes avec la Russie pendant au moins six mois pour des raisons de sécurité nationale.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "El cierre fronterizo de Estonia con Rusia plantea dilema para las familias",
+          "summary": "Estonia ha cerrado sus cruces de carreteras y fronteras peatonales con Rusia durante al menos seis meses por motivos de seguridad nacional.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "إغلاق الحدود الإستونية مع روسيا يضع معضلة للأسر",
+          "summary": "وأغلقت إستونيا طريقها وعبورها الحدودية مع روسيا لمدة لا تقل عن ستة أشهر على الشواغل الأمنية الوطنية.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "爱沙尼亚与俄罗斯的边境关闭给家庭带来了两难境地",
+          "summary": "爱沙尼亚已经关闭了与俄罗斯的公路和行人过境点,至少6个月,这是出于国家安全考虑。",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Rihanna speaks about 'terrifying' drive-by shooting at her home for first time",
+      "url": "https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T20:25:07Z",
+      "summary": "A 36-year-old woman has been charged with attempted murder for the shooting in March.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-01T03:43:05Z",
+      "translations": {
+        "ru": {
+          "title": "Рианна впервые рассказала о «ужасающей» стрельбе в своем доме",
+          "summary": "36-летняя женщина была обвинена в покушении на убийство за стрельбу в марте.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Rihanna parle de \"terrifiant\" en train de tirer sur sa maison pour la première fois",
+          "summary": "Une femme de 36 ans a été accusée de tentative de meurtre pour la fusillade de mars.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Rihanna habla de 'terrificar' disparos en su casa por primera vez",
+          "summary": "A 36-year-old woman has been charged with attempted murder for the shooting in March.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "(ريهانا) تتحدث عن \"تصديق\" إطلاق النار في منزلها لأول مرة",
+          "summary": "امرأة تبلغ من العمر 36 عاما اتهمت بمحاولة قتل بسبب إطلاق النار في آذار/مارس.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "瑞汉娜第一次在家中 说着\"恐怖\"驾车杀人",
+          "summary": "一名36岁的妇女因3月枪击案被控谋杀未遂。",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+      "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T19:37:09Z",
+      "summary": "Bassam al-Hassan oversaw Syria's chemical weapons programme and was a senior adviser to ousted President Bashar al-Assad.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4f58/live/1f2919a0-ece1-11f1-bea7-dbdff43ac2cf.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-01T03:43:05Z",
+      "translations": {
+        "ru": {
+          "title": "Ливан арестовал сирийского экс-генерала, разыскиваемого в связи с химическими атаками",
+          "summary": "Бассам аль-Хасан курировал программу химического оружия в Сирии и был старшим советником свергнутого президента Башара Асада.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Le Liban arrête l'ex-général syrien recherché dans le cadre d'attaques d'armes chimiques",
+          "summary": "Bassam al-Hassan a supervisé le programme d'armes chimiques de la Syrie et a été conseiller principal du président évincé Bachar al-Assad.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Líbano arresta a ex general sirio buscado en relación con ataques con armas químicas",
+          "summary": "Bassam al-Hassan supervisó el programa de armas químicas de Siria y fue asesor senior de derrocar al presidente Bashar al-Assad.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "لبنان يلقي القبض على السوريين السابقين المطلوبين فيما يتصل بهجمات الأسلحة الكيميائية",
+          "summary": "أشرف باسام الحسن على برنامج الأسلحة الكيميائية في سوريا وكان مستشارا كبيرا لطرد الرئيس بشار الأسد.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "黎巴嫩逮捕与化学武器袭击有关的叙利亚前通缉犯",
+          "summary": "巴萨姆·哈桑监督叙利亚的化学武器方案,并担任推翻巴沙尔·阿萨德总统的高级顾问。",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "What Spain's election means for Europe",
+      "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T19:23:04Z",
+      "summary": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cb79/live/42e241f0-eceb-11f1-bea7-dbdff43ac2cf.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-01T03:43:05Z",
+      "translations": {
+        "ru": {
+          "title": "Что выборы в Испании значат для Европы",
+          "summary": "Испания является одной из серии выборов, которые могут изменить континент, если избиратели в других странах последуют ее примеру и примут правые партии.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Ce que signifie l'élection de l'Espagne pour l'Europe",
+          "summary": "L'Espagne fait partie d'une série d'élections qui pourraient remodeler le continent si les électeurs suivaient ailleurs son exemple et s'embrassaient les partis de droite.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Lo que significa la elección de España para Europa",
+          "summary": "España es una de una serie de elecciones que podrían remodelar el continente si los votantes en otros lugares siguen su liderazgo y abrazan a los partidos de la derecha.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "ما تعنيه انتخابات إسبانيا لأوروبا",
+          "summary": "إسبانيا هي واحدة من سلسلة من الانتخابات التي يمكن أن تعيد تشكيل القارة إذا كان الناخبون في مكان آخر يتبعون قيادتها ويحتضنون أحزاب اليمين.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "西班牙的选举对欧洲的意义",
+          "summary": "西班牙是一系列选举之一,如果其他地方的选民遵循其领导并接纳右翼政党,这些选举可以重新塑造非洲大陆。",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T18:41:40Z",
+      "summary": "Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8d3e/live/87c0ff20-ecee-11f1-9371-396fb86471bd.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-01T03:43:05Z",
+      "translations": {
+        "ru": {
+          "title": "Новое израильское правительство - это возможность для перезагрузки, заявил глава Unrwa Би-би-си.",
+          "summary": "Кристиан Сондерс также говорит, что пилотный проект по вводу в Газу так называемых Международных стабилизационных сил может сработать, если будет сделано правильно.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Le nouveau gouvernement israélien est l'occasion de se réinitialiser.",
+          "summary": "Christian Saunders dit également qu'un projet pilote visant à permettre à une soi-disant Force internationale de stabilisation d'entrer à Gaza pourrait fonctionner si cela était fait correctement.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Nuevo gobierno israelí es la oportunidad de reasentarse, el jefe de Unrwa le dice a la BBC",
+          "summary": "Christian Saunders también dice que un proyecto piloto para permitir una llamada Fuerza Internacional de Estabilización a Gaza podría funcionar si se hace correctamente.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "حكومة إسرائيلية جديدة هي فرصة لإعادة ضبط، رئيس أوروا يقول BBC",
+          "summary": "ويقول كريستيان ساوندرز أيضا إن مشروعا رائدا يتيح ما يسمى بالقوة الدولية للاستقرار في غزة يمكن أن يعمل إذا ما تم على النحو المناسب.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "以色列新政府是重设的机会,",
+          "summary": "克里斯蒂安·桑德斯还说,一个允许所谓的国际稳定部队进入加沙的试点项目,如果做得适当,就可以奏效。",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
+      "url": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T17:12:42Z",
+      "summary": "The Philippines ex-president is charged with three counts of murder and attempted murder allegedly committed during his anti-drug campaign.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ad74/live/e29948d0-ed02-11f1-99a1-253766e7ad8b.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-01T03:43:05Z",
+      "translations": {
+        "ru": {
+          "title": "Экс-президент Дутерте не признает себя виновным, поскольку открывается суд по его преступлениям против человечности",
+          "summary": "Экс-президент Филиппин обвиняется в трех убийствах и покушениях на убийство, предположительно совершенных во время его антинаркотической кампании.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "L'ex-président Duterte plaide non coupable car son procès pour crimes contre l'humanité s'ouvre",
+          "summary": "L'ex-président des Philippines est accusé de trois chefs d'accusation de meurtre et de tentative de meurtre qui auraient été commis pendant sa campagne antidrogue.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "El ex presidente Duterte se declara inocente mientras se abre el juicio por crímenes de lesa humanidad",
+          "summary": "The Philippines ex-president is charged with three counts of murder and attempted murder allegedly committed during his anti-drug campaign.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "الرئيس السابق (دورتي) اعترف بأنه غير مذنب كجريمته ضد الإنسانية",
+          "summary": "The Philippines ex-president is charged with three counts of murder and attempted murder allegedly committed during his anti-drug campaign.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "前总统杜特特在开始审判危害人类罪时表示不认罪",
+          "summary": "菲律宾前总统被控在禁毒运动期间犯有三项谋杀罪和谋杀未遂罪。",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
       "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
       "published": "2026-11-30T15:46:43Z",
       "summary": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
@@ -14,7 +555,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T16:20:07Z",
+      "imageCheckedAt": "2026-12-01T03:43:05Z",
       "translations": {
         "ru": {
           "title": "Правые партии Испании стремятся сформировать коалицию, поскольку Санчес покидает Социалистическую партию из-за проигрыша на выборах",
@@ -56,7 +597,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T16:20:07Z",
+      "imageCheckedAt": "2026-12-01T03:43:05Z",
       "translations": {
         "ru": {
           "title": "Суд отклонил апелляцию Саркози по делу о финансировании кампании в Ливии",
@@ -98,7 +639,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T16:20:07Z",
+      "imageCheckedAt": "2026-12-01T03:43:05Z",
       "translations": {
         "ru": {
           "title": "Новый лидер Испании смотрит вправо, когда надвигается коалиция",
@@ -177,7 +718,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T16:20:07Z",
+      "imageCheckedAt": "2026-12-01T03:43:05Z",
       "translations": {
         "ru": {
           "title": "Гана ограничивает вывод средств из банков кибератаками, нацеленными на финансовую систему",
@@ -209,48 +750,6 @@
     {
       "source": "bbc",
       "publisher": "BBC News",
-      "title": "Pregnant inmate who took police vehicle recaptured in New Mexico",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-30T12:15:33Z",
-      "summary": "Rebecca Taylor made her escape last week while being taken back to prison from a prenatal appointment.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2a82/live/12edd180-ecb4-11f1-a094-5fdc692f3e33.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T16:20:07Z",
-      "translations": {
-        "ru": {
-          "title": "В Нью-Мексико задержана беременная заключенная, взявшая под контроль полицейский автомобиль",
-          "summary": "Ребекка Тейлор совершила побег на прошлой неделе, когда ее вернули в тюрьму после родов.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Le Nouveau-Mexique reprend une détenue enceinte qui a pris le contrôle d'un véhicule de police",
-          "summary": "Rébecca Taylor s'est échappée la semaine dernière alors qu'elle était renvoyée en prison d'un rendez-vous prénatal.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Nuevo México recaptura a reclusos embarazadas que tomaron el control del vehículo policial",
-          "summary": "Rebecca Taylor hizo que escapara la semana pasada mientras estaba siendo llevado a prisión de una cita prenatal.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "新墨西哥州抓获控制警车的孕妇",
-          "summary": "丽贝卡 Taylor上星期在被送回监狱时逃跑了",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "سجين حامل اختطف سيارة شرطة في نيو مكسيكو",
-          "summary": "ريبيكا تايلور) جعلتها تهرب الأسبوع الماضي) بينما أعيدت للسجن من موعد ما قبل الولادة",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
       "title": "Russian tourist killed in South Africa hippo attack",
       "url": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&at_campaign=rss",
       "published": "2026-11-30T12:09:09Z",
@@ -261,7 +760,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T16:20:07Z",
+      "imageCheckedAt": "2026-12-01T03:43:05Z",
       "translations": {
         "ru": {
           "title": "Российский турист погиб в Южной Африке в результате нападения гиппопотама",
@@ -471,7 +970,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T16:20:07Z",
+      "imageCheckedAt": "2026-12-01T03:43:05Z",
       "translations": {
         "ru": {
           "title": "Более 100 подземных толчков зафиксировано после землетрясения в Лос-Анджелесе",
@@ -507,13 +1006,13 @@
       "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
       "published": "2026-11-30T10:17:10Z",
       "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c0e8/live/1e985050-ecaa-11f1-99b6-a35a62fa4264.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/faf2/live/3afcf8f0-ed2b-11f1-9d8e-95de2b0bfcb5.jpg",
       "category": "news",
       "locationLabel": "BBC News",
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T16:20:07Z",
+      "imageCheckedAt": "2026-12-01T03:43:05Z",
       "translations": {
         "ru": {
           "title": "Три вопроса, стоящие перед Дженсеном Хуангом из Nvidia, когда он предстает перед Конгрессом",
@@ -555,7 +1054,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T16:20:07Z",
+      "imageCheckedAt": "2026-12-01T03:43:05Z",
       "translations": {
         "ru": {
           "title": "Моди возрождает законопроект, чтобы кардинально перекроить политическую карту Индии",
@@ -580,48 +1079,6 @@
         "zh": {
           "title": "莫迪重振法案,",
           "summary": "政府提出了增加议会席位的修订法案,并重新绘制印度的选举地图.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "Kim Jong Un to visit China, says state media",
-      "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-30T09:53:36Z",
-      "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T16:20:07Z",
-      "translations": {
-        "ru": {
-          "title": "Ким Чен Ын посетит Китай, сообщают государственные СМИ",
-          "summary": "Эта поездка станет второй встречей Кима с Си в этом году после визита Си в Пхеньян в июне.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Kim Jong Un pour visiter la Chine, dit les médias d'État",
-          "summary": "Ce voyage marquerait la deuxième rencontre de Kim avec Xi cette année, après la visite de Xi à Pyongyang en juin.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Kim Jong Un para visitar China, dice los medios estatales",
-          "summary": "Este viaje marcaría la segunda reunión de Kim con Xi este año, tras la visita de Xi a Pyongyang en junio.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "كيم جونغ أون لزيارة الصين يقول وسائل الإعلام",
-          "summary": "هذه الرحلة ستقيم لقاء (كيم) الثاني مع (زي) هذا العام (بعد زيارة (شي لـ(بيونغ يانغ في حزيران",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "金正恩访问中国,",
-          "summary": "这次旅行将标志着金正日今年6月习近平访问平壤后与习近平的第二次会议.",
           "method": "Argos Translate (machine translation; unofficial)"
         }
       }
@@ -681,7 +1138,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T16:20:07Z",
+      "imageCheckedAt": "2026-12-01T03:43:05Z",
       "translations": {
         "ru": {
           "title": "Уилл Ким Чен Ын Визит ООН в Китай назначил встречу Трампа?",
@@ -807,7 +1264,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T16:20:07Z",
+      "imageCheckedAt": "2026-12-01T03:43:05Z",
       "translations": {
         "ru": {
           "title": "В Чили арестовали 14 французских спортсменов за осквернение археологических памятников",
@@ -891,7 +1348,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T16:20:07Z",
+      "imageCheckedAt": "2026-12-01T03:43:05Z",
       "translations": {
         "ru": {
           "title": "Крайне правые силы Испании впервые за 51 год",
@@ -933,7 +1390,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T16:20:07Z",
+      "imageCheckedAt": "2026-12-01T03:43:05Z",
       "translations": {
         "ru": {
           "title": "\"Я не вернусь - я чуть не потерял свою жизнь\" Выжившие рассказали о переправах через Канарские острова",
@@ -1017,7 +1474,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T16:20:07Z",
+      "imageCheckedAt": "2026-12-01T03:43:05Z",
       "translations": {
         "ru": {
           "title": "Что нужно знать об историческом суде над Родриго Дутерте",
@@ -1037,6 +1494,48 @@
         "zh": {
           "title": "关于罗德里戈·杜特尔特的历史性国际刑事法院审判,你需要了解什么?",
           "summary": "BBC的乔纳森·赫德(Jonathan Head)解释了为什么前菲律宾总统因被指控的危害人类罪在国际刑事法院受审.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "wto",
+      "publisher": "World Trade Organization",
+      "title": "Director-General urges members to turn engagement into results ahead of next Ministerial",
+      "url": "https://www.wto.org/english/news_e/news26_e/tnc_30nov26_570_e.htm",
+      "published": "2026-11-30T00:00:00Z",
+      "summary": "WTO Director-General Ngozi Okonjo-Iweala called on members to use 2027 to restore momentum to WTO negotiations and put the organization on a credible path towards outcomes at the 15th Ministerial Conference (MC15) due to take place in 2028, warning that pro...",
+      "image": "https://www.wto.org/images/img_index/photos/DG1Z6A5037_20261130165839_lg.jpg",
+      "category": "news",
+      "locationLabel": "World Trade Organization",
+      "flagCode": "",
+      "imageCredit": "World Trade Organization",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-01T03:43:05Z",
+      "translations": {
+        "ru": {
+          "title": "Генеральный директор настоятельно призывает членов преобразовать участие в результаты в преддверии следующего министерского заседания",
+          "summary": "Генеральный директор ВТО Нгози Оконджо-Ивеала призвал членов ВТО использовать 2027 год для восстановления импульса к переговорам в ВТО и поставить организацию на надежный путь к результатам 15-й Министерской конференции (MC15), которая должна состояться в 2028 году.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Le Directeur général exhorte les membres à faire de l'engagement un résultat avant la prochaine réunion ministérielle",
+          "summary": "Le Directeur général de l'OMC, Ngozi Okonjo-Iweala, a demandé aux membres d'utiliser 2027 pour relancer les négociations de l'OMC et de mettre l'organisation sur une voie crédible vers les résultats de la 15e Conférence ministérielle (MC15) qui doit avoir lieu en 2028, en...",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "El Director General insta a los miembros a que conviertan la participación en resultados antes de la próxima Conferencia Ministerial",
+          "summary": "El Director General de la OMC, Ngozi Okonjo-Iweala, pidió a los miembros que utilizaran 2027 para restablecer el impulso a las negociaciones de la OMC y poner a la organización en un camino creíble hacia los resultados en la 15a Conferencia Ministerial (MC15) que tendría lugar en 2028, advirtiendo...",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "يحث المدير العام الأعضاء على تحويل المشاركة إلى نتائج قبل انعقاد الوزراء المقبل",
+          "summary": "ودعا المدير العام لمنظمة التجارة العالمية نغوزي أوكونجو - إيوالا الأعضاء إلى استخدام 2027 لاستعادة الزخم لمفاوضات منظمة التجارة العالمية ووضع المنظمة على طريق موثوق به نحو تحقيق نتائج في المؤتمر الوزاري الخامس عشر المقرر عقده في عام 2028، محذراً من أن هذا الدافع...",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "总干事敦促各成员在下届部长级会议之前将参与转化为成果。",
+          "summary": "世贸组织总干事恩戈齐·奥孔乔-伊韦拉呼吁各成员利用2027年恢复世贸组织谈判的势头,并使该组织在定于2028年举行的第15次部长级会议(MC15)上走上取得结果的可信道路,警告说,赞成.",
           "method": "Argos Translate (machine translation; unofficial)"
         }
       }
@@ -1096,7 +1595,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T16:20:07Z",
+      "imageCheckedAt": "2026-12-01T03:43:05Z",
       "translations": {
         "ru": {
           "title": "Северокорейский бум барбекю указывает на приток денежных средств от войны и киберпреступности",
@@ -7743,490 +8242,11 @@
           "method": "Argos Translate (machine translation; unofficial)"
         }
       }
-    },
-    {
-      "source": "un",
-      "publisher": "UN News",
-      "title": "World News in Brief: Vaccine crisis in Yemen, aid for Ukraine, another UNRWA staffer killed",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168871",
-      "published": "2026-11-24T12:00:00Z",
-      "summary": "More than 364,000 people have been displaced in Yemen since the beginning of August as fighting and insecurity continue, the UN Office for the Coordination of Humanitarian Affairs (OCHA) said on Tuesday.",
-      "image": "",
-      "category": "news",
-      "locationLabel": "UN News",
-      "flagCode": "",
-      "imageCredit": "",
-      "imageType": "",
-      "translations": {
-        "ru": {
-          "title": "World News in Brief: Вакцинный кризис в Йемене, помощь Украине, еще один сотрудник БАПОР убит",
-          "summary": "Более 364 000 человек были перемещены в Йемене с начала августа, поскольку продолжаются боевые действия и отсутствие безопасности, сообщило во вторник Управление ООН по координации гуманитарных вопросов (УКГВ).",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "World News in Brief: Crise des vaccins au Yémen, aide à l'Ukraine, un autre fonctionnaire de l'UNRWA tué",
-          "summary": "Plus de 364 000 personnes ont été déplacées au Yémen depuis le début du mois d'août alors que les combats et l'insécurité se poursuivent, a déclaré mardi le Bureau de la coordination des affaires humanitaires (OCHA).",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "World News in Brief: Vaccine crisis en Yemen, aid for Ukraine, another OOPS staffer killed",
-          "summary": "Más de 364.000 personas han sido desplazadas en el Yemen desde principios de agosto a medida que continúan los combates y la inseguridad, dijo el martes la Oficina de Coordinación de Asuntos Humanitarios de las Naciones Unidas.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "世界新闻简报:也门疫苗危机、援助乌克兰、近东救济工程处另一名工作人员遇害",
-          "summary": "联合国人道主义事务协调厅(人道协调厅)星期二说,自8月初以来,也门有364 000多人流离失所,因为战斗和不安全仍在继续。",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "un",
-      "publisher": "UN News",
-      "title": "Decades of gains against AIDS could unravel as HIV funding dries up",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168869",
-      "published": "2026-11-24T12:00:00Z",
-      "summary": "Decades of progress against AIDS, one of the greatest public health achievements in history, could go into reverse as international HIV funding is cut and campaigns against human rights and gender equality gain ground, the UN agency devoted to ending the pa...",
-      "image": "",
-      "category": "news",
-      "locationLabel": "UN News",
-      "flagCode": "",
-      "imageCredit": "",
-      "imageType": "",
-      "translations": {
-        "ru": {
-          "title": "Десятилетия успехов в борьбе со СПИДом могут рухнуть, поскольку финансирование борьбы с ВИЧ истощается",
-          "summary": "Десятилетия прогресса в борьбе со СПИДом, одним из величайших достижений общественного здравоохранения в истории, могут пойти вспять, поскольку международное финансирование борьбы с ВИЧ сокращается, а кампании против прав человека и гендерного равенства набирают силу.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Des décennies de progrès dans la lutte contre le sida pourraient se terminer au fur et à mesure que le financement du VIH s'assèche",
-          "summary": "Des décennies de progrès dans la lutte contre le sida, l'une des plus grandes réalisations de l'histoire en matière de santé publique, pourraient s'inverser à mesure que le financement international du VIH est réduit et que les campagnes contre les droits de l'homme et l'égalité des...",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Decenios de los avances contra el SIDA podrían desentrañarse a medida que la financiación del VIH se agota",
-          "summary": "Decenios de los progresos en la lucha contra el SIDA, uno de los mayores logros en la historia en materia de salud pública, podrían revertirse a medida que se reduzca la financiación internacional del VIH y se reduzcan las campañas contra los derechos humanos y la igualdad entre los géneros, el organismo de las Naciones Unidas dedicado a poner fin al...",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "يمكن أن تتكشف عقود من المكاسب التي تحققت ضد الإيدز مع انخفاض التمويل المتعلق بفيروس نقص المناعة البشرية",
-          "summary": "ويمكن أن تتحول عقود من التقدم في مكافحة الإيدز، وهي واحدة من أعظم إنجازات الصحة العامة في التاريخ، مع توقف التمويل الدولي لفيروس نقص المناعة البشرية، وشن حملات ضد حقوق الإنسان والمساواة بين الجنسين، ووكالة الأمم المتحدة المكرسة لإنهاء هذا المرض.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "随着艾滋病毒供资耗尽,数十年防治艾滋病的成果可能会瓦解",
-          "summary": "数十年防治艾滋病的进展是历史上最大的公共卫生成就之一,随着国际艾滋病毒筹资的削减和反对人权和两性平等运动的深入开展,致力于结束父权的联合国机构有可能发生逆转.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "un",
-      "publisher": "UN News",
-      "title": "‘Far too much failure’: UN deputy chief’s final call to end violence against women",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168868",
-      "published": "2026-11-24T12:00:00Z",
-      "summary": "UN Deputy Secretary-General Amina Mohammed warned on Tuesday that another woman or girl would be killed by a partner or family member before she finished speaking, as she called for justice for survivors and consequences for perpetrators.",
-      "image": "",
-      "category": "news",
-      "locationLabel": "UN News",
-      "flagCode": "",
-      "imageCredit": "",
-      "imageType": "",
-      "translations": {
-        "ru": {
-          "title": "«Слишком много неудач»: последний призыв заместителя главы ООН прекратить насилие в отношении женщин",
-          "summary": "Заместитель Генерального секретаря ООН Амина Мохаммед предупредила во вторник, что еще одна женщина или девочка будет убита партнером или членом семьи, прежде чем она закончит говорить, поскольку она призвала к справедливости для выживших и последствиям для преступников.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "« Trop d'échecs : dernier appel du chef adjoint de l'ONU pour mettre fin à la violence à l'égard des femmes",
-          "summary": "La Secrétaire générale adjointe de l'ONU, Amina Mohammed, a averti mardi qu'une autre femme ou fille serait tuée par un partenaire ou un membre de sa famille avant de prendre la parole, alors qu'elle demandait justice pour les survivants et les conséquences pour les auteurs.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "“Far demasiado fracaso”: Llamamiento final del subjefe de la ONU para poner fin a la violencia contra las mujeres",
-          "summary": "El Secretario General Adjunto de la ONU, Amina Mohammed, advirtió el martes que otra mujer o niña sería asesinada por un socio o miembro de la familia antes de terminar de hablar, ya que pidió justicia para los sobrevivientes y consecuencias para los autores.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "\" 太多的失败 \" :联合国副主任关于结束暴力侵害妇女行为的最后呼吁",
-          "summary": "联合国常务副秘书长Amina Mohammed星期二警告说,另一名妇女或女孩将在发言结束前被伴侣或家庭成员杀害,因为她呼吁为幸存者伸张正义,并对肇事者造成后果。",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "un",
-      "publisher": "UN News",
-      "title": "Security Council LIVE: Can conflict resolution keep pace as AI and drones reshape war?",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168866",
-      "published": "2026-11-24T12:00:00Z",
-      "summary": "When the UN was founded in 1945, computers, the internet and satellites were the stuff of science fiction. Today, artificial intelligence (AI) is already assisting in targeting, drones are reshaping warfare and disinformation is spreading in unprecedented w...",
-      "image": "",
-      "category": "news",
-      "locationLabel": "UN News",
-      "flagCode": "",
-      "imageCredit": "",
-      "imageType": "",
-      "translations": {
-        "ru": {
-          "title": "Совет Безопасности: Может ли разрешение конфликтов идти в ногу с ИИ и дронами, которые меняют ход войны?",
-          "summary": "Когда ООН была основана в 1945 году, компьютеры, интернет и спутники были предметом научной фантастики. Сегодня искусственный интеллект (ИИ) уже помогает в нацеливании, беспилотники меняют методы ведения войны, а дезинформация распространяется в беспрецедентных масштабах.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Conseil de sécurité VIVRE : La résolution des conflits peut-elle suivre le rythme de l'IA et des drones remodeler la guerre ?",
-          "summary": "Lorsque l'ONU a été fondée en 1945, les ordinateurs, l'Internet et les satellites étaient la matière de la science-fiction. Aujourd'hui, l'intelligence artificielle (AI) aide déjà à cibler, les drones remodelent la guerre et la désinformation se répand dans...",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Consejo de Seguridad VIVO: ¿Puede la resolución de conflictos mantener el ritmo a medida que IA y drones reformen la guerra?",
-          "summary": "Cuando la ONU fue fundada en 1945, las computadoras, internet y satélites eran lo de la ciencia ficción. Hoy, la inteligencia artificial (AI) ya está ayudando a atacar, los drones están remodelando la guerra y la desinformación se está propagando en...",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "مجلس الأمن حي: هل يمكن لحل النزاعات أن يواكب مع قيام منظمة العفو الدولية والطائرات بدون طيار بإعادة تشكيل الحرب؟",
-          "summary": "عندما تأسست الأمم المتحدة في عام 1945 كانت الحواسيب و الإنترنت و الأقمار الصناعية اليوم، الذكاء الاصطناعي يساعد بالفعل في الاستهداف، الطائرات بدون طيار تُعيد تشكيل الحرب والتضليل ينتشر في غير مسبوق...",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "安全理事会现场直播:在AI和无人机重塑战争时,冲突的解决能否跟上步伐?",
-          "summary": "1945年联合国成立时,计算机,互联网和卫星都是科幻小说的内容. 今天,人工智能已经在协助瞄准目标,无人机正在重塑战争,而虚假信息在史无前例的w.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "un",
-      "publisher": "UN News",
-      "title": "DR Congo: Concern for trapped Ebola workers as violence against women and girls deepens",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168865",
-      "published": "2026-11-24T12:00:00Z",
-      "summary": "Staff from the World Health Organization (WHO) and Ebola responders remain trapped in a hospital in Ituri province, Democratic Republic of the Congo (DRC), as heavy fighting continues in the vicinity, the UN agency said in an update on Tuesday.",
-      "image": "",
-      "category": "news",
-      "locationLabel": "UN News",
-      "flagCode": "",
-      "imageCredit": "",
-      "imageType": "",
-      "translations": {
-        "ru": {
-          "title": "ДР Конго: Углубляется обеспокоенность по поводу застрявших в ловушке работников Эбола из-за насилия в отношении женщин и девочек",
-          "summary": "Сотрудники Всемирной организации здравоохранения (ВОЗ) и службы реагирования на Эболу остаются в ловушке в больнице в провинции Итури, Демократическая Республика Конго (ДРК), поскольку в окрестностях продолжаются тяжелые бои, говорится в обновлении агентства ООН во вторник.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "RD Congo : La violence à l'égard des femmes et des filles s'intensifie dans la préoccupation des travailleurs piégés d'Ebola",
-          "summary": "Le personnel de l'Organisation mondiale de la santé (OMS) et les intervenants d'Ebola restent piégés dans un hôpital de la province de l'Ituri, en République démocratique du Congo (RDC), alors que de violents combats se poursuivent dans les environs.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "DR Congo: La preocupación por los trabajadores del Ébola atrapados mientras la violencia contra las mujeres y las niñas se profundiza",
-          "summary": "El personal de la Organización Mundial de la Salud (OMS) y los equipos de ébola siguen atrapados en un hospital en la provincia de Ituri, República Democrática del Congo (RDC), mientras continúan los intensos combates en las inmediaciones, dijo la agencia de las Naciones Unidas en una actualización el martes.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "DR 刚果:关注被困的埃博拉工作人员,因为暴力侵害妇女和女童行为加剧",
-          "summary": "世界卫生组织(世卫组织)和埃博拉应急人员仍困在刚果民主共和国伊图里省的一家医院,",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "un",
-      "publisher": "UN News",
-      "title": "Colombia: Guterres urges renewed commitment to landmark peace deal",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168864",
-      "published": "2026-11-24T12:00:00Z",
-      "summary": "UN Secretary-General António Guterres has commended Colombia for progress achieved in the decade since a landmark accord known as the Final Peace Agreement ended more than 50 years of insurgency but stressed the need to fully implement its provisions.",
-      "image": "",
-      "category": "news",
-      "locationLabel": "UN News",
-      "flagCode": "",
-      "imageCredit": "",
-      "imageType": "",
-      "translations": {
-        "ru": {
-          "title": "Колумбия: Гутерриш призывает к возобновлению приверженности мирному соглашению",
-          "summary": "Генеральный секретарь ООН Антониу Гутерриш высоко оценил прогресс, достигнутый Колумбией за десятилетие после того, как знаковое соглашение, известное как Заключительное мирное соглашение, завершило более 50 лет мятежа, но подчеркнул необходимость полного выполнения его положений.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Colombie : Guterres demande un engagement renouvelé en faveur d'un accord de paix historique",
-          "summary": "Le Secrétaire général de l'ONU, António Guterres, a félicité la Colombie pour les progrès accomplis au cours de la décennie écoulée depuis qu'un accord historique connu sous le nom d'accord de paix final a mis fin à plus de 50 ans d'insurrection, mais a souligné la nécessité d'appliquer pleinement ses dispositions.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Colombia: Guterres insta a que se renueva el compromiso con un acuerdo de paz histórico",
-          "summary": "El Secretario General de las Naciones Unidas, António Guterres, encomió a Colombia por los progresos logrados en el decenio desde que un acuerdo histórico conocido como Acuerdo Final de Paz terminó más de 50 años de insurgencia, pero destacó la necesidad de aplicar plenamente sus disposiciones.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "كولومبيا: يحث الضيوف على تجديد الالتزام باتفاق السلام التاريخي",
-          "summary": "وأثنى الأمين العام للأمم المتحدة أنطونيو غوتيريس على كولومبيا للتقدم الذي أحرزته في العقد منذ أن انتهى الاتفاق التاريخي المعروف باتفاق السلام النهائي أكثر من 50 عاما من التمرد، ولكنه شدد على ضرورة التنفيذ الكامل لأحكامه.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "哥伦比亚:古特雷斯敦促重新致力于具有里程碑意义的和平协议",
-          "summary": "联合国秘书长安东尼奥·古特雷斯赞扬了哥伦比亚自一项被称为《最后和平协定》的里程碑式协定结束50多年的叛乱以来在十年中取得的进展,但强调必须充分执行其规定。",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "un",
-      "publisher": "UN News",
-      "title": "Five women killed every hour by partners or family members",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168863",
-      "published": "2026-11-24T12:00:00Z",
-      "summary": "Some 47,000 women and girls were killed by intimate partners or family members in 2025 – five every hour – according to new UN figures published on Tuesday.",
-      "image": "",
-      "category": "news",
-      "locationLabel": "UN News",
-      "flagCode": "",
-      "imageCredit": "",
-      "imageType": "",
-      "translations": {
-        "ru": {
-          "title": "Пять женщин, убитых каждый час партнерами или членами семьи",
-          "summary": "Около 47 000 женщин и девочек были убиты интимными партнерами или членами семьи в 2025 году - пять каждый час - согласно новым данным ООН, опубликованным во вторник.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Cinq femmes tuées chaque heure par des partenaires ou des membres de leur famille",
-          "summary": "Quelque 47 000 femmes et filles ont été tuées par des partenaires intimes ou des membres de leur famille en 2025 – cinq par heure – selon les nouveaux chiffres de l'ONU publiés mardi.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Cinco mujeres matan cada hora por parejas o familiares",
-          "summary": "Unas 47.000 mujeres y niñas fueron asesinadas por parejas íntimas o familiares en 2025 – cinco cada hora – según nuevas cifras de la ONU publicadas el martes.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "خمس نساء قتلن كل ساعة من قبل الشركاء أو أفراد الأسرة",
-          "summary": "وقُتل نحو 000 47 امرأة وفتاة على يد شركاء حميميين أو أفراد من الأسرة في عام 2025 - خمس كل ساعة - وفقا لأرقام جديدة صادرة عن الأمم المتحدة يوم الثلاثاء.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "每小时有5名妇女被伴侣或家庭成员杀害",
-          "summary": "根据星期二发表的联合国新数字,2025年约有47 000名妇女和女童被亲密伴侣或家庭成员杀害,每小时5起。",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "Car bomb tears through Colombian city wounding more than 20",
-      "url": "https://www.bbc.co.uk/news/articles/cjqlq2n4np7do?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-24T11:45:52Z",
-      "summary": "The explosion is the latest in a string of attacks on buildings housing the security forces and government offices.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/17c0/live/f8f77110-e811-11f1-99a1-253766e7ad8b.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "translations": {
-        "ru": {
-          "title": "Слезы от бомбы в колумбийском городе ранили более 20 человек",
-          "summary": "Взрыв является последним в серии нападений на здания, в которых находятся силы безопасности и правительственные учреждения.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Des larmes de voiture à travers la ville colombienne ont blessé plus de 20 personnes",
-          "summary": "L'explosion est la dernière d'une série d'attaques contre des bâtiments abritant les forces de sécurité et les bureaux du gouvernement.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Bombas de coches a través de la ciudad colombiana hiriendo más de 20",
-          "summary": "La explosión es la última en una serie de ataques contra edificios que albergan a las fuerzas de seguridad y las oficinas gubernamentales.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "دموع قنابل السيارات عبر المدينة الكولومبية",
-          "summary": "The explosion is the latest in a string of attacks on buildings housing the security forces and government offices.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "汽车炸弹流出哥伦比亚城市 20多人受伤",
-          "summary": "爆炸是一系列袭击安全部队和政府办公室大楼事件的最新事件。",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "Pope Francis' diary reveals claims he saw the devil three times",
-      "url": "https://www.bbc.co.uk/news/articles/cm78270l4z7no?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-24T11:10:57Z",
-      "summary": "Published extracts from the late pontiff's diary claim one of the visions happened \"in the choir loft\" during Mass.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6bfc/live/e3f9d920-e7f2-11f1-ab60-79086b6495b8.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "translations": {
-        "ru": {
-          "title": "Дневник Папы Франциска показал, что он трижды видел дьявола",
-          "summary": "Опубликованные выдержки из дневника покойного понтифика утверждают, что одно из видений произошло «в чердаке хора» во время мессы.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Le journal du pape François révèle qu'il a vu le diable trois fois",
-          "summary": "Des extraits publiés du journal de feu Pontiff affirment qu'une des visions s'est produite \"dans le loft de chœur\" pendant la messe.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "El diario del Papa Francisco revela afirmaciones que vio al diablo tres veces",
-          "summary": "Extractos publicados del diario del fallecido pontífice afirman que una de las visiones sucedió \"en el loft del coro\" durante la misa.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "مذكرات بوب فرانسيس تكشف عن ادعاءات أنه رأى الشيطان ثلاث مرات",
-          "summary": "مقتطفات منشورة من مفكرة القطب الراحل تدّعي أن أحد الرؤى حدث \"في شقة الجوقة\" خلال الكتلة",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "Pope Francis的日记显示他见过魔鬼三次",
-          "summary": "发表于后期庞蒂夫的日记中的摘录称其中一幅视觉发生在弥撒期间的\"合唱楼\".",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "Nato chief vows defence against space threat after Russian nuclear satellite reports",
-      "url": "https://www.bbc.co.uk/news/articles/c9x2er1ry2mzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-24T10:58:51Z",
-      "summary": "German media said Russia planned to launch a satellite with a nuclear warhead into space in coming weeks.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f9e8/live/05da8d30-e7d7-11f1-a094-5fdc692f3e33.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "translations": {
-        "ru": {
-          "title": "Глава НАТО пообещал защититься от космической угрозы после сообщений российских ядерных спутников",
-          "summary": "Немецкие СМИ сообщили, что в ближайшие недели Россия планирует запустить в космос спутник с ядерной боеголовкой.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Le chef de l'OTAN annonce sa défense contre la menace spatiale après les rapports de satellites nucléaires russes",
-          "summary": "Selon les médias allemands, la Russie prévoyait de lancer un satellite avec une ogive nucléaire dans l'espace dans les prochaines semaines.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Nato promete defensa contra la amenaza espacial después de los informes de satélites nucleares rusos",
-          "summary": "Los medios alemanes dijeron que Rusia planeaba lanzar un satélite con una ojiva nuclear en el espacio en las próximas semanas.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "ناتو رئيس نذور الدفاع ضد تهديد الفضاء بعد تقارير السواتل النووية الروسية",
-          "summary": "وسائل الإعلام الألمانية قالت أن روسيا تخطط لإطلاق قمر صناعي برؤوس حربية نووية في الفضاء في الأسابيع القادمة",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "纳托酋长发誓在俄罗斯核卫星报告后防御空间威胁",
-          "summary": "德国媒体称,俄罗斯计划在未来几周内将一颗带有核弹头的卫星发射入太空.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "Trump faces backlash after saying he 'convinced' Nvidia to reinstate CEO Jensen Huang",
-      "url": "https://www.bbc.co.uk/news/articles/cq5y1k8ez407o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-24T10:53:37Z",
-      "summary": "Nvidia had come under pressure from President Trump to reappoint Huang, whose comeback helped add $1tn to the company's stock value.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c94d/live/cfb736f0-e78a-11f1-a5c2-c57ab9df3111.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-24T16:17:06Z",
-      "translations": {
-        "ru": {
-          "title": "Трамп столкнулся с негативной реакцией после того, как сказал, что «убедил» Nvidia восстановить генерального директора Дженсена Хуанга",
-          "summary": "Nvidia попала под давление президента Трампа, чтобы переназначить Хуана, чье возвращение помогло добавить 1 трлн долларов к стоимости акций компании.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Trump fait face à un contrecoup après avoir dit « convaincu » Nvidia de réintégrer le PDG Jensen Huang",
-          "summary": "Nvidia avait subi des pressions de la part du président Trump pour qu'il reconstitue Huang, dont le retour a contribué à ajouter 1 $tn à la valeur en actions de l'entreprise.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Trump se enfrenta a la reacción después de decir que 'convenció' Nvidia para reincorporar al CEO Jensen Huang",
-          "summary": "Nvidia había venido bajo presión del presidente Trump para volver a nombrar a Huang, cuyo regreso ayudó a añadir $1tn al valor de stock de la compañía.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "(ترامب) يواجه صدام بعد أن قال أنه أقنع (نيفيديا) بإعادة المدير التنفيذي (جينسن هوانغ)",
-          "summary": "(نيفيديا) تعرضت لضغوط من الرئيس (ترامب) ليعيد تعيين (هوانغ) الذي ساعدت عودته على إضافة دولار إلى قيمة أسهم الشركة",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "特朗普在表示\"说服\"恩维迪亚恢复CEOJensen Huang后面临反弹.",
-          "summary": "Nvidia受到特朗普总统的压力,要求重新任命黄克诚,黄克诚的复出帮助公司增加了1tn的股价.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "Watch: Moment troops raid home and capture Mexican drug lord",
-      "url": "https://www.bbc.co.uk/news/videos/cm62p9y3y04qo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-24T09:09:41Z",
-      "summary": "Newly-released bodycam footage shows the moment troops detained 'El Chapo Isidro', who had managed to evade capture for years.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3d08/live/65108220-e7df-11f1-a094-5fdc692f3e33.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "translations": {
-        "ru": {
-          "title": "Момент, когда войска нападают на дом и захватывают мексиканского наркобарона",
-          "summary": "На недавно выпущенных кадрах с камер видеонаблюдения видно, как войска задержали Эль Чапо Исидро, которому удалось избежать захвата в течение многих лет.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Watch: Les troupes de Moment rentrent et capturent le seigneur mexicain de la drogue",
-          "summary": "Des images de caméras de corps récemment diffusées montrent le moment où les troupes ont détenu 'El Chapo Isidro', qui avait réussi à échapper à la capture depuis des années.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Ver: Tropas de Momento allanan casa y capturan al narcotraficante mexicano",
-          "summary": "Las imágenes de la cámara de reciente liberación muestran el momento en que las tropas detenidas 'El Chapo Isidro', que habían logrado evadir la captura durante años.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "شاهدْ: قوّات متحركةِ تُهاجمُ بيتاً ويَأْسرُ سيد مخدّر مكسيكي",
-          "summary": "لقطات كاميرا مجروحة حديثا تظهر اللحظة التي اعتقلت فيها القوات (إل تشابو إيزيدرو) والتي نجحت في التهرب من القبض لسنوات",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "观察: 瞬间部队突袭回家 抓捕墨西哥毒枭",
-          "summary": "新放出的尸体相机镜头显示,部队拘留了\"El Chapo Isidro\"的一瞬间,他设法逃避了多年的抓捕.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
     }
   ],
   "status": "partial",
-  "media_count": 167,
+  "media_count": 174,
   "sources": [
-    "un",
     "bbc",
     "ungeneva",
     "geneva_meetings",
