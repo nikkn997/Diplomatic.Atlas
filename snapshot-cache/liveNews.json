@@ -1,12 +1,96 @@
 {
-  "updated_at": "2026-12-02T17:23:12Z",
+  "updated_at": "2026-12-02T20:06:53Z",
   "items": [
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
+      "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-02T19:01:39Z",
+      "summary": "Six others have been killed in a Russian air strike on the main bus terminal in Ukraine's second largest city, Kharkiv, local officials say.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-02T20:06:53Z",
+      "translations": {
+        "ru": {
+          "title": "Посольство Германии в Киеве повреждено, восемь человек погибли в результате атак российских беспилотников, сообщает Украина",
+          "summary": "Еще шесть человек погибли в результате российского авиаудара по главному автобусному терминалу во втором по величине городе Украины, Харькове.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "L'ambassade allemande à Kiev a été endommagée par huit drones russes tués, selon l'Ukraine.",
+          "summary": "Six autres ont été tués lors d'une frappe aérienne russe sur le principal terminal d'autobus de la deuxième plus grande ville d'Ukraine, Kharkiv, selon les responsables locaux.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "La embajada alemana en Kiev dañó como ocho muertos en ataques de drones rusos, Ucrania dice",
+          "summary": "Otros seis han sido asesinados en una huelga aérea rusa en la terminal principal de autobuses de la segunda ciudad más grande de Ucrania, Kharkiv, dicen funcionarios locales.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "السفارة الألمانية في كييف تدمرت كما قتل ثمانية في هجمات الطائرات الروسية بلا طيار، تقول أوكرانيا",
+          "summary": "وقتل ستة آخرين في هجوم جوي روسي على محطة الحافلات الرئيسية في ثاني أكبر مدينة في أوكرانيا، خاركيف، ويقول المسؤولون المحليون.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "基辅的德国大使馆遭到破坏,",
+          "summary": "另有6人被俄罗斯空袭乌克兰第二大城市哈尔科夫主站被击毙,当地官员说.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Trump condemns decision to strip John Wayne's name from California airport",
+      "url": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-02T17:59:24Z",
+      "summary": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cbca/live/bc645de0-ee73-11f1-b90e-97940d1d4fba.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-02T20:06:53Z",
+      "translations": {
+        "ru": {
+          "title": "Трамп осудил решение лишить имя Джона Уэйна аэропорта Калифорнии",
+          "summary": "Президент раскритиковал чиновников в округе Ориндж за «несправедливое» голосование по переименованию аэропорта Джона Уэйна.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Trump condamne la décision de retirer le nom de John Wayne de l'aéroport de Californie",
+          "summary": "Le président a critiqué les responsables du comté d'Orange pour avoir voté « injustement » pour renommer John Wayne Airport.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Trump condena la decisión de despojar el nombre de John Wayne del aeropuerto de California",
+          "summary": "El presidente ha criticado a funcionarios del condado de Orange por votar \"infacialmente\" para cambiar el nombre del aeropuerto John Wayne.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "(ترامب) يدين القرار بتجريد اسم (جون واين) من مطار كاليفورنيا",
+          "summary": "لقد انتقد الرئيس مسؤولين في مقاطعة أورانج لتصويت غير عادل لإعادة تسمية مطار جون واين",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "特朗普谴责将约翰·韦恩的名字从加利福尼亚机场剥离的决定",
+          "summary": "总统批评橙县官员\"不公平\"投票将约翰·韦恩机场更名.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
     {
       "source": "bbc",
       "publisher": "BBC News",
       "title": "Rubio warns Ukraine war risks spreading into other countries",
       "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02T17:18:34Z",
+      "published": "2026-12-02T17:43:20Z",
       "summary": "The US Secretary of State was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
       "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/79a5/live/689335c0-ee6d-11f1-b90e-97940d1d4fba.jpg",
       "category": "news",
@@ -14,7 +98,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-02T17:23:12Z",
+      "imageCheckedAt": "2026-12-02T20:06:53Z",
       "translations": {
         "ru": {
           "title": "Рубио предупреждает о рисках распространения войны на Украину",
@@ -56,7 +140,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-02T17:23:12Z",
+      "imageCheckedAt": "2026-12-02T20:06:53Z",
       "translations": {
         "ru": {
           "title": "Бывшую первую леди Парагвая обвинили в отмывании денег после краха банка Ueno",
@@ -92,13 +176,13 @@
       "url": "https://www.bbc.co.uk/news/articles/cqkg7dpwe4dgo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-02T16:57:18Z",
       "summary": "Police had accused the long-distance runners of trespassing at the archaeological area in the Atacama desert.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7c06/live/034810a0-ee68-11f1-96aa-933bdc599977.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d1a1/live/6bb98f20-ee85-11f1-abd1-5701c4c00f42.jpg",
       "category": "news",
       "locationLabel": "BBC News",
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-02T17:23:12Z",
+      "imageCheckedAt": "2026-12-02T20:06:53Z",
       "translations": {
         "ru": {
           "title": "Чилийский судья освободил французских спортсменов после позирования на геоглифе",
@@ -130,48 +214,6 @@
     {
       "source": "bbc",
       "publisher": "BBC News",
-      "title": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
-      "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02T16:31:39Z",
-      "summary": "Six others have been killed in a Russian air strike on the main bus terminal in Ukraine's second largest city, Kharkiv, local officials say.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-02T17:23:12Z",
-      "translations": {
-        "ru": {
-          "title": "Посольство Германии в Киеве повреждено, восемь человек погибли в результате атак российских беспилотников, сообщает Украина",
-          "summary": "Еще шесть человек погибли в результате российского авиаудара по главному автобусному терминалу во втором по величине городе Украины, Харькове.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "L'ambassade allemande à Kiev a été endommagée par huit drones russes tués, selon l'Ukraine.",
-          "summary": "Six autres ont été tués lors d'une frappe aérienne russe sur le principal terminal d'autobus de la deuxième plus grande ville d'Ukraine, Kharkiv, selon les responsables locaux.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "La embajada alemana en Kiev dañó como ocho muertos en ataques de drones rusos, Ucrania dice",
-          "summary": "Otros seis han sido asesinados en una huelga aérea rusa en la terminal principal de autobuses de la segunda ciudad más grande de Ucrania, Kharkiv, dicen funcionarios locales.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "السفارة الألمانية في كييف تدمرت كما قتل ثمانية في هجمات الطائرات الروسية بلا طيار، تقول أوكرانيا",
-          "summary": "وقتل ستة آخرين في هجوم جوي روسي على محطة الحافلات الرئيسية في ثاني أكبر مدينة في أوكرانيا، خاركيف، ويقول المسؤولون المحليون.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "基辅的德国大使馆遭到破坏,",
-          "summary": "另有6人被俄罗斯空袭乌克兰第二大城市哈尔科夫主站被击毙,当地官员说.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
       "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
       "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-02T16:12:07Z",
@@ -182,7 +224,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-02T17:23:12Z",
+      "imageCheckedAt": "2026-12-02T20:06:53Z",
       "translations": {
         "ru": {
           "title": "Республиканцы говорят, что Хуан был уклончив в показаниях и имел «добросовестную слепоту» в шпионском скандале в Китае.",
@@ -224,7 +266,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-02T17:23:12Z",
+      "imageCheckedAt": "2026-12-02T20:06:53Z",
       "translations": {
         "ru": {
           "title": "Двое детей и полицейский погибли в Нью-Джерси",
@@ -256,7 +298,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-02T17:23:12Z",
+      "imageCheckedAt": "2026-12-02T20:06:53Z",
       "translations": {
         "ru": {
           "title": "Полиция Южной Африки расследует мошенничество в похоронных бюро после того, как в Кейптауне нашли 122 тела",
@@ -298,7 +340,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-02T17:23:12Z",
+      "imageCheckedAt": "2026-12-02T20:06:53Z",
       "translations": {
         "ru": {
           "title": "Советы ЕС подозревают российский «теневой флот» в Аравийском море",
@@ -340,7 +382,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-02T17:23:12Z",
+      "imageCheckedAt": "2026-12-02T20:06:53Z",
       "translations": {
         "ru": {
           "title": "Куда пойдут миллиарды Уоррена Баффета?",
@@ -424,7 +466,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-02T17:23:12Z",
+      "imageCheckedAt": "2026-12-02T20:06:53Z",
       "translations": {
         "ru": {
           "title": "Почему кампания по молитве на рассвете разделяет Алжир",
@@ -592,7 +634,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-02T17:23:12Z",
+      "imageCheckedAt": "2026-12-02T20:06:53Z",
       "translations": {
         "ru": {
           "title": "Несколько пострадавших в результате пожара на объекте в Центральноафриканской Республике, в котором проживают депортированные из США мигранты",
@@ -634,7 +676,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-02T17:23:12Z",
+      "imageCheckedAt": "2026-12-02T20:06:53Z",
       "translations": {
         "ru": {
           "title": "Великобритания введет санкции против «ответа России» на спутниковую систему Starlink",
@@ -676,7 +718,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-02T17:23:12Z",
+      "imageCheckedAt": "2026-12-02T20:06:53Z",
       "translations": {
         "ru": {
           "title": "Китай испытал новое космическое оружие, заявил Пентагон",
@@ -718,7 +760,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-02T17:23:12Z",
+      "imageCheckedAt": "2026-12-02T20:06:53Z",
       "translations": {
         "ru": {
           "title": "США рассматривают новую арктическую стратегию, которая подтолкнет союзников к увеличению расходов на безопасность",
@@ -760,7 +802,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-02T17:23:12Z",
+      "imageCheckedAt": "2026-12-02T20:06:53Z",
       "translations": {
         "ru": {
           "title": "Обама и Клинтон лидируют после смерти миллиардера Уоррена Баффета в возрасте 96 лет",
@@ -802,7 +844,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-02T17:23:12Z",
+      "imageCheckedAt": "2026-12-02T20:06:53Z",
       "translations": {
         "ru": {
           "title": "Угандийский музыкальный легенда Хосе Шамелеоне умер в возрасте 47 лет",
@@ -844,7 +886,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-02T17:23:12Z",
+      "imageCheckedAt": "2026-12-02T20:06:53Z",
       "translations": {
         "ru": {
           "title": "Китайская кухня получила статус культурного наследия ЮНЕСКО",
@@ -886,7 +928,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-02T17:23:12Z",
+      "imageCheckedAt": "2026-12-02T20:06:53Z",
       "translations": {
         "ru": {
           "title": "Блокировка MLB начинается после провала сделки",
@@ -928,7 +970,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-02T17:23:12Z",
+      "imageCheckedAt": "2026-12-02T20:06:53Z",
       "translations": {
         "ru": {
           "title": "Китайца обвинили в убийстве после того, как он толкнул женщину на железнодорожные пути в Токио",
@@ -970,7 +1012,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-02T17:23:12Z",
+      "imageCheckedAt": "2026-12-02T20:06:53Z",
       "translations": {
         "ru": {
           "title": "Северная Корея и Китай пообещали более тесные связи в рамках первого государственного визита Ким Чен Ына",
@@ -1012,7 +1054,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-02T17:23:12Z",
+      "imageCheckedAt": "2026-12-02T20:06:53Z",
       "translations": {
         "ru": {
           "title": "Как Уоррен Баффет стал миллиардером благодаря инвестициям",
@@ -1049,7 +1091,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-02T17:23:12Z",
+      "imageCheckedAt": "2026-12-02T20:06:53Z",
       "translations": {
         "ru": {
           "title": "Би-би-си на месте происшествия в киевском районе после смертельного дневного российского нападения",
@@ -1091,7 +1133,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-02T17:23:12Z",
+      "imageCheckedAt": "2026-12-02T20:06:53Z",
       "translations": {
         "ru": {
           "title": "Индия хочет большего парламента, но кто победит, кто проиграет?",
@@ -1133,7 +1175,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-02T17:23:12Z",
+      "imageCheckedAt": "2026-12-02T20:06:53Z",
       "translations": {
         "ru": {
           "title": "Асбест в воздухе: российские удары вызывают опасения скрытого кризиса со здоровьем на Украине",
@@ -1247,12 +1289,13 @@
       "url": "https://www.bbc.co.uk/news/videos/cm62pvkkrl56o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-01T19:43:01Z",
       "summary": "Azerbaijani president Ilham Aliyev gifted US president Donald Trump the rug featuring his face, which Trump called a \"magnificent masterpiece\".",
-      "image": "",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5be1/live/5d9bf5e0-edbd-11f1-a094-5fdc692f3e33.jpg",
       "category": "news",
       "locationLabel": "BBC News",
       "flagCode": "",
-      "imageCredit": "",
-      "imageType": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-02T20:06:53Z",
       "translations": {
         "ru": {
           "title": "Трамп дал «великолепный» ковер с лицом на нем",
@@ -1325,12 +1368,13 @@
       "url": "https://www.bbc.co.uk/news/videos/cx62pljm88y2o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-01T19:05:05Z",
       "summary": "Two churches have been damaged in arson attacks, with attackers leaving graffiti that reads 'religious war'.",
-      "image": "",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f5dd/live/b50071c0-ee22-11f1-a094-5fdc692f3e33.jpg",
       "category": "news",
       "locationLabel": "BBC News",
       "flagCode": "",
-      "imageCredit": "",
-      "imageType": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-02T20:06:53Z",
       "translations": {
         "ru": {
           "title": "Внутри церкви на Западном берегу, подожженной израильскими экстремистами",
@@ -1350,6 +1394,11 @@
         "zh": {
           "title": "以色列极端分子放火烧了西岸一所教堂",
           "summary": "两所教堂在纵火袭击中被损坏,袭击者留下了读作\"宗教战争\"的涂鸦.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "داخل كنيسة الضفة الغربية أطلق المتطرفون الإسرائيليون النار عليها",
+          "summary": "كنيسةان قد تضررتا في هجمات الحرائق، مع مهاجمين يتركون الرافيتي الذي يقرأ \"حرب دينية\".",
           "method": "Argos Translate (machine translation; unofficial)"
         }
       }
@@ -2466,6 +2515,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-02T20:06:53Z",
       "translations": {
         "ru": {
           "title": "Почему бывшего президента Филиппин Родриго Дутерте судят в МУС?",
@@ -8163,53 +8213,11 @@
           "method": "Argos Translate (machine translation; unofficial)"
         }
       }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "Thirteen dead as mine disaster highlights illegal hunt for gold",
-      "url": "https://www.bbc.co.uk/news/articles/cmde1zr0nlyro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-26T07:31:24Z",
-      "summary": "Indonesian authorities say another 13 are missing in the illegal gold mine, which flooded on Monday.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5f7f/live/77162390-e96e-11f1-848a-0519bc65af50.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "translations": {
-        "ru": {
-          "title": "Тринадцать погибших в результате минной катастрофы выделяют незаконную охоту за золотом",
-          "summary": "Власти Индонезии заявили, что еще 13 человек пропали без вести на незаконном золотом руднике, который затопило в понедельник.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Treize morts comme la catastrophe des mines souligne la chasse illégale à l'or",
-          "summary": "Les autorités indonésiennes disent qu'il manque 13 autres personnes dans la mine d'or illégale, qui a inondé lundi.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Trece muertos cuando mi desastre pone de relieve la caza ilegal de oro",
-          "summary": "Las autoridades indonesias dicen que otros 13 faltan en la mina ilegal de oro, que inundó el lunes.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "ثلاثة عشر ميتاً ككارثة منجم تبرز الصيد غير المشروع للذهب",
-          "summary": "وتقول السلطات الإندونيسية أن هناك 13 شخصاً آخر مفقودين في منجم الذهب غير الشرعي الذي غرق يوم الاثنين.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "十三死为矿难突出 非法猎取黄金",
-          "summary": "印尼当局称另有13人失踪 非法金矿星期一淹没.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
     }
   ],
   "status": "partial",
-  "media_count": 163,
+  "media_count": 165,
   "sources": [
-    "un",
     "bbc",
     "ungeneva",
     "geneva_meetings",
