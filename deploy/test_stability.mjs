@@ -13,3 +13,5 @@ assert.equal(parseFeed(rss.replace('</item>','<enclosure url="'+picture+'" type=
 const conference='<tr class="event"><td class="time"><span title="Ongoing from 26 Nov 2026, 08:00 until 27 Nov 2026, 18:00.">ongoing</span></td><td class="title"><a class="js-mathjax" href="/event/123/">Test conference</a><span class="location-info right"><span class="text">Palais des Nations, Geneva, Switzerland</span></span></td></tr>';
 assert.equal(indicoRows(conference,'2026-11-26',Date.parse('2026-11-26T12:00:00Z'))[0].city,'Geneva');
 console.log('UN publisher previews and scheduled conference location tests: OK');
+
+const rollCall=xml.replace('</marc:record>','<marc:datafield tag="967"><marc:subfield code="c">FRA</marc:subfield><marc:subfield code="d">Y</marc:subfield></marc:datafield><marc:datafield tag="967"><marc:subfield code="c">DEU</marc:subfield></marc:datafield></marc:record>');assert.equal(marcRows(rollCall)[0].ballots.FRA,'Y');assert.equal(marcRows(rollCall)[0].ballots.DEU,undefined);console.log('Explicit roll call only: OK');
