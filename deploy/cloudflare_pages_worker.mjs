@@ -6,9 +6,30 @@ const dataPaths=new Map([
  ['/data/indicators.json',['indicators',null]],['/data/indicators.js',['indicators','ATLAS_INDICATORS']]
 ]);
 function response(body,type,head){return new Response(head?null:body,{headers:{'content-type':type,'cache-control':'no-store','x-robots-tag':'noindex','x-content-type-options':'nosniff','access-control-allow-origin':'*'}});}
+
+const historyIndicators=new Set(['SP.POP.TOTL','NY.GDP.MKTP.CD','NY.GDP.PCAP.CD','FP.CPI.TOTL.ZG','SL.UEM.TOTL.ZS','SP.DYN.LE00.IN']);
+async function history(request,url,head){
+ const country=url.searchParams.get('country')||'',compare=url.searchParams.get('compare')||'',indicator=url.searchParams.get('indicator')||'',years=Number(url.searchParams.get('years'));
+ const codes=[country,compare].filter(Boolean);
+ if(!/^[A-Z]{3}$/.test(country)||codes.some(c=>!/^[A-Z]{3}$/.test(c)||c==='ALL')||new Set(codes).size!==codes.length||!historyIndicators.has(indicator)||![5,10,20].includes(years))return new Response('Invalid parameters',{status:400});
+ const end=new Date().getUTCFullYear(),start=end-years+1;
+ const source='https://api.worldbank.org/v2/country/'+codes.join(';')+'/indicator/'+indicator+'?format=json&date='+start+':'+end+'&per_page=100';
+ const cacheKey=new Request(url.origin+'/data/history.json?'+new URLSearchParams({country,compare,indicator,years:String(years),end:String(end)}));
+ try{
+  const cached=await caches.default.match(cacheKey);if(cached)return head?new Response(null,{headers:cached.headers}):cached;
+  const r=await fetch(source,{signal:AbortSignal.timeout(14000),cf:{cacheTtl:21600,cacheEverything:true}});if(!r.ok)throw Error('Upstream HTTP');
+  const d=await r.json();if(!Array.isArray(d[1])||Number(d[0]?.pages)>1)throw Error('Invalid upstream data');
+  const rows=d[1].filter(x=>codes.includes(x.countryiso3code)&&x.indicator?.id===indicator&&Number.isFinite(x.value)&&/^\d{4}$/.test(x.date)&&Number(x.date)>=start&&Number(x.date)<=end).map(x=>({country:x.countryiso3code,year:Number(x.date),value:x.value}));
+  const res=new Response(JSON.stringify({rows,source,checked_at:new Date().toISOString()}),{headers:{'content-type':'application/json; charset=utf-8','cache-control':'public, max-age=21600','x-robots-tag':'noindex','x-content-type-options':'nosniff'}});
+  try{await caches.default.put(cacheKey,res.clone());}catch{}
+  return head?new Response(null,{headers:res.headers}):res;
+ }catch{return new Response(JSON.stringify({error:'World Bank source unavailable'}),{status:503,headers:{'content-type':'application/json','cache-control':'no-store','x-robots-tag':'noindex'}});}
+}
+
 export default {
  async fetch(request,env){
   const url=new URL(request.url),head=request.method==='HEAD';
+  if(url.pathname==='/data/history.json'&&(request.method==='GET'||head))return history(request,url,head);
   if(url.pathname==='/research-studio.html'&&(request.method==='GET'||head))return new Response(head?null:'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex, follow"><title>Diplomatic Atlas</title></head><body><main><h1>Diplomatic Atlas</h1><p>This section is temporarily unavailable.</p><p><a href="/">Return to Diplomatic Atlas</a></p></main></body></html>',{status:410,headers:{'content-type':'text/html; charset=utf-8','x-robots-tag':'noindex, follow','cache-control':'no-store'}});
   if((request.method!=='GET'&&!head)||(!dataPaths.has(url.pathname)&&url.pathname!=='/refresh-status.json'&&url.pathname!=='/data/shared-live.js'&&url.pathname!=='/data/research-live.json'))return env.ASSETS.fetch(request);
   try{
