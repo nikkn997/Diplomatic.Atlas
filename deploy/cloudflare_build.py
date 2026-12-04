@@ -61,12 +61,12 @@ assert '</body>' in html
 # Supply a visible initial heading until the SPA replaces the body.
 if '<h1' not in html.lower():
     html=html.replace('<body>','<body><main id="atlas-initial" style="padding:2rem"><h1>Diplomatic Atlas</h1><p>International relations research and education.</p><a href="./#research">Research Library</a></main>',1)
-html=html.replace('src/live.js"','src/live.js?v=20261205-intel21"')
-html=html.replace('</head>','<link rel="stylesheet" href="src/intelligence.css?v=20261205-21">\n</head>')
-html=html.replace('</head>','<link rel="stylesheet" href="src/atlas_extra.css?v=20261205-21">\n</head>')
-html=html.replace('</body>','<script src="src/intelligence.js?v=20261205-21"></script>\n</body>')
-html=html.replace('</body>','<script src="src/atlas_extra.js?v=20261205-21"></script>\n</body>')
-html=html.replace('</body>','<script src="src/live_intelligence.js?v=20261205-intel21"></script>\n</body>',1)
+html=html.replace('src/live.js"','src/live.js?v=20261205-intel211"')
+html=html.replace('</head>','<link rel="stylesheet" href="src/intelligence.css?v=20261205-211">\n</head>')
+html=html.replace('</head>','<link rel="stylesheet" href="src/atlas_extra.css?v=20261205-211">\n</head>')
+html=html.replace('</body>','<script src="src/intelligence.js?v=20261205-211"></script>\n</body>')
+html=html.replace('</body>','<script src="src/atlas_extra.js?v=20261205-211"></script>\n</body>')
+html=html.replace('</body>','<script src="src/live_intelligence.js?v=20261205-intel211"></script>\n</body>',1)
 # Only the selected production project is eligible for indexing.
 primary = os.environ.get('ATLAS_PRIMARY_HOST') == '1'
 canonical = 'https://diplomatic-atlas.pages.dev/'
@@ -76,7 +76,7 @@ if primary:
     for name in ('research-studio.html','sitemap.xml'):
         path = SITE/name
         path.write_text(path.read_text(encoding='utf-8').replace(old,canonical),encoding='utf-8')
-html=re.sub(r'src/app\.js(?:\?v=[^" ]+)?(?=")','src/app.js?v=20261205-21',html)
+html=re.sub(r'src/app\.js(?:\?v=[^" ]+)?(?=")','src/app.js?v=20261205-211',html)
 # SEO: public project name and current scope, independent of hidden Studio.
 description='Diplomatic Atlas is an independent international relations platform with a world atlas, diplomatic events, UN voting records, country data and research tools.'
 html=html.replace('Diplomatic Atlas: independent international relations research with a world atlas, UN voting records, diplomatic events and a Research Studio.',description)
@@ -104,12 +104,12 @@ for node in list(xml.getroot()):
 xml.write(SITE/'sitemap.xml',encoding='utf-8',xml_declaration=True)
 # Live metadata must be network-first, including when an earlier service worker is installed.
 sw=SITE/'service-worker.js'
-swtext=re.sub(r"const CACHE='[^']+';", "const CACHE='diplomatic-atlas-static-intel21';",sw.read_text(encoding='utf-8'))
+swtext=re.sub(r"const CACHE='[^']+';", "const CACHE='diplomatic-atlas-static-intel211';",sw.read_text(encoding='utf-8'))
 swtext=swtext.replace('if(dynamic||freshAssets||event.request.mode',"if(dynamic||freshAssets||url.pathname.endsWith('/refresh-status.json')||url.pathname.endsWith('/live_intelligence.js')||event.request.mode")
 swtext=swtext.replace("if(dynamic||freshAssets||", "if(dynamic||freshAssets||url.pathname.endsWith('/data/research-live.json')||url.pathname.includes('/src/atlas_extra.')||")
 sw.write_text(swtext,encoding='utf-8')
 release=SITE/'data/release.js'
-release.write_text(release.read_text(encoding='utf-8').replace('v1.12','v2.1').replace('v1.13','v2.1'),encoding='utf-8')
+release.write_text(release.read_text(encoding='utf-8').replace('v1.12','v2.1.1').replace('v1.13','v2.1.1'),encoding='utf-8')
 for name in ('globe.js','studio.js','app.js','live_intelligence.js','live.js','atlas_extra.js','intelligence.js'):
     subprocess.run(['node','--check',str(SITE/'src'/name)],check=True)
 ET.parse(SITE/'sitemap.xml')
