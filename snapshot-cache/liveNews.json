@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T23:10:19Z",
+  "updated_at": "2026-12-04T23:13:11Z",
   "items": [
     {
       "source": "bbc",
@@ -8,13 +8,13 @@
       "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-04T22:26:29Z",
       "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1b0b/live/6dbf5800-f037-11f1-a094-5fdc692f3e33.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6c25/live/524418d0-f015-11f1-99b6-a35a62fa4264.jpg",
       "category": "news",
       "locationLabel": "BBC News",
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-04T23:10:19Z",
+      "imageCheckedAt": "2026-12-04T23:13:11Z",
       "translations": {
         "ru": {
           "title": "Бывший советник Трампа Джон Болтон попал в тюрьму за неправильное обращение с секретными материалами",
@@ -56,7 +56,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-04T23:10:19Z",
+      "imageCheckedAt": "2026-12-04T23:13:11Z",
       "translations": {
         "ru": {
           "title": "Трамп посмертно помиловал легенду джаза Билли Холидей",
@@ -64,12 +64,12 @@
           "method": "Argos Translate (machine translation; unofficial)"
         },
         "fr": {
-          "title": "Trump pardonne posthumement la légende du jazz Billie Holiday",
-          "summary": "La grâce de Trump vient près de 80 ans après que le chanteur de jazz ait été condamné pour possession de stupéfiants.",
+          "title": "Trump pardonne posthumement la légende jazz Billie Holiday",
+          "summary": "La grâce de Trump vient près de 80 ans après que le chanteur de jazz a été condamné pour possession de stupéfiants.",
           "method": "Argos Translate (machine translation; unofficial)"
         },
         "es": {
-          "title": "Trump perdona póstumamente la leyenda del jazz Billie Holiday",
+          "title": "Trump perdona con humildad la leyenda del jazz Billie Holiday",
           "summary": "El perdón de Trump llega casi 80 años después de que el cantante de jazz fuera condenado por poseer narcóticos.",
           "method": "Argos Translate (machine translation; unofficial)"
         },
@@ -79,8 +79,8 @@
           "method": "Argos Translate (machine translation; unofficial)"
         },
         "zh": {
-          "title": "特朗普事后赦免了爵士传说 Billie Holiday",
-          "summary": "特朗普的特赦是在爵士歌手被判定拥有麻醉品后近80年才出现的.",
+          "title": "特朗普事后赦免了爵士传奇 Billie Holiday",
+          "summary": "特朗普的赦免是在爵士乐歌手因拥有毒品被判有罪近80年后作出的.",
           "method": "Argos Translate (machine translation; unofficial)"
         }
       }
@@ -98,7 +98,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-04T23:10:19Z",
+      "imageCheckedAt": "2026-12-04T23:13:11Z",
       "translations": {
         "ru": {
           "title": "США «обеспокоены» планами продлить лицензионный сбор BBC на потоковые платформы",
@@ -140,7 +140,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-04T23:10:19Z",
+      "imageCheckedAt": "2026-12-04T23:13:11Z",
       "translations": {
         "ru": {
           "title": "Акции Nvidia падают, а рынки США скользят по текущим проблемам ИИ",
@@ -182,7 +182,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-04T23:10:19Z",
+      "imageCheckedAt": "2026-12-04T23:13:11Z",
       "translations": {
         "ru": {
           "title": "Трамп защищает Йенсена Хуана на следующий день после гриля генерального директора Nvidia в Конгрессе",
@@ -224,7 +224,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-04T23:10:19Z",
+      "imageCheckedAt": "2026-12-04T23:13:11Z",
       "translations": {
         "ru": {
           "title": "Верховный суд США не остановит казнь нападавшего на Форт-Худ",
@@ -232,7 +232,7 @@
           "method": "Argos Translate (machine translation; unofficial)"
         },
         "fr": {
-          "title": "La Cour suprême américaine n'arrêtera pas l'exécution de l'agresseur de Fort Hood",
+          "title": "La Cour suprême américaine n'arrêtera pas l'exécution de l'attaquant de Fort Hood",
           "summary": "L'exécution de Nidal Hasan, qui a tué 13 soldats non armés dans une base du Texas en 2009, a été retardée à plusieurs reprises. Il est maintenant prévu pour samedi.",
           "method": "Argos Translate (machine translation; unofficial)"
         },
@@ -247,8 +247,8 @@
           "method": "Argos Translate (machine translation; unofficial)"
         },
         "zh": {
-          "title": "美国最高法院不会阻止胡德堡的行刑",
-          "summary": "2009年,Nidal Hasan在德克萨斯州的一个基地杀害了13名手无寸铁的士兵,处决Nidal Hasan的事件被多次推迟。 现定于星期六举行。",
+          "title": "美国最高法院不会阻止胡德堡袭击者的处决",
+          "summary": "2009年,Nidal Hasan在德克萨斯州的一个基地杀害了13名手无寸铁的士兵,对他的处决被多次推迟。 现在定于星期六举行。",
           "method": "Argos Translate (machine translation; unofficial)"
         }
       }
@@ -266,7 +266,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-04T23:10:19Z",
+      "imageCheckedAt": "2026-12-04T23:13:11Z",
       "translations": {
         "ru": {
           "title": "Куба осуждает листовки с самолета за «нарушение» воздушного пространства",
@@ -275,7 +275,7 @@
         },
         "fr": {
           "title": "Cuba condamne la publication de tracts pour «violation» de son espace aérien",
-          "summary": "Le Président Miguel Diaz Canel a déclaré que l'incident de La Havane, capitale de Cuba, était « une provocation clairement contre-révolutionnaire ».",
+          "summary": "Le Président Miguel Diaz Canel a déclaré que l'incident de La Havane, capitale de Cuba, était « une provocation contre-révolutionnaire manifeste ».",
           "method": "Argos Translate (machine translation; unofficial)"
         },
         "es": {
@@ -285,12 +285,12 @@
         },
         "ar": {
           "title": "كوبا تدين الطائرات التي تسقط مناشير لإبطال أجواءها",
-          "summary": "الرئيس ميغيل دياز كانيل قال أن الحادثة في عاصمة كوبا هافانا كانت استفزاز مضاد للثورة",
+          "summary": "قال الرئيس (ميغيل دياز كانيل) أن الحادثة في عاصمة كوبا (هافانا) كانت استفزازاً مضاداً للثورة",
           "method": "Argos Translate (machine translation; unofficial)"
         },
         "zh": {
-          "title": "古巴谴责飞机投放传单“侵犯”其领空",
-          "summary": "米格尔·迪亚斯·卡内尔总统说,古巴首都哈瓦那的事件是\"明显的反革命挑衅\".",
+          "title": "古巴谴责空空投传单",
+          "summary": "米格尔·迪亚斯·卡内尔总统说,古巴首都哈瓦那的这一事件是\"明显的反革命挑衅\".",
           "method": "Argos Translate (machine translation; unofficial)"
         }
       }
@@ -308,7 +308,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-04T23:10:19Z",
+      "imageCheckedAt": "2026-12-04T23:13:11Z",
       "translations": {
         "ru": {
           "title": "Анализ: полная поддержка Трампа босса Nvidia сопряжена с серьезным политическим риском",
@@ -316,23 +316,23 @@
           "method": "Argos Translate (machine translation; unofficial)"
         },
         "fr": {
-          "title": "Analyse : le soutien total de Trump au patron de Nvidia est accompagné de risques politiques énormes",
+          "title": "Analyse : Le soutien total de Trump au patron de Nvidia est accompagné de risques politiques énormes",
           "summary": "Le soutien du président Jensen Huang, écrit Anthony Zurcher, est hors de portée avec beaucoup dans son parti - et pourrait même façonner son héritage.",
           "method": "Argos Translate (machine translation; unofficial)"
         },
         "es": {
-          "title": "Análisis: El apoyo total de Trump para el jefe de Nvidia viene con un riesgo político increíble",
+          "title": "Análisis: El respaldo total de Trump para el jefe de Nvidia viene con un riesgo político increíble",
           "summary": "El apoyo del presidente de Jensen Huang, escribe Anthony Zurcher, está fuera de paso con muchos en su partido - e incluso podría dar forma a su legado.",
           "method": "Argos Translate (machine translation; unofficial)"
         },
         "ar": {
           "title": "دعم (ترامب) الكامل لرئيس (نيفيديا) يأتي بخطر سياسي حاد",
-          "summary": "إن دعم الرئيس لجينسن هوانغ، يكتب أنطوني زورتشر، لا يخطو خطوة بخطوة مع الكثيرين في حزبه - بل ويمكنه أن يشكل تراثه.",
+          "summary": "إن دعم الرئيس لجينسن هوانغ، الذي يكتب أنطوني زورتشر، لم يعد خطوة بخطوة مع الكثيرين في حزبه - بل يمكن أن يشكل إرثه.",
           "method": "Argos Translate (machine translation; unofficial)"
         },
         "zh": {
           "title": "分析:特朗普对恩维迪亚老板的全力支持带来严峻的政治风险.",
-          "summary": "总统支持黄詹森, 写着安东尼·祖尔彻(Anthony Zurcher),",
+          "summary": "Jensen Huang写道, 总统支持黄先生,",
           "method": "Argos Translate (machine translation; unofficial)"
         }
       }
@@ -350,7 +350,7 @@
       "flagCode": "",
       "imageCredit": "UN Geneva",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-04T23:10:19Z",
+      "imageCheckedAt": "2026-12-04T23:13:11Z",
       "translations": {
         "ru": {
           "title": "Совет по правам человека проведет специальное заседание по правам мусульман рохинджа в Мьянме в понедельник, 7 декабря 2026 года",
@@ -359,17 +359,17 @@
         },
         "fr": {
           "title": "Le Conseil des droits de l ' homme tiendra une session extraordinaire sur les droits des musulmans rohingyas au Myanmar le lundi 7 décembre 2026",
-          "summary": "Le Conseil des droits de l'homme de l'ONU tiendra une session extraordinaire le lundi 7 décembre 2026, pour examiner la situation des droits de l'homme des Rohingyas musulmans et autres minorités au Myanmar, suite à l'arrêt de la Cour internationale de Justice. Le 19...",
+          "summary": "Le Conseil des droits de l'homme de l'ONU tiendra une session extraordinaire le lundi 7 décembre 2026 pour examiner la situation des droits de l'homme des musulmans rohingyas et des autres minorités au Myanmar, suite à l'arrêt de la Cour internationale de Justice. Le 19...",
           "method": "Argos Translate (machine translation; unofficial)"
         },
         "ar": {
           "title": "مجلس حقوق الإنسان لعقد دورة استثنائية بشأن حقوق المسلمين في روهينغيا في ميانمار يوم الاثنين، 7 كانون الأول/ديسمبر 2026",
-          "summary": "يعقد مجلس حقوق الإنسان التابع للأمم المتحدة دورة استثنائية يوم الاثنين، 7 كانون الأول/ديسمبر 2026، لمعالجة حالة حقوق الإنسان للمسلمين الروهينغيا وغيرهم من الأقليات في ميانمار بعد صدور حكم محكمة العدل الدولية. في 19...",
+          "summary": "يعقد مجلس حقوق الإنسان التابع للأمم المتحدة جلسة استثنائية يوم الاثنين، 7 كانون الأول/ديسمبر 2026، لمعالجة حالة حقوق الإنسان للمسلمين الروهينغيا وغيرهم من الأقليات في ميانمار بعد صدور حكم محكمة العدل الدولية. في 19...",
           "method": "Argos Translate (machine translation; unofficial)"
         },
         "zh": {
           "title": "人权理事会于2026年12月7日星期一在缅甸举行关于罗辛亚穆斯林权利的特别会议",
-          "summary": "联合国人权理事会将于2026年12月7日星期一举行一届特别会议,讨论在国际法院作出判决后缅甸罗辛亚穆斯林和其他少数民族的人权状况. 19号...",
+          "summary": "联合国人权理事会将于2026年12月7日星期一举行特别会议,讨论在国际法院作出判决后缅甸境内罗辛亚穆斯林和其他少数民族的人权状况. 19点...",
           "method": "Argos Translate (machine translation; unofficial)"
         }
       }
@@ -387,7 +387,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-04T23:10:19Z",
+      "imageCheckedAt": "2026-12-04T23:13:11Z",
       "translations": {
         "ru": {
           "title": "Она потратила миллионы на своего бывшего мужа и его семью, а затем они жестоко убили ее.",
@@ -395,7 +395,7 @@
           "method": "Argos Translate (machine translation; unofficial)"
         },
         "fr": {
-          "title": "Elle a dépensé des millions pour son ex-mari et sa famille.",
+          "title": "Elle a dépensé des millions pour son ex-mari et sa famille, puis ils l'ont brutalement tuée.",
           "summary": "Le meurtre d'Abby Choi est l'une des affaires de meurtre les plus notoires pour secouer Hong Kong.",
           "method": "Argos Translate (machine translation; unofficial)"
         },
@@ -411,7 +411,7 @@
         },
         "zh": {
           "title": "在她前夫和家人身上花了上百万 然后他们残忍地杀了她",
-          "summary": "Abby Choi被谋杀是史上最臭名昭著的谋杀案之一",
+          "summary": "Abby Choi的谋杀案 是震撼香港的最臭名昭著的谋杀案之一",
           "method": "Argos Translate (machine translation; unofficial)"
         }
       }
@@ -429,7 +429,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-04T23:10:19Z",
+      "imageCheckedAt": "2026-12-04T23:13:11Z",
       "translations": {
         "ru": {
           "title": "Притязания России на Бернхэм-Макрона называют \"новым минимумом\", говорят Великобритания и Франция",
@@ -471,7 +471,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-04T23:10:19Z",
+      "imageCheckedAt": "2026-12-04T23:13:11Z",
       "translations": {
         "ru": {
           "title": "Пять человек погибли в результате серьезного инцидента в российском ядерном центре, говорят чиновники",
@@ -513,7 +513,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-04T23:10:19Z",
+      "imageCheckedAt": "2026-12-04T23:13:11Z",
       "translations": {
         "ru": {
           "title": "От Adidas до ООН: почему искусство мозаики разжигает конфликт между Марокко и Алжиром",
@@ -550,7 +550,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-04T23:10:19Z",
+      "imageCheckedAt": "2026-12-04T23:13:11Z",
       "translations": {
         "ru": {
           "title": "Как разворачивались смертоносные беспорядки в регионе Папуа в Индонезии",
@@ -592,7 +592,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-04T23:10:19Z",
+      "imageCheckedAt": "2026-12-04T23:13:11Z",
       "translations": {
         "ru": {
           "title": "6000 рабочих мест в США упали в ноябре в преддверии решения ФРС",
@@ -634,7 +634,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-04T23:10:19Z",
+      "imageCheckedAt": "2026-12-04T23:13:11Z",
       "translations": {
         "ru": {
           "title": "Ботсвана Звездный бриллиант готовится к мировому турне, прежде чем он будет разрезан и продан на аукционе",
@@ -676,7 +676,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-04T23:10:19Z",
+      "imageCheckedAt": "2026-12-04T23:13:11Z",
       "translations": {
         "ru": {
           "title": "Два человека и собака спасены из быстро движущихся паводковых вод в Аризоне",
@@ -718,7 +718,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-04T23:10:19Z",
+      "imageCheckedAt": "2026-12-04T23:13:11Z",
       "translations": {
         "ru": {
           "title": "Что мы знаем о смертельной аварии в российском ядерном центре",
@@ -760,7 +760,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-04T23:10:19Z",
+      "imageCheckedAt": "2026-12-04T23:13:11Z",
       "translations": {
         "ru": {
           "title": "Второй судья США заблокировал план Трампа по строительству гигантской арки",
@@ -802,7 +802,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-04T23:10:19Z",
+      "imageCheckedAt": "2026-12-04T23:13:11Z",
       "translations": {
         "ru": {
           "title": "Останки еще 21 ребенка найдены в бывшем доме матери и ребенка",
@@ -844,7 +844,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-04T23:10:19Z",
+      "imageCheckedAt": "2026-12-04T23:13:11Z",
       "translations": {
         "ru": {
           "title": "Уолл-стрит запустит всенощную торговлю акциями",
@@ -886,7 +886,7 @@
       "flagCode": "",
       "imageCredit": "UN Geneva",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-04T23:10:19Z",
+      "imageCheckedAt": "2026-12-04T23:13:11Z",
       "translations": {
         "ru": {
           "title": "Новый Постоянный представитель Японии вручил полномочия Генеральному директору Отделения Организации Объединенных Наций в Женеве",
@@ -895,7 +895,7 @@
         },
         "fr": {
           "title": "Le nouveau Représentant permanent du Japon présente des pouvoirs au Directeur général de l ' Office des Nations Unies à Genève",
-          "summary": "Takeshi Akahori, le nouveau Représentant permanent du Japon auprès de l'Office des Nations Unies à Genève, a présenté aujourd'hui ses lettres de créance à Tatiana Valovaya, la Directrice générale de l'Office des Nations Unies à Genève. Avant sa nomination à Genève, M. Akaho...",
+          "summary": "Takeshi Akahori, le nouveau Représentant permanent du Japon auprès de l ' Office des Nations Unies à Genève, a présenté aujourd ' hui ses lettres de créance à Tatiana Valovaya, la Directrice générale de l ' Office des Nations Unies à Genève. Avant sa nomination à Genève, M. Akaho...",
           "method": "Argos Translate (machine translation; unofficial)"
         },
         "es": {
@@ -910,7 +910,7 @@
         },
         "zh": {
           "title": "日本新任常驻代表向联合国日内瓦办事处主任提交全权证书",
-          "summary": "日本新任常驻联合国日内瓦办事处代表阿卡霍里武士今天向联合国日内瓦办事处总干事塔蒂安娜·瓦洛瓦亚递交了全权证书。 在他被任命到日内瓦之前,阿卡霍先生...",
+          "summary": "日本新任常驻联合国日内瓦办事处代表阿卡霍里先生今天向联合国日内瓦办事处总干事塔蒂安娜·瓦洛瓦亚递交了全权证书。 在他被任命到日内瓦之前,阿卡霍先生...",
           "method": "Argos Translate (machine translation; unofficial)"
         }
       }
@@ -928,7 +928,7 @@
       "flagCode": "",
       "imageCredit": "",
       "imageType": "",
-      "imageCheckedAt": "2026-12-04T23:10:19Z",
+      "imageCheckedAt": "2026-12-04T23:13:11Z",
       "translations": {
         "ru": {
           "title": "Заключительная сессия Рабочей группы по укреплению Конвенции о биологическом оружии",
@@ -937,7 +937,7 @@
         },
         "fr": {
           "title": "Session finale du Groupe de travail sur le renforcement de la Convention sur les armes biologiques",
-          "summary": "AVIS AUX MÉDIAS 2 décembre 2026 BUREAU DES NATIONS UNIES À GENÈVE, le 30 novembre 2026 – La dixième et dernière session du Groupe de travail sur le renforcement de la Convention sur les armes biologiques se tiendra au Palais des Nations à Genève du 7 au 11...",
+          "summary": "AVIS AUX MÉDIAS 2 décembre 2026 BUREAU DES NATIONS UNIES À GENÈVE, le 30 novembre 2026 – La dixième et dernière session du Groupe de travail sur le renforcement de la Convention sur les armes biologiques (CAB) se tiendra au Palais des Nations à Genève du 7 au 11...",
           "method": "Argos Translate (machine translation; unofficial)"
         },
         "ar": {
@@ -946,8 +946,8 @@
           "method": "Argos Translate (machine translation; unofficial)"
         },
         "zh": {
-          "title": "加强《生物武器公约》工作组最后会议",
-          "summary": "2026年12月2日联合国日内瓦办事处日内瓦会议 2026年11月30日 — 加强生物武器公约工作组第十次也是最后一次会议将于7-11日在日内瓦万国宫举行。",
+          "title": "加强生物武器公约工作组最后会议",
+          "summary": "2026年12月2日,联合国日内瓦办事处,2026年11月30日——加强生物武器公约工作组第十次也是最后一次会议将于7日至11日在日内瓦万国宫举行。",
           "method": "Argos Translate (machine translation; unofficial)"
         }
       }
@@ -965,7 +965,7 @@
       "flagCode": "",
       "imageCredit": "",
       "imageType": "",
-      "imageCheckedAt": "2026-12-04T23:10:19Z",
+      "imageCheckedAt": "2026-12-04T23:13:11Z",
       "translations": {
         "ru": {
           "title": "Газа: число подозреваемых в менингите выросло в четыре раза",
@@ -1007,7 +1007,7 @@
       "flagCode": "",
       "imageCredit": "",
       "imageType": "",
-      "imageCheckedAt": "2026-12-04T23:10:19Z",
+      "imageCheckedAt": "2026-12-04T23:13:11Z",
       "translations": {
         "ru": {
           "title": "Сомали: число случаев заболевания холерой растет, поскольку наводнения Эль-Ниньо усугубляют кризис здравоохранения",
@@ -1049,7 +1049,7 @@
       "flagCode": "",
       "imageCredit": "",
       "imageType": "",
-      "imageCheckedAt": "2026-12-04T23:10:19Z",
+      "imageCheckedAt": "2026-12-04T23:13:11Z",
       "translations": {
         "ru": {
           "title": "Ливийский правозащитник и еще четверо «экстраординарных личностей» получили премию Нансена",
@@ -1091,7 +1091,7 @@
       "flagCode": "",
       "imageCredit": "",
       "imageType": "",
-      "imageCheckedAt": "2026-12-04T23:10:19Z",
+      "imageCheckedAt": "2026-12-04T23:13:11Z",
       "translations": {
         "ru": {
           "title": "Рожденные на фоне наводнений в Газе: ООН призывает к устранению барьеров на пути оказания помощи",
@@ -1128,7 +1128,7 @@
       "flagCode": "",
       "imageCredit": "UN Geneva",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-04T23:10:19Z",
+      "imageCheckedAt": "2026-12-04T23:13:11Z",
       "translations": {
         "ru": {
           "title": "Комитет против пыток завершил восемьдесят пятую сессию после принятия заключительных замечаний по докладам Анголы, Белиза, Норвегии и Республики Молдова",
@@ -8200,7 +8200,6 @@
     "bbc",
     "ungeneva",
     "geneva_meetings",
-    "who",
     "wto"
   ]
 }
