@@ -1,12 +1,222 @@
 {
-  "updated_at": "2026-12-04T09:54:14Z",
+  "updated_at": "2026-12-04T18:42:50Z",
   "items": [
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T18:42:06Z",
+      "summary": "Trump's former national security adviser is sentenced to six months in prison.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a73f/live/10945470-f012-11f1-b798-c3540079c0bd.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-04T18:42:50Z",
+      "translations": {
+        "ru": {
+          "title": "Бывший советник Трампа Джон Болтон попал в тюрьму за неправильное обращение с секретными материалами",
+          "summary": "Бывший советник Трампа по национальной безопасности приговорен к шести месяцам тюрьмы.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "L'ex-conseiller Trump John Bolton emprisonné pour avoir mal manipulé des documents classifiés",
+          "summary": "L'ancien conseiller en sécurité nationale de Trump est condamné à six mois de prison.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "El ex consejero de Trump John Bolton encarcelado por mal manejo material clasificado",
+          "summary": "El ex asesor de seguridad nacional de Trump es condenado a seis meses de prisión.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "\"المستشار السابق (جون بولتون) سجن بتهمة إساءة استخدام المواد السرية\"",
+          "summary": "مستشار الأمن القومي السابق لـ(ترامب) محكوم عليه بالسجن لمدة ستة أشهر",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "前特朗普顾问约翰·博尔顿因处理不当机密材料入狱",
+          "summary": "川普前国家安全顾问被判入狱6个月.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+      "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T18:34:47Z",
+      "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9fbb/live/dfdfac00-f000-11f1-8e99-17a57ee02872.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-04T18:42:50Z",
+      "translations": {
+        "ru": {
+          "title": "Притязания России на Бернхэм-Макрона называют \"новым минимумом\", говорят Великобритания и Франция",
+          "summary": "Оба правительства осуждают заявления Москвы о просочившемся звонке между их лидерами и вызове их послов.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Les affirmations russes de Burnham-Macron appellent \"un nouveau bas\", disent le Royaume-Uni et la France",
+          "summary": "Les deux gouvernements condamnent les prétentions de Moscou d'une fuite entre leurs dirigeants et la convocation de leurs ambassadeurs.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Las afirmaciones de Rusia de Burnham-Macron llaman 'un nuevo bajo', dicen Reino Unido y Francia",
+          "summary": "Los dos gobiernos condenan las afirmaciones de Moscú de un llamado filtrado entre sus líderes y la convocatoria de sus embajadores.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "إدعاءات (روسيا) لـ (بيرنهام ماكرون) تنادي بـ \"مُنخفض جديد\"",
+          "summary": "الحكومتان تدينان إدعاءات (موسكو) بدعوى مسرّبة بين قادتهما وإستدعاء سفرائهما",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "俄国对Burnham-Macron的主张,",
+          "summary": "两国政府谴责莫斯科声称其领导人和召回大使之间有泄露的呼声.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T18:33:59Z",
+      "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cdaa/live/282eaa60-effc-11f1-9413-21c989950c18.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-04T18:42:50Z",
+      "translations": {
+        "ru": {
+          "title": "Акции Nvidia падают, а рынки США скользят по текущим проблемам ИИ",
+          "summary": "Несколько ключевых вопросов в области технологий и искусственного интеллекта оказали давление на инвесторов, снизив ключевые акции ИИ и более широкие рынки США.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Les actions de Nvidia s'effondrent et les marchés américains glissent sur les préoccupations d'IA en cours",
+          "summary": "Plusieurs enjeux clés de la technologie et de l'IA ont été pesés sur les investisseurs, ce qui a entraîné des parts clés de l'IA et des marchés américains plus larges.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Nvidia comparte tumble y los mercados estadounidenses se deslizan sobre las preocupaciones actuales de AI",
+          "summary": "Varios problemas clave en la tecnología y la IA pesaban sobre inversores, conduciendo acciones clave de IA y mercados estadounidenses más amplios.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "Nvidia shares tble and US markets slip on ongoing AI concerns",
+          "summary": "وهناك العديد من القضايا الرئيسية في مجال التكنولوجيا ومنظمة العفو الدولية التي كانت تثقل كاهل المستثمرين، مما أدى إلى انخفاض حصص الاستثمار الأجنبي المباشر الرئيسية وتوسيع أسواق الولايات المتحدة.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "Nvidia股权暴跌,",
+          "summary": "科技和AI的几个关键问题对投资者造成压力,",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T18:24:10Z",
+      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-04T18:42:50Z",
+      "translations": {
+        "ru": {
+          "title": "Трамп защищает Йенсена Хуана на следующий день после гриля генерального директора Nvidia в Конгрессе",
+          "summary": "Президент США назвал чипы «самым мощным оружием в мире» и заявил, что Хуана нужно защищать.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Trump défend Jensen Huang jour après la grille du PDG de Nvidia au Congrès",
+          "summary": "Le président américain a appelé les puces \"l'arme la plus puissante au monde\" et a dit Huang doit être protégé.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Trump defiende a Jensen Huang día después de la parrilla del CEO de Nvidia en el Congreso",
+          "summary": "El presidente estadounidense llamó a fichas \"el arma más poderosa del mundo\" y dijo que Huang debe estar protegido.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "(ترامب) يدافع عن (جينسن هوانغ) بعد يوم من شجار المدير التنفيذي لـ(نيفيديا) في الكونغرس",
+          "summary": "الرئيس الأمريكي دعا رقائق \"أقوى سلاح في العالم\" وقال \"هوانغ\" يجب حمايته",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "特朗普在Nvidia CEO在国会烧烤后 替Jensen Huang辩护",
+          "summary": "美国总统称芯片是\"世界上最强大的武器\",并表示黄 Huang必须受到保护.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Five killed in explosion at Russian nuclear centre, officials say",
+      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T18:19:52Z",
+      "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7e8a/live/ca0dab10-eff7-11f1-99b6-a35a62fa4264.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-04T18:42:50Z",
+      "translations": {
+        "ru": {
+          "title": "Пять человек погибли в результате серьезного инцидента в российском ядерном центре, говорят чиновники",
+          "summary": "Ключевой исследовательский центр в закрытом городе Саров сообщил о чрезвычайной ситуации, но местные чиновники говорят, что причин для беспокойства нет.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Cinq morts dans un grave incident au centre nucléaire russe, disent",
+          "summary": "Un centre de recherche clé dans la ville fermée de Sarov a signalé une urgence, mais les autorités locales disent qu'il n'y a pas lieu de s'inquiéter.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Cinco muertos en incidentes graves en el centro nuclear ruso, dicen los funcionarios",
+          "summary": "Un centro de investigación clave en la ciudad cerrada de Sarov ha informado de una emergencia, pero los funcionarios locales dicen que no hay motivo de preocupación.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "خمسة قتلى في حادث خطير في المركز النووي الروسي",
+          "summary": "A key research facility in the closed town of Sarov has reported an emergency, but local officials say there is no cause for concern.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "俄罗斯核中心有5人死亡 官员说",
+          "summary": "被关闭的萨罗夫镇的一所关键研究设施已报告出现紧急情况,但当地官员表示没有引起关注.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
     {
       "source": "bbc",
       "publisher": "BBC News",
       "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
       "url": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T09:35:40Z",
+      "published": "2026-12-04T16:52:39Z",
       "summary": "The UN cultural agency recognises the zellige tile as part of Algeria's heritage, despite fierce opposition from Morocco.",
       "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ee7a/live/ef82a0e0-efc4-11f1-a716-1bf9cf1a0445.jpg",
       "category": "news",
@@ -14,7 +224,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-04T09:54:14Z",
+      "imageCheckedAt": "2026-12-04T18:42:50Z",
       "translations": {
         "ru": {
           "title": "От Adidas до ООН: почему искусство мозаики разжигает конфликт между Марокко и Алжиром",
@@ -41,41 +251,624 @@
     {
       "source": "bbc",
       "publisher": "BBC News",
-      "title": "Five dead in serious incident at Russian nuclear centre, officials say",
-      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T09:21:24Z",
-      "summary": "A key research facility in the closed town of Sarov has reported an emergency, but local officials say there is no cause for concern.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b542/live/07a81670-efc8-11f1-99a1-253766e7ad8b.jpg",
+      "title": "How deadly riots in Indonesia's Papua region unfolded",
+      "url": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T16:00:32Z",
+      "summary": "Police say at least 62 people were killed and more than 50 of them were civilians.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0bb9/live/cf018cc0-eff4-11f1-94e8-f5fc2bd6120d.jpg",
       "category": "news",
       "locationLabel": "BBC News",
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-04T09:54:14Z",
+      "imageCheckedAt": "2026-12-04T18:42:50Z",
       "translations": {
         "ru": {
-          "title": "Пять человек погибли в результате серьезного инцидента в российском ядерном центре, говорят чиновники",
-          "summary": "Ключевой исследовательский центр в закрытом городе Саров сообщил о чрезвычайной ситуации, но местные чиновники говорят, что причин для беспокойства нет.",
+          "title": "Как разворачивались смертоносные беспорядки в регионе Папуа в Индонезии",
+          "summary": "Полиция сообщает, что по меньшей мере 62 человека были убиты, и более 50 из них были гражданскими лицами.",
           "method": "Argos Translate (machine translation; unofficial)"
         },
         "fr": {
-          "title": "Cinq morts dans un grave incident au centre nucléaire russe, disent",
-          "summary": "Un centre de recherche clé dans la ville fermée de Sarov a signalé une urgence, mais les autorités locales disent qu'il n'y a pas lieu de s'inquiéter.",
+          "title": "Comment se déroulent les émeutes mortelles dans la région de Papouasie en Indonésie",
+          "summary": "Selon la police, au moins 62 personnes ont été tuées et plus de 50 d'entre elles étaient des civils.",
           "method": "Argos Translate (machine translation; unofficial)"
         },
         "es": {
-          "title": "Cinco muertos en incidentes graves en el centro nuclear ruso, dicen los funcionarios",
-          "summary": "Un centro de investigación clave en la ciudad cerrada de Sarov ha informado de una emergencia, pero los funcionarios locales dicen que no hay motivo de preocupación.",
+          "title": "Cómo se desarrollaron los disturbios mortales en la región de Papúa de Indonesia",
+          "summary": "La policía dice que al menos 62 personas murieron y más de 50 de ellas eran civiles.",
           "method": "Argos Translate (machine translation; unofficial)"
         },
         "ar": {
-          "title": "خمسة قتلى في حادث خطير في المركز النووي الروسي",
-          "summary": "A key research facility in the closed town of Sarov has reported an emergency, but local officials say there is no cause for concern.",
+          "title": "كيف أن أعمال الشغب المميتة في منطقة بابوا إندونيسيا قد ظهرت",
+          "summary": "وتقول الشرطة إن ما لا يقل عن 62 شخصا قتلوا وأن أكثر من 50 منهم مدنيون.",
           "method": "Argos Translate (machine translation; unofficial)"
         },
         "zh": {
-          "title": "俄罗斯核中心有5人死亡 官员说",
-          "summary": "被关闭的萨罗夫镇的一所关键研究设施已报告出现紧急情况,但当地官员表示没有引起关注.",
+          "title": "印度尼西亚巴布亚地区如何发生致命的骚乱",
+          "summary": "警方称至少有62人丧生,其中50多人是平民.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T14:59:42Z",
+      "summary": "Economists had expected the economy to add 90,000 in the month.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6acd/live/cdb15520-efeb-11f1-94e8-f5fc2bd6120d.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-04T18:42:50Z",
+      "translations": {
+        "ru": {
+          "title": "6000 рабочих мест в США упали в ноябре в преддверии решения ФРС",
+          "summary": "Экономисты ожидали, что экономика добавит 90 000 в месяц.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Surprise 6 000 emplois aux États-Unis en novembre avant la décision de la Fed",
+          "summary": "Les économistes s'attendaient à ce que l'économie ajoute 90 000 dollars au cours du mois.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Sorpresa 6.000 empleos en Estados Unidos en noviembre antes de la decisión del tipo Fed",
+          "summary": "Los economistas habían esperado que la economía agregara 90.000 en el mes.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "سقوط 000 6 مفاجأة في وظائف الولايات المتحدة في تشرين الثاني/نوفمبر قبل اتخاذ قرار بشأن سعر الصرف الاتحادي",
+          "summary": "ويتوقع الاقتصاديون أن يضيف الاقتصاد ٠٠٠ ٩٠ في الشهر.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "在美联储利率决定之前,",
+          "summary": "经济学家们本月预计经济将增加9万人。",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
+      "url": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T14:55:25Z",
+      "summary": "The 1,098-carat diamond was formed more than 100 miles beneath the Earth's surface and is one of the world's largest.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a6ab/live/d07aeeb0-efe6-11f1-99a1-253766e7ad8b.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-04T18:42:50Z",
+      "translations": {
+        "ru": {
+          "title": "Ботсвана Звездный бриллиант готовится к мировому турне, прежде чем он будет разрезан и продан на аукционе",
+          "summary": "1098-каратный алмаз был сформирован более чем в 100 милях под поверхностью Земли и является одним из крупнейших в мире.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Botswana Ensemble de diamants étoilés pour la tournée mondiale avant qu'il ne soit coupé et vendu aux enchères",
+          "summary": "Le diamant de 1 098 carats a été formé à plus de 100 milles sous la surface de la Terre et est l'un des plus grands au monde.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Botswana Juego de diamante estrella para la gira mundial antes de que se corte y subasta",
+          "summary": "El diamante de 1.098 quilates se formó más de 100 millas debajo de la superficie de la Tierra y es uno de los más grandes del mundo.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "بوتسوانا مجموعة من الماس النجمي لجولة عالمية قبل أن يتم قطعها والمزاد",
+          "summary": "ماسة الـ 098 قيراط تم تشكيلها أكثر من 100 ميل تحت سطح الأرض وهي واحدة من أكبر العالم",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "博茨瓦纳 在世界巡回演唱会被砍掉拍卖前 装有星星钻石",
+          "summary": "1,098克拉钻石形成于地球表面下方100多英里处,是世界上最大的钻石之一.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Two people and dog rescued from fast moving floodwaters in Arizona",
+      "url": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T14:52:51Z",
+      "summary": "Video shows firefighters extending a ladder over the rushing floodwaters as the occupants of the vehicle escape through the sunroof.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e7fe/live/f138ff70-eff0-11f1-a094-5fdc692f3e33.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-04T18:42:50Z",
+      "translations": {
+        "ru": {
+          "title": "Два человека и собака спасены из быстро движущихся паводковых вод в Аризоне",
+          "summary": "На видео видно, как пожарные протягивают лестницу над бурлящими паводковыми водами, когда пассажиры автомобиля выходят через люк.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Deux personnes et un chien secourus de crues rapides en Arizona",
+          "summary": "La vidéo montre que les pompiers prolongent une échelle au-dessus des eaux d'inondation, tandis que les occupants du véhicule s'échappent à travers le toit ouvrant.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Dos personas y perros rescatados de rápido movimiento de las aguas inundadas en Arizona",
+          "summary": "El video muestra a los bomberos que extienden una escalera sobre las aguas de inundación a medida que los ocupantes del vehículo escapan a través del techo del sol.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "تم إنقاذ شخصين وكلب من مياه الفيضانات السريعة الحركة في أريزونا",
+          "summary": "يظهر الفيديو أن محاربي الحرائق يمدون سلماً على مياه الفيضان المتسارعة بينما يهرب المحتلون من السيارة من خلال الشمس",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "从亚利桑那州快速移动的洪水中救出两个人和狗",
+          "summary": "影片显示,当车内乘客通过太阳屋顶逃跑时,消防员们在急流的洪水上伸出梯子。",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "What we know about deadly accident at Russian nuclear centre",
+      "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T14:19:25Z",
+      "summary": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4fa8/live/27791600-effc-11f1-99a1-253766e7ad8b.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-04T18:42:50Z",
+      "translations": {
+        "ru": {
+          "title": "Что мы знаем о смертельной аварии в российском ядерном центре",
+          "summary": "Пять человек погибли в результате аварии на ядерном исследовательском объекте в центральном российском городе Саров, сообщили местные сотрудники по чрезвычайным ситуациям.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Ce que nous savons des accidents mortels au centre nucléaire russe",
+          "summary": "Cinq personnes ont été tuées dans un accident survenu dans un centre de recherche nucléaire de la ville de Sarov, en Russie centrale.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Lo que sabemos sobre un accidente mortal en el centro nuclear ruso",
+          "summary": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "ما نعرفه عن حادث مميت في المركز النووي الروسي",
+          "summary": "وقد قُتل خمسة أشخاص في حادث في مرفق للبحوث النووية في مدينة ساروف الروسية الوسطى، وقال مسؤولون محليون في حالات الطوارئ.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "关于俄罗斯核中心的致命事故我们所知",
+          "summary": "俄罗斯中部城市萨罗夫发生核研究设施事故5人死亡 当地应急官员称.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Second US judge blocks Trump's plan to build giant arch",
+      "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T14:05:34Z",
+      "summary": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2e12/live/3a464990-b4f8-11f1-947c-4906c0564be0.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-04T18:42:50Z",
+      "translations": {
+        "ru": {
+          "title": "Второй судья США заблокировал план Трампа по строительству гигантской арки",
+          "summary": "Постановление судьи налагает временный запрет на строительство, добавляя еще один запрет, уже существующий у отдельного судьи.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Deuxième juge américain bloque le plan de Trump pour construire arche géante",
+          "summary": "L'ordre du juge interdit temporairement la construction, ajoutant à une autre interdiction déjà en place d'un juge distinct.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Segundo juez estadounidense bloquea el plan de Trump para construir arco gigante",
+          "summary": "La orden del juez coloca una prohibición temporal de la construcción, añadiendo a otra prohibición ya existente de un juez separado.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "القاضي الأمريكي الثاني يحجب خطة ترامب لبناء أرتش عملاقة",
+          "summary": "أمر القاضي يفرض حظراً مؤقتاً على البناء، إضافة إلى حظر آخر مطبق بالفعل من قاضي منفصل.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "第二名美国法官阻止川普建造巨型拱门的计划",
+          "summary": "法官的命令对建筑实行临时禁令,补充了另外一名法官已经实行的禁令。",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Remains of another 21 infants found at former mother-and-baby home",
+      "url": "https://www.bbc.co.uk/news/articles/c6jrezve7yw5o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T13:37:02Z",
+      "summary": "A total of 130 children's bodies have now been found since the operation started in July 2025.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c6df/live/b7e4dd00-efe3-11f1-aa70-5520e578d71a.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-04T18:42:50Z",
+      "translations": {
+        "ru": {
+          "title": "Останки еще 21 ребенка найдены в бывшем доме матери и ребенка",
+          "summary": "Всего с начала операции в июле 2025 года было обнаружено 130 детских тел.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Restes de 21 autres nourrissons trouvés à l'ancienne maison mère et bébé",
+          "summary": "Au total, 130 corps d'enfants ont été retrouvés depuis le début de l'opération en juillet 2025.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Restos de otros 21 bebés encontrados en el antiguo hogar de madre y bebé",
+          "summary": "Se han encontrado 130 cuerpos infantiles desde que comenzó la operación en julio de 2025.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "بقايا 21 رضيعاً آخرين عثر عليهم في بيت الأم والطفل السابق",
+          "summary": "تم العثور على ما مجموعه 130 جثة أطفال منذ بدء العملية في يوليو 2025",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "在前母亲和婴儿之家发现的另外21名婴儿的遗骸",
+          "summary": "自2025年7月行动开始以来,共发现了130具儿童尸体。",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Wall Street to launch all-night share trading",
+      "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T13:26:00Z",
+      "summary": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8123/live/5ebcbde0-efdb-11f1-a14b-41252eb5a417.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-04T18:42:50Z",
+      "translations": {
+        "ru": {
+          "title": "Уолл-стрит запустит всенощную торговлю акциями",
+          "summary": "Круглосуточная торговля начнется в это воскресенье на пяти фондовых биржах США, включая технологически тяжелый Nasdaq.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Wall Street lancera le trading d'actions toute la nuit",
+          "summary": "Ce dimanche, cinq bourses américaines, y compris le fort-tech Nasdaq, commenceront à négocier.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Wall Street lanzará el comercio de acciones toda la noche",
+          "summary": "Este domingo se iniciará el comercio de relojes para cinco bolsas de valores estadounidenses, incluyendo el Nasdaq inteligente.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "\"وول ستريت\" لتبدأ التجارة طوال الليل",
+          "summary": "جولة تداول الساعات سيبدأ هذا الأحد لخمسة بورصات من الولايات المتحدة، بما في ذلك الناصرة التقنية.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "华尔街开始通宵股票交易",
+          "summary": "周日的钟表交易将启动 五个美国证券交易所, 包括技术重的纳斯达克。",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T12:00:42Z",
+      "summary": "There has been a backlash against extending the TV licence to cover streaming services.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4dd7/live/64b2f960-efa1-11f1-b217-e5f31e8aed83.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-04T18:42:50Z",
+      "translations": {
+        "ru": {
+          "title": "США «обеспокоены» планами продлить лицензионный сбор BBC на потоковые платформы",
+          "summary": "Правительство Великобритании не подтвердило спекуляции вокруг дополнительных сборов для потоковых клиентов, которые не смотрят телевизор в прямом эфире или не используют iPlayer.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Les États-Unis 'concernés' par les plans d'extension des droits de licence BBC aux plateformes de streaming",
+          "summary": "Le gouvernement britannique n'a pas confirmé la spéculation sur les frais supplémentaires pour les clients en streaming qui ne regardent pas la télévision en direct ou utilisent iPlayer.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "EE.UU. 'concerned' por planes reportados para extender la tasa de licencia de BBC a plataformas de streaming",
+          "summary": "El gobierno del Reino Unido no ha confirmado especulación sobre cargos adicionales para transmitir clientes que no ven TV en vivo o usan iPlayer.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "美国「担心」,",
+          "summary": "英国政府没有证实对不看电视或使用iPlayer的流媒体顾客的额外收费的猜测。",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "رئيس بي بي سي يحذر من الخطر الحقيقي لوسائط الإعلام في المملكة المتحدة كرخصة قرار",
+          "summary": "وحدثت صدفة عكسية ضد توسيع نطاق الترخيص التلفزيوني لتغطية خدمات البث.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "un",
+      "publisher": "UN News",
+      "title": "Gaza: Suspected meningitis cases quadruple",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168934",
+      "published": "2026-12-04T12:00:00Z",
+      "summary": "More than 570 suspected cases of meningitis have been reported in war-torn Gaza since mid-October, the World Health Organization (WHO) said on Friday, highlighting a worsening humanitarian situation as temperatures plummet.",
+      "image": "",
+      "category": "news",
+      "locationLabel": "UN News",
+      "flagCode": "",
+      "imageCredit": "",
+      "imageType": "",
+      "imageCheckedAt": "2026-12-04T18:42:50Z",
+      "translations": {
+        "ru": {
+          "title": "Газа: число подозреваемых в менингите выросло в четыре раза",
+          "summary": "Более 570 предполагаемых случаев менингита были зарегистрированы в раздираемой войной Газе с середины октября, заявила Всемирная организация здравоохранения (ВОЗ), подчеркнув ухудшение гуманитарной ситуации.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Gaza : Les cas présumés de méningite quadruple",
+          "summary": "Plus de 570 cas présumés de méningite ont été signalés dans la bande de Gaza déchirée par la guerre depuis la mi-octobre, a déclaré l'Organisation mondiale de la santé (OMS) vendredi, soulignant une détérioration de la situation humanitaire à mesure que la température chute.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Gaza: Casos sospechosos de meningitis cuádruple",
+          "summary": "Más de 570 casos sospechosos de meningitis han sido denunciados en Gaza devastada por la guerra desde mediados de octubre, la Organización Mundial de la Salud (OMS) dijo el viernes, destacando un empeoramiento de la situación humanitaria a medida que las temperaturas se desploman.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "غزة: حالات التهاب السحايا المشتبه فيها",
+          "summary": "وقد أُبلغ عن أكثر من 570 حالة من حالات التهاب السحايا المشتبه بها في غزة التي مزقتها الحرب منذ منتصف تشرين الأول/أكتوبر، فقالت منظمة الصحة العالمية يوم الجمعة، مسلطة الضوء على تدهور الحالة الإنسانية مع انخفاض درجات الحرارة.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "加沙:疑似脑膜炎病例四重",
+          "summary": "世界卫生组织(卫生组织)星期五说,自10月中旬以来,在饱受战争蹂躏的加沙,据报有570多例疑似脑膜炎病例,这突出表明,随着气温下降,人道主义局势不断恶化。",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "un",
+      "publisher": "UN News",
+      "title": "Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168932",
+      "published": "2026-12-04T12:00:00Z",
+      "summary": "Cases of acute watery diarrhoea and suspected cholera have surged by more than 60 per cent in three weeks in Somalia, the World Health Organization (WHO) warned on Friday.",
+      "image": "",
+      "category": "news",
+      "locationLabel": "UN News",
+      "flagCode": "",
+      "imageCredit": "",
+      "imageType": "",
+      "imageCheckedAt": "2026-12-04T18:42:50Z",
+      "translations": {
+        "ru": {
+          "title": "Сомали: число случаев заболевания холерой растет, поскольку наводнения Эль-Ниньо усугубляют кризис здравоохранения",
+          "summary": "Случаи острой водянистой диареи и подозрения на холеру выросли более чем на 60 процентов за три недели в Сомали, предупредила Всемирная организация здравоохранения (ВОЗ).",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Somalie : Les cas présumés de choléra s'accélèrent alors que les inondations d'El Niño aggravent la crise sanitaire",
+          "summary": "Les cas de diarrhée aqueuse aiguë et de choléra soupçonnés ont augmenté de plus de 60 % en trois semaines en Somalie, a averti l'Organisation mondiale de la santé (OMS) vendredi.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Somalia: los casos sospechosos de cólera aumentan a medida que las inundaciones de El Niño profundizan la crisis de salud",
+          "summary": "Los casos de diarrea aguda acuosa y sospecha de cólera han aumentado en más del 60% en tres semanas en Somalia, advirtió el viernes la Organización Mundial de la Salud (OMS).",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "الصومال: حالات الكوليرا التي يشتبه في حدوثها تطفو بسبب فيضان النينيو الذي يعمق الأزمة الصحية",
+          "summary": "وزادت حالات الإسهال المائي الحاد والكوليرا المشتبه فيها بأكثر من 60 في المائة في ثلاثة أسابيع في الصومال، وحذرت منظمة الصحة العالمية يوم الجمعة.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "索马里:随着厄尔尼诺洪水加深健康危机,霍乱疑似病例激增",
+          "summary": "世界卫生组织(世卫组织)星期五警告说,索马里三个星期内急性水性腹泻和疑似霍乱病例激增60%以上。",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "un",
+      "publisher": "UN News",
+      "title": "Libyan rights defender and four other ‘extraordinary individuals’ receive Nansen Refugee Award",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168931",
+      "published": "2026-12-04T12:00:00Z",
+      "summary": "A Libyan human rights defender who has spent more than a decade advocating for refugees and asylum seekers and a doctor providing lifesaving care on the Thailand-Myanmar border are among the winners of the 2026 UN refugee agency Nansen Refugee Award, announ...",
+      "image": "",
+      "category": "news",
+      "locationLabel": "UN News",
+      "flagCode": "",
+      "imageCredit": "",
+      "imageType": "",
+      "imageCheckedAt": "2026-12-04T18:42:50Z",
+      "translations": {
+        "ru": {
+          "title": "Ливийский правозащитник и еще четверо «экстраординарных личностей» получили премию Нансена",
+          "summary": "Ливийский правозащитник, который провел более десяти лет, защищая беженцев и просителей убежища, а также врача, оказывающего спасительную помощь на границе Таиланда и Мьянмы, является одним из лауреатов премии ООН по делам беженцев 2026 года.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Le défenseur des droits de la Libye et quatre autres «personnes extraordinaires» reçoivent le prix Nansen Refugee Award",
+          "summary": "Un défenseur libyen des droits humains qui a passé plus d'une décennie à plaider pour les réfugiés et les demandeurs d'asile et un médecin fournissant des soins vitaux à la frontière Thaïlande-Myanmar sont parmi les gagnants de l'agence de réfugiés Nansen...",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "El defensor de los derechos libios y otros cuatro “personas extraordinarias” reciben el Premio Nansen a los Refugiados",
+          "summary": "Un defensor de los derechos humanos libio que ha pasado más de una década abogando por los refugiados y solicitantes de asilo y un médico que brinda atención vital en la frontera entre Tailandia y Myanmar están entre los ganadores de la agencia de refugiados Nansen...",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "Li rights defender and four other ‘extraordinary individuals’ receive Nansen Refugee Award",
+          "summary": "A Libyan human rights defender who has spent more than a decade advocating for refugees and asylum seekers and a doctor providing lifesaving care on the Thailand-Myanmar border are among the winners of the 2026 UN refugee agency Nansen Refugee Award, announ...",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "利比亚权利维护者和另外4名 \" 特别个人 \" 获得南森难民奖",
+          "summary": "一名利比亚人权维护者花了十多年时间为难民和寻求庇护者进行宣传,一名医生在泰缅边境提供救生护理,是2026年联合国难民机构南森难民奖的获奖者之一. .",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "un",
+      "publisher": "UN News",
+      "title": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168930",
+      "published": "2026-12-04T12:00:00Z",
+      "summary": "In a camp for displaced Palestinians just west of war-ravaged Gaza City, Nour Khalifa holds her baby, born just a day earlier, surrounded by rainwater that has flooded her tent where she and her children are staying.",
+      "image": "",
+      "category": "news",
+      "locationLabel": "UN News",
+      "flagCode": "",
+      "imageCredit": "",
+      "imageType": "",
+      "imageCheckedAt": "2026-12-04T18:42:50Z",
+      "translations": {
+        "ru": {
+          "title": "Рожденные на фоне наводнений в Газе: ООН призывает к устранению барьеров на пути оказания помощи",
+          "summary": "В лагере для перемещенных палестинцев к западу от разрушенного войной города Газа Нур Халифа держит своего ребенка, родившегося всего днем ранее, в окружении дождевой воды, которая затопила ее палатку, где она и ее дети остаются.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Né au milieu des inondations de Gaza: l'ONU appelle à la levée des barrières de l'aide",
+          "summary": "Dans un camp pour Palestiniens déplacés à l'ouest de la ville de Gaza ravagée par la guerre, Nour Khalifa tient son bébé, né un jour plus tôt, entouré d'eau de pluie qui a inondé sa tente où elle et ses enfants séjournent.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Nacido en medio de las inundaciones de Gaza: ONU pide la eliminación de las barreras de ayuda",
+          "summary": "En un campamento para palestinos desplazados justo al oeste de la ciudad de Gaza devastada por la guerra, Nour Khalifa alberga a su bebé, nacido apenas un día antes, rodeado de agua de lluvia que ha inundado su tienda donde ella y sus hijos se alojan.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "在加沙洪水中诞生:联合国呼吁消除援助障碍",
+          "summary": "努尔·哈利法在战争肆虐的加沙市以西的一个流离失所的巴勒斯坦人营地里,抱着她出生的婴儿,孩子出生前一天,被雨水包围,她和她的孩子住在那里的帐篷被淹。",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "ungeneva",
+      "publisher": "UN Geneva",
+      "title": "Committee against Torture Concludes Eighty-Fifth Session after Adopting Concluding Observations on Reports of Angola, Belize, Norway and the Republic of Moldova",
+      "url": "https://www.ungeneva.org/en/news-media/meeting-summary/2026/12/le-comite-contre-la-torture-acheve-les-travaux-de-sa-85e-session",
+      "published": "2026-12-04T11:46:52Z",
+      "summary": "The Committee against Torture this morning closed its eighty-fifth session after adopting its annual report and concluding observations on the reports of Angola, Belize, Norway and the Republic of Moldova on their efforts to implement the provisions of the...",
+      "image": "https://www.ungeneva.org/sites/default/files/styles/social_media_share/public/2024-04/CAT_1.jpg?itok=uqWE6rgH",
+      "category": "news",
+      "locationLabel": "UN Geneva",
+      "flagCode": "",
+      "imageCredit": "UN Geneva",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-04T18:42:50Z",
+      "translations": {
+        "ru": {
+          "title": "Комитет против пыток завершил восемьдесят пятую сессию после принятия заключительных замечаний по докладам Анголы, Белиза, Норвегии и Республики Молдова",
+          "summary": "Сегодня утром Комитет против пыток завершил свою восемьдесят пятую сессию после принятия своего ежегодного доклада и заключительных замечаний по докладам Анголы, Белиза, Норвегии и Республики Молдова об их усилиях по осуществлению положений Конвенции.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Le Comité contre la torture conclut sa quatre-vingt-cinquième session après l ' adoption des observations finales sur les rapports de l ' Angola, du Belize, de la Norvège et de la République de Moldova",
+          "summary": "Le Comité contre la torture a clos ce matin sa quatre-vingt-cinquième session après avoir adopté son rapport annuel et ses observations finales sur les rapports de l'Angola, du Belize, de la Norvège et de la République de Moldova sur les efforts qu'ils ont déployés pour appliquer les dispositions de la Convention...",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "El Comité contra la Tortura concluye su 80o período de sesiones después de aprobar observaciones finales sobre los informes de Angola, Belice, Noruega y la República de Moldova",
+          "summary": "El Comité contra la Tortura cerró esta mañana su 85o período de sesiones después de aprobar su informe anual y sus observaciones finales sobre los informes de Angola, Belice, Noruega y la República de Moldova sobre sus esfuerzos por aplicar las disposiciones de...",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "لجنة مناهضة التعذيب الدورة الخامسة والثمانون بعد اعتماد الملاحظات الختامية بشأن تقارير أنغولا وبليز والنرويج وجمهورية مولدوفا",
+          "summary": "اختتمت لجنة مناهضة التعذيب هذا الصباح دورتها الخامسة والثمانين بعد اعتماد تقريرها السنوي والملاحظات الختامية بشأن تقارير أنغولا وبليز والنرويج وجمهورية مولدوفا عن جهودها الرامية إلى تنفيذ أحكام ...",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "通过对安哥拉、伯利兹、挪威和摩尔多瓦共和国报告的结论性意见后结束第八十五届会议",
+          "summary": "禁止酷刑委员会今天上午在通过年度报告和对安哥拉、伯利兹、挪威和摩尔多瓦共和国关于它们努力执行......规定的报告的结论性意见之后,结束了第八十五届会议。",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Young Africans increasingly keen to study and work in China, report shows",
+      "url": "https://www.bbc.co.uk/news/articles/cvze7jj07lexo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T09:59:28Z",
+      "summary": "Economic and educational opportunities remain key drivers of migration in several African countries.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d4f3/live/f3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-04T18:42:50Z",
+      "translations": {
+        "ru": {
+          "title": "Молодые африканцы все больше стремятся учиться и работать в Китае",
+          "summary": "Экономические и образовательные возможности остаются ключевыми факторами миграции в ряде африканских стран.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Jeunes Africains désireux d'étudier et de travailler en Chine, rapport montre",
+          "summary": "Les possibilités économiques et éducatives demeurent les principaux moteurs de la migration dans plusieurs pays africains.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Los jóvenes africanos cada vez más interesados en estudiar y trabajar en China,",
+          "summary": "Las oportunidades económicas y educativas siguen siendo factores clave de la migración en varios países africanos.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "الشباب الأفارقة يحرصون بشكل متزايد على الدراسة والعمل في الصين، ويظهر التقرير",
+          "summary": "ولا تزال الفرص الاقتصادية والتعليمية تشكل المحرك الرئيسي للهجرة في عدة بلدان أفريقية.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "非洲青年越来越热衷于在中国学习和工作,",
+          "summary": "经济和教育机会仍然是几个非洲国家移徙的主要驱动因素。",
           "method": "Argos Translate (machine translation; unofficial)"
         }
       }
@@ -125,43 +918,6 @@
     {
       "source": "bbc",
       "publisher": "BBC News",
-      "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T07:12:22Z",
-      "summary": "The UK government has not confirmed speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4dd7/live/64b2f960-efa1-11f1-b217-e5f31e8aed83.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-04T09:54:14Z",
-      "translations": {
-        "ru": {
-          "title": "США «обеспокоены» планами продлить лицензионный сбор BBC на потоковые платформы",
-          "summary": "Правительство Великобритании не подтвердило спекуляции вокруг дополнительных сборов для потоковых клиентов, которые не смотрят телевизор в прямом эфире или не используют iPlayer.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Les États-Unis 'concernés' par les plans d'extension des droits de licence BBC aux plateformes de streaming",
-          "summary": "Le gouvernement britannique n'a pas confirmé la spéculation sur les frais supplémentaires pour les clients en streaming qui ne regardent pas la télévision en direct ou utilisent iPlayer.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "EE.UU. 'concerned' por planes reportados para extender la tasa de licencia de BBC a plataformas de streaming",
-          "summary": "El gobierno del Reino Unido no ha confirmado especulación sobre cargos adicionales para transmitir clientes que no ven TV en vivo o usan iPlayer.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "美国「担心」,",
-          "summary": "英国政府没有证实对不看电视或使用iPlayer的流媒体顾客的额外收费的猜测。",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
       "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
       "url": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-04T05:10:30Z",
@@ -172,7 +928,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-04T09:54:14Z",
+      "imageCheckedAt": "2026-12-04T18:42:50Z",
       "translations": {
         "ru": {
           "title": "Австралийский продуктовый гигант Woolworths ввел клиентов в заблуждение поддельными скидками",
@@ -214,7 +970,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-04T09:54:14Z",
+      "imageCheckedAt": "2026-12-04T18:42:50Z",
       "translations": {
         "ru": {
           "title": "Экс-муж и родственники влиятельной гонконгской актрисы Эбби Чой осуждены за ее жестокое убийство",
@@ -292,13 +1048,13 @@
       "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-04T01:51:56Z",
       "summary": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/13f2/live/8c8ff0b0-ef7d-11f1-9a02-21b7fa3f7630.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9f82/live/18b24860-efcc-11f1-99b6-a35a62fa4264.jpg",
       "category": "news",
       "locationLabel": "BBC News",
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-04T09:54:14Z",
+      "imageCheckedAt": "2026-12-04T18:42:50Z",
       "translations": {
         "ru": {
           "title": "Число миллиардеров достигло рекордного уровня, заявил банковский гигант",
@@ -340,7 +1096,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-04T09:54:14Z",
+      "imageCheckedAt": "2026-12-04T18:42:50Z",
       "translations": {
         "ru": {
           "title": "Карни отказался от климатической цели 2030 года по мере продвижения своего законопроекта о крупных проектах",
@@ -382,7 +1138,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-04T09:54:14Z",
+      "imageCheckedAt": "2026-12-04T18:42:50Z",
       "translations": {
         "ru": {
           "title": "Нью-Йорк запретил быстрые электронные велосипеды после смертельных аварий",
@@ -466,7 +1222,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-04T09:54:14Z",
+      "imageCheckedAt": "2026-12-04T18:42:50Z",
       "translations": {
         "ru": {
           "title": "Талибы не запрещали использовать женские имена, но это сложно.",
@@ -508,7 +1264,6 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-04T09:54:14Z",
       "translations": {
         "ru": {
           "title": "Что мы узнали из напряженных слушаний в Сенате Дженсена Хуанга",
@@ -550,7 +1305,6 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-04T09:54:14Z",
       "translations": {
         "ru": {
           "title": "Россия наносит удары по торговому центру, поскольку волна смертоносных атак вызывает хаос в Киеве",
@@ -592,7 +1346,6 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-04T09:54:14Z",
       "translations": {
         "ru": {
           "title": "Начальник военно-морского флота был убит во время учений Саудовской Аравии, говорит Сирия, поскольку хуситы утверждают, что атака",
@@ -634,7 +1387,6 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-04T09:54:14Z",
       "translations": {
         "ru": {
           "title": "Китай стремится регулировать отношения между людьми и роботами",
@@ -718,7 +1470,6 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-04T09:54:14Z",
       "translations": {
         "ru": {
           "title": "Почему Россия делает большую сделку из-за фальшивого звонка Бернхэма-Макрона?",
@@ -802,7 +1553,6 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-04T09:54:14Z",
       "translations": {
         "ru": {
           "title": "Ключевые моменты из первого публичного слушания в Сенате США Дженсена Хуанга",
@@ -839,7 +1589,6 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-04T09:54:14Z",
       "translations": {
         "ru": {
           "title": "Семь моих родственников тайно уехали на лодке из Сенегала в Европу, все они погибли.",
@@ -881,7 +1630,6 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-04T09:54:14Z",
       "translations": {
         "ru": {
           "title": "Что мы знаем о трагедии с судном мигрантов в Сенегале",
@@ -965,7 +1713,6 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-04T09:54:14Z",
       "translations": {
         "ru": {
           "title": "Технологические компании призывают к усилению безопасности из-за угрозы ИИ",
@@ -2437,6 +3184,11 @@
         "zh": {
           "title": "世界新闻简报:粮食比以往任何时候都多,但饥饿、加沙洪水和莫桑比克的流离失所现象持续存在",
           "summary": "尽管过去25年来农业生产和全球贸易取得了重大收益,但联合国粮食及农业组织(粮农组织)星期三在其关于粮食和农业的年度报告中说,数亿人仍在挨饿。",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "&quot; أخبار العالم بإيجاز: أكثر غذاء من أي وقت مضى، ولكن الجوع مستمر، وفيضانات غزة، والتشرد في موزامبيق",
+          "summary": "وعلى الرغم من المكاسب الكبيرة التي تحققت في الإنتاج الزراعي والتجارة العالمية على مدى السنوات الـ 25 الماضية، لا يزال مئات الملايين من الناس يعانون الجوع، فقد ذكرت منظمة الأمم المتحدة للأغذية والزراعة في تقريرها السنوي عن الأغذية والزراعة يوم الأربعاء.",
           "method": "Argos Translate (machine translation; unofficial)"
         }
       }
@@ -7431,762 +8183,10 @@
           "method": "Argos Translate (machine translation; unofficial)"
         }
       }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
-      "url": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-28T07:31:14Z",
-      "summary": "Tributes have flooded in for the 38-year-old Australian who is survived by his pregnant wife, Paige, their daughter.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/297c/live/0c5c0a20-eafd-11f1-83de-2b6b9d423090.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "translations": {
-        "ru": {
-          "title": "Австралийский борец Бронсон Рид умер в возрасте 38 лет",
-          "summary": "Для 38-летнего австралийца, который выжил благодаря своей беременной жене Пейдж, их дочери.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Le lutteur australien Bronson Reed meurt à 38 ans, dit WWE",
-          "summary": "Des hommages ont été faits pour l'Australien de 38 ans qui a survécu à sa femme enceinte, Paige, leur fille.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "El luchador australiano Bronson Reed muere de 38 años, WWE dice",
-          "summary": "Los tributos han inundado para el australiano de 38 años que sobrevivió su esposa embarazada, Paige, su hija.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "المصارع الأسترالي (برونسون ريد) يموت بعمر 38 عاماً",
-          "summary": "لقد غرقت (تريببوت) في حالة استرالية تبلغ من العمر 38 عاماً والتي نجت من زوجته الحامل (بايدج) وابنتها",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "澳大利亚摔跤手布朗森·里德38岁去世 WWE说",
-          "summary": "向38岁的澳大利亚人致敬 他的女儿佩奇怀孕后幸存下来",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "Eight killed in Peruvian military helicopter crash",
-      "url": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-28T04:19:16Z",
-      "summary": "The pilot was the sole survivor of the crash during a rescue mission in a remote area known for drug trafficking.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/faea/live/b54be270-eadc-11f1-81da-2ff518b71d00.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T23:52:12Z",
-      "translations": {
-        "ru": {
-          "title": "Восемь человек погибли при крушении перуанского военного вертолета",
-          "summary": "Пилот был единственным выжившим во время спасательной операции в отдаленном районе, известном контрабандой наркотиков.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Huit morts dans un accident d'hélicoptère militaire péruvien",
-          "summary": "Le pilote a été le seul survivant de l'accident lors d'une mission de sauvetage dans une zone éloignée connue pour le trafic de drogue.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Ocho muertos en helicóptero militar peruano",
-          "summary": "El piloto fue el único sobreviviente del accidente durante una misión de rescate en una zona remota conocida por el narcotráfico.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "ثمانية قتلى في حادث تحطم طائرة هليكوبتر عسكرية في بيرو",
-          "summary": "كان الطيار الناجي الوحيد من الحادثة أثناء مهمة إنقاذ في منطقة نائية معروفة بالاتجار بالمخدرات",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "秘鲁军用直升机坠毁造成8人死亡",
-          "summary": "飞行员是这次空难的唯一幸存者,在因贩毒而出名的偏远地区执行救援任务。",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-28T04:13:45Z",
-      "summary": "The headquarters of Halk TV were raided last month, the latest in a series of crackdowns on news sources deemed critical of the government.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3aaf/live/e29d41d0-ead0-11f1-b97f-cdd549897b30.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T23:52:12Z",
-      "translations": {
-        "ru": {
-          "title": "Турецкие чиновники \"уничтожили\" прооппозиционный телеканал, сообщил владелец телеканала Би-би-си",
-          "summary": "Штаб-квартира Halk TV подверглась рейду в прошлом месяце, что стало последним в серии репрессивных мер против новостных источников, считающихся критическими по отношению к правительству.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "La chaîne de télévision \"destroyée\" pro-opposition, le propriétaire dit BBC",
-          "summary": "Le quartier général de Halk TV a été attaqué le mois dernier, la dernière d'une série de répressions sur des sources d'information jugées critiques pour le gouvernement.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Funcionarios turcos 'destruidos' canal de televisión pro-oposición, el propietario dice BBC",
-          "summary": "El cuartel general de Halk TV fue allanado el mes pasado, el último en una serie de represión de fuentes de noticias consideradas críticas del gobierno.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "مسؤولون تركيون \"قناة تلفزيونية مؤيدة للعرض\" المالك يخبر \"بي بي سي\"",
-          "summary": "كان مقر تلفاز \"هالك\" غاراً في الشهر الماضي، آخرها في سلسلة من التصدعات على مصادر الأخبار التي تعتبر حاسمة للحكومة.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "土耳其官员“破坏”支持反对的电视频道,",
-          "summary": "哈尔克电视台的总部上个月遭到突袭,",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "Two American Airlines planes clip wings before takeoff at Reagan airport",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr4g5nrnlo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-28T01:31:28Z",
-      "summary": "No injuries were reported, and the FAA plans to investigate the incident, which occurred during taxiing.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/386f/live/5a2762a0-eaca-11f1-b4f7-a59fcb94e161.png",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T23:52:12Z",
-      "translations": {
-        "ru": {
-          "title": "Два самолета American Airlines обрезали крылья перед взлетом в аэропорту Рейгана",
-          "summary": "О травмах не сообщалось, и FAA планирует расследовать инцидент, произошедший во время руления.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Deux avions American Airlines coupent des ailes avant le décollage à l'aéroport de Reagan",
-          "summary": "Aucune blessure n'a été signalée, et la FAA prévoit enquêter sur l'incident qui s'est produit pendant le taxi.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Dos aviones American Airlines cortan alas antes del despegue en el aeropuerto de Reagan",
-          "summary": "No se informó de lesiones, y la FAA planea investigar el incidente, ocurrido durante el taxi.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "طائرتان أمريكيتان من طائرات الخطوط الجوية مقطعية قبل الإقلاع في مطار ريغان",
-          "summary": "No injuries were reported, and the FAA plans to investigate the incident, which occurred during taxiing.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "两架美国航空公司的飞机在里根机场起飞前 夹住机翼",
-          "summary": "没有人受伤的报告,联邦航空局计划调查这起发生在出租车行驶期间的事件。",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "Nigeria's acting legend who was loved across Africa and beyond",
-      "url": "https://www.bbc.co.uk/news/articles/cm3vg3lkrk03o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-28T01:20:35Z",
-      "summary": "Before becoming a household name in the Nigerian film industry, Edochie built a career in broadcasting.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c91e/live/0a998920-ea7a-11f1-a094-5fdc692f3e33.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "translations": {
-        "ru": {
-          "title": "«Окончательно трудный человек» Нигерии стал онлайн-мемом",
-          "summary": "До того, как стать известным в нигерийской киноиндустрии, Эдочи сделал карьеру в области вещания.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "L'ultime homme dur du Nigeria qui devient un meme en ligne",
-          "summary": "Avant de devenir un nom de famille dans l'industrie cinématographique nigériane, Edochie a construit une carrière dans la radiodiffusion.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Nigeria 'ultimo hombre duro' que se convierte en un meme en línea",
-          "summary": "Antes de convertirse en un nombre de hogar en la industria cinematográfica nigeriana, Edochie construyó una carrera en la radiodifusión.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "(نيجيريا) الرجل القوي الذي أصبح ميمة على الإنترنت",
-          "summary": "قبل أن يصبح اسم الأسرة المعيشية في صناعة الأفلام النيجيرية، قام (إدوكي) ببناء مهنة في البث.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "尼日利亚的“第二硬汉”成为网络迷因",
-          "summary": "在成为尼日利亚电影业的户口名之前,埃多奇在广播领域建立了事业.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "'Poison seller' Kenneth Law apologises in court to the families of his victims",
-      "url": "https://www.bbc.co.uk/news/articles/cmx2898wq2qjo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-28T00:56:55Z",
-      "summary": "The Canadian man, who pleaded guilty to 14 counts of aiding and abetting suicide earlier this year, said he was remorseful for his actions.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6398/live/0d6eb230-5b6c-11f1-a914-b7de1b16af02.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T23:52:12Z",
-      "translations": {
-        "ru": {
-          "title": "«Продавец ядов» Кеннет Лоу извинился перед семьями своих жертв",
-          "summary": "Канадец, который признал себя виновным по 14 пунктам обвинения в пособничестве и подстрекательстве к самоубийству в начале этого года, сказал, что он раскаивается в своих действиях.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Le « vendeur de poison » Kenneth Law s'excuse devant le tribunal auprès des familles de ses victimes",
-          "summary": "L'homme canadien, qui a plaidé coupable à 14 chefs d'accusation d'aide au suicide et de complicité de suicide plus tôt cette année, a dit qu'il était remords pour ses actions.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Kenneth Law disculpa a las familias de sus víctimas",
-          "summary": "El hombre canadiense, que se declaró culpable de 14 cargos de ayuda y apología del suicidio a principios de este año, dijo que estaba resentido por sus acciones.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "قانون (كينيث) للبائع السم يعتذر في المحكمة لعائلات ضحاياه",
-          "summary": "وقال الرجل الكندي، الذي اعترف بالذنب لـ 14 تهمة للمساعدة والإحراج عن الانتحار في وقت سابق من هذا العام، إنه ندم على أفعاله.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "\"Poison卖家\"肯尼斯法在法庭上向受害者家属道歉",
-          "summary": "加拿大人对今年早些时候的14项协助和教唆自杀罪表示认罪,说他对自己的行为感到悔恨.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "The Indian 'Tamasha queen' whose fans paid for a show that never happened",
-      "url": "https://www.bbc.co.uk/news/articles/cj20q9pw0116o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-28T00:50:11Z",
-      "summary": "A new Bollywood flim spotlights the remarkable life of dancer and singer Vithabhai Narayangaonkar.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/dcbd/live/d9f6b7b0-e97b-11f1-acd8-af22a7ebb474.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "translations": {
-        "ru": {
-          "title": "Индийская королева Тамаша, фанаты которой заплатили за шоу, которого никогда не было",
-          "summary": "Новый болливудский флим освещает замечательную жизнь танцора и певца Витабхаи Нараянгаонкара.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "La reine Tamasha indienne dont les fans ont payé pour un spectacle qui n'est jamais arrivé",
-          "summary": "Un nouveau Bollywood met en lumière la vie remarquable de la danseuse et chanteuse Vithabhai Narayangaonkar.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "La reina india 'Tamasha' cuyos fans pagaron por un espectáculo que nunca sucedió",
-          "summary": "Un nuevo punto débil Bollywood ilumina la notable vida de bailarina y cantante Vithabhai Narayangaonkar.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "ملكة (تاماشا) الهندية التي دفع مشجعوها مقابل عرض لم يحدث",
-          "summary": "(بوليوود) جديد يضيء الأضواء على الحياة الرائعة للراقص والمغني (فيثاباي ناريانغاونكار)",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "印度\"塔玛莎女王\"的粉丝们为一场从未发生的演出付出了代价",
-          "summary": "新的宝莱坞花样闪耀,",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "Behind China's spectacular rise, voices who defied it say they are being drowned out",
-      "url": "https://www.bbc.co.uk/news/articles/cme3d4y094x7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-27T23:02:35Z",
-      "summary": "China's immense clout now also has the flex of soft power. Critics and dissidents say their voices are being drowned out.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c091/live/9ead0190-ea44-11f1-9fc4-ef897a334b75.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T04:48:15Z",
-      "translations": {
-        "ru": {
-          "title": "За впечатляющим подъемом Китая голоса, которые бросили ему вызов, говорят, что их заглушают.",
-          "summary": "Огромное влияние Китая теперь также имеет изгиб мягкой силы. Критики и диссиденты говорят, что их голоса заглушаются.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Derrière la montée spectaculaire de la Chine, les voix qui l'ont défiée disent qu'elles sont noyées",
-          "summary": "L'immense poids de la Chine a également la flexibilité de la puissance douce. Les critiques et les dissidents disent que leurs voix sont noyées.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Detrás del espectacular ascenso de China, voces que lo desafiaron dicen que se están ahogando",
-          "summary": "El inmenso clout de China ahora también tiene el flex de poder suave. Los críticos y disidentes dicen que sus voces están siendo ahogadas.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "وراء ارتفاع الصين المدهش، الأصوات التي تحدّاها تقول أنّهم يغرقون",
-          "summary": "صين جلطة هائلة الآن أيضاً لديها شعلة من الطاقة الناعمة النقاد والمنشقين يقولون أن أصواتهم تغرق",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "在中国壮观的崛起背后 反抗的声音说他们被淹死了",
-          "summary": "中国的巨大影响力现在也有软实力的弹性. 批评者和持不同政见者表示,他们的声音正在被淹死.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "Spanish PM and rivals rally supporters in final pitch for votes",
-      "url": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-27T21:55:53Z",
-      "summary": "Prime Minister Pedro Sánchez wants to defy the polls, and his main rivals accuse him of not telling the truth and of \"betrayal\".",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1bb1/live/dd63ff10-ea99-11f1-a094-5fdc692f3e33.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T23:52:12Z",
-      "translations": {
-        "ru": {
-          "title": "Премьер-министр Испании и его соперники сплотили сторонников в финальном туре голосования",
-          "summary": "Премьер-министр Педро Санчес хочет бросить вызов опросам, а его главные соперники обвиняют его в том, что он не говорит правду и в «предательстве».",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Le Premier ministre espagnol et les rivaux rallient les supporters en finale pour les votes",
-          "summary": "Le Premier ministre Pedro Sánchez veut défier les sondages, et ses principaux rivaux l'accusent de ne pas dire la vérité et de «beurre».",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Los pilotos españoles y rivales se reúnen en última instancia para votar",
-          "summary": "El primer ministro Pedro Sánchez quiere desafiar las encuestas, y sus principales rivales lo acusan de no decir la verdad y la \"traición\".",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "المؤيدون النهائيون للأصوات",
-          "summary": "رئيس الوزراء (بيدرو سانشيز) يريد أن يتحدى الإنتخابات و منافسيه الرئيسيون يتهمونه بعدم قول الحقيقة و \"الخير\"",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "西班牙首相和对手在最后投票中聚集支持者",
-          "summary": "总理佩德罗·桑切斯(Pedro Sánchez)想藐视民意调查,他的主要对手指责他不讲真话,并\"背叛\".",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "Capsized tanker carrying 7,000 tonnes of diesel to be towed away from Ibiza",
-      "url": "https://www.bbc.co.uk/news/articles/cvrlgz6g0ekgo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-27T20:34:45Z",
-      "summary": "There are fears of a major oil spillage off Ibiza but the ship's fuel tanks are so far intact.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a324/live/235d3bb0-ea97-11f1-99a1-253766e7ad8b.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T02:12:05Z",
-      "translations": {
-        "ru": {
-          "title": "Танкер, перевозящий 7000 тонн дизельного топлива, будет отбуксирован с Ибицы",
-          "summary": "Есть опасения по поводу крупного разлива нефти с Ибицы, но топливные баки корабля до сих пор не повреждены.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Bateau-citerne de 7 000 tonnes de diesel à remorquer d'Ibiza",
-          "summary": "On craint un déversement important de pétrole au large d'Ibiza, mais les réservoirs de carburant du navire sont jusqu'à présent intacts.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Tanque tripulado que transporta 7.000 toneladas de diesel para ser remolcado lejos de Ibiza",
-          "summary": "Hay temores de un importante derrame de petróleo de Ibiza, pero los tanques de combustible de la nave están intactos.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "صهاريج محمولة بـ 7000 طن من الديزل لتُسحب بعيداً عن إيبيزا",
-          "summary": "هناك مخاوف من تسرب كبير للنفط قبالة إيبيزا ولكن خزانات وقود السفينة سليمة حتى الآن.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "装有7 000吨柴油的罐装油箱,可拖离伊比萨",
-          "summary": "人们担心伊比萨有重大石油溢出,但舰只的燃料箱至今完好无损.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "'We couldn't give up that easily': Marching bands scramble to cover costs after Thanksgiving parade rearranged",
-      "url": "https://www.bbc.co.uk/news/articles/ckd71ypy9e8eo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-27T20:06:31Z",
-      "summary": "Stormy weather in New York City prompted organisers to push back the Macy's parade by two days - leaving some musicians stuck.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4438/live/a0415f90-ea78-11f1-a094-5fdc692f3e33.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T23:52:12Z",
-      "translations": {
-        "ru": {
-          "title": "Мы не могли так легко сдаться: Марширующие группы пытаются покрыть расходы после парада в честь Дня благодарения",
-          "summary": "Бурная погода в Нью-Йорке побудила организаторов отодвинуть парад Мэйси на два дня, оставив некоторых музыкантов в тупике.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "On ne pouvait pas abandonner si facilement. Marching bandes brouillés pour couvrir les coûts après Thanksgiving défilé réorganisé",
-          "summary": "La tempête à New York a incité les organisateurs à repousser le défilé de Macy de deux jours, laissant des musiciens coincés.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "\"No podíamos renunciar tan fácilmente\": Las bandas de Marching se mueven para cubrir los costos después del desfile de Acción de Gracias reorganizado",
-          "summary": "El tiempo tormentoso en la ciudad de Nueva York llevó a los organizadores a empujar el desfile de Macy por dos días, dejando a algunos músicos atrapados.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "لم نستطع الاستسلام بهذه السهولة فرق المطاردة تهتز لتغطية التكاليف بعد إعادة ترتيب عرض عيد الشكر",
-          "summary": "طقس العاصفة في مدينة (نيويورك) دفع منظمين لسحب موكب (مايسي) قبل يومين",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "\"我们不能轻易放弃\": 游行乐队在感恩节游行后为支付费用而摇摆不定",
-          "summary": "纽约市的风暴天气促使组织者将梅西的游行推后两天——让一些音乐家陷入困境.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
-      "url": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-27T18:42:50Z",
-      "summary": "Ukraine settles in for another devastating winter as the questions persists: how will it all end?",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9fca/live/2dd32240-e9b5-11f1-99b6-a35a62fa4264.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T04:48:15Z",
-      "translations": {
-        "ru": {
-          "title": "Утомленный войной, но без признаков отступления, Киеву грозит еще одна карательная зима",
-          "summary": "Украина готовится к еще одной разрушительной зиме, поскольку остаются вопросы: чем все это закончится?",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Las de la guerre mais sans signe de recul, Kyiv fait face à un autre hiver punissant",
-          "summary": "L'Ukraine s'installe pour un autre hiver dévastateur alors que les questions persistent : comment tout finira-t-elle ?",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "cansado de la guerra pero sin señales de retroceso, Kyiv enfrenta otro invierno que castiga",
-          "summary": "Ucrania se asienta en otro invierno devastador mientras persisten las preguntas: ¿cómo terminará todo?",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "نوبة حرب لكن بدون أي أثر للتراجع، يواجه (كييف) عاقبة الشتاء",
-          "summary": "وتستقر أوكرانيا في شتاء مدمر آخر مع استمرار الأسئلة: كيف سينتهي كل شيء؟",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "厌倦战争,但没有退缩的迹象 基辅面临又一个受惩罚的冬天",
-          "summary": "随着问题的持续,乌克兰又进入了另一个毁灭性的冬季:它将如何结束?",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
-      "url": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-27T18:00:40Z",
-      "summary": "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/fdee/live/21e805d0-ea60-11f1-99b6-a35a62fa4264.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T23:52:12Z",
-      "translations": {
-        "ru": {
-          "title": "США слишком сосредоточены на Ближнем Востоке и недостаточно сильно подталкивают Россию, говорит Зеленский",
-          "summary": "Президент Украины выражает недовольство США и говорит, что это «странно», что Трамп назвал Владимира Путина другом.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Les États-Unis se sont trop concentrés sur le Moyen-Orient et n'ont pas poussé la Russie assez fort, dit Zelensky à la BBC",
-          "summary": "Le président ukrainien exprime sa frustration envers les États-Unis et dit que c'est \"étrange\" Trump a décrit Vladimir Poutine comme un ami.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "EE.UU. demasiado centrado en Medio Oriente y no empujar Rusia lo suficientemente duro, Zelensky dice BBC",
-          "summary": "El presidente de Ucrania expresa frustración con Estados Unidos y dice que es \"extraño\" que Trump ha descrito a Vladimir Putin como amigo.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "الولايات المتحدة مركزة جدا على الشرق الأوسط ولا تدفع روسيا بقوة كافية، زيلينسكي يقول BBC",
-          "summary": "\"أصوات رئيس أوكرانيا محبطة مع الولايات المتحدة و تقول أن \"ستراني ترامب وصف فلاديمير بوتين كصديق",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "美国过于关注中东,",
-          "summary": "乌克兰总统对美国表示沮丧,并称这是\"怪异的\"特朗普形容弗拉基米尔·普京为朋友.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "Kenyan doomsday cult leader convicted over further 123 deaths",
-      "url": "https://www.bbc.co.uk/news/articles/cmy49de4xx1zo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-27T17:19:31Z",
-      "summary": "Paul Mackenzie is found guilty of killing his followers, weeks after being jailed for the mass murder of children.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/fd53/live/e165d810-ea74-11f1-a828-d384c0290f6b.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T23:52:12Z",
-      "translations": {
-        "ru": {
-          "title": "Лидер кенийского культа Судного дня осужден за 123 смерти",
-          "summary": "Пол Маккензи признан виновным в убийстве своих последователей через несколько недель после того, как был заключен в тюрьму за массовое убийство детей.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Le chef du culte kényan condamné pour 123 morts supplémentaires",
-          "summary": "Paul Mackenzie est reconnu coupable d'avoir tué ses disciples, des semaines après avoir été emprisonné pour le meurtre massif d'enfants.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Kenian Doomsday cult leader convicted over further 123 deaths",
-          "summary": "Paul Mackenzie es declarado culpable de matar a sus seguidores, semanas después de ser encarcelado por el asesinato masivo de niños.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "زعيم طائفة الكينيين المحكوم عليه أكثر من 123 حالة وفاة",
-          "summary": "بول ماكنزي مذنب بقتل أتباعه بعد أسابيع من سجنه بتهمة القتل الجماعي للأطفال",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "肯尼亚末日邪教领袖又被判123人死亡",
-          "summary": "Paul Mackenzie被判犯有杀害追随者的罪行 在因大规模谋杀儿童而入狱数周后",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "Canada's top court largely upholds Quebec ban on religious symbols for public servants",
-      "url": "https://www.bbc.co.uk/news/articles/cq3dgpy9lem3o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-27T16:53:46Z",
-      "summary": "The law faced legal challenges from a range of groups, including female Muslim, Sikh and Catholic teachers, who argued it violated their fundamental rights.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b5e9/live/7ddd01c0-ea82-11f1-a739-457c2295eaba.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T23:52:12Z",
-      "translations": {
-        "ru": {
-          "title": "Верховный суд Канады в значительной степени поддерживает запрет Квебека на религиозные символы для государственных служащих.",
-          "summary": "Закон столкнулся с юридическими проблемами со стороны ряда групп, включая женщин-мусульманок, сикхов и католических учителей, которые утверждали, что он нарушает их основные права.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "La Cour suprême du Canada confirme largement l'interdiction québécoise des symboles religieux pour les fonctionnaires",
-          "summary": "La loi fait l ' objet de contestations juridiques de la part de divers groupes, dont des enseignantes musulmanes, sikhes et catholiques, qui affirment qu ' elle viole leurs droits fondamentaux.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "La primera corte de Canadá defiende en gran medida la prohibición de Quebec sobre símbolos religiosos para funcionarios públicos",
-          "summary": "The law faced legal challenges from a range of groups, including female Muslim, Sikh and Catholic teachers, who argued it violated their fundamental rights.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "المحكمة العليا في كندا تدعم إلى حد كبير حظر كيبيك على الرموز الدينية للموظفين العموميين",
-          "summary": "The law faced legal challenges from a range of groups, including female Muslim, Sikh and Catholic teachers, who argued it violated their fundamental rights.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "加拿大的最高法院主要支持魁北克禁止公务员使用宗教标志",
-          "summary": "法律面临一系列群体的法律挑战,包括女性穆斯林、锡克教和天主教教师,他们认为法律侵犯了她们的基本权利。",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "Severe Thanksgiving storms leave roads flooded and trees fallen",
-      "url": "https://www.bbc.co.uk/news/videos/ckvg20y511p4o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-27T16:46:47Z",
-      "summary": "Hundreds of thousands of people were without power after severe weather hit both coasts of the United States during the Thanksgiving holiday.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f8b3/live/b600e9f0-ea81-11f1-a094-5fdc692f3e33.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "translations": {
-        "ru": {
-          "title": "Сильные штормы на День благодарения оставляют дороги затопленными, а деревья упали",
-          "summary": "Сотни тысяч людей остались без электричества после того, как суровая погода обрушилась на оба побережья США во время праздника Благодарения.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "De graves tempêtes d'Action de grâce laissent des routes inondées et des arbres tombés",
-          "summary": "Des centaines de milliers de personnes n'avaient pas le pouvoir après que le temps a frappé les deux côtes des États-Unis pendant les vacances de Thanksgiving.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Severas tormentas de acción de gracias dejan caminos inundados y árboles caídos",
-          "summary": "Cientos de miles de personas estaban sin poder después de que el clima severo golpeó ambas costas de los Estados Unidos durante las vacaciones de Acción de Gracias.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "وتترك عواصف عيد الشكر الخالصة الطرق المغرقة وسقطت الأشجار",
-          "summary": "وكان مئات الآلاف من الناس بلا قوة بعد أن أصاب الطقس الشديد سواحل الولايات المتحدة خلال عطلة عيد الشكر.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "严重的感恩节风暴使道路淹没,树木倒塌",
-          "summary": "在感恩节假期期间,严重天气袭击了美国两岸,数十万人停电.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "Brazil pushes back on Macron calling its meat 'doped'",
-      "url": "https://www.bbc.co.uk/news/articles/c6rrg28npvzeo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-27T15:54:15Z",
-      "summary": "France's president made the comment while speaking to French farming representatives, months after the EU banned Brazil beef and poultry products.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/23bb/live/01c67d00-ea73-11f1-a828-d384c0290f6b.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T02:12:05Z",
-      "translations": {
-        "ru": {
-          "title": "Бразилия отказалась от Макрона, назвав его мясо «легированным»",
-          "summary": "Президент Франции сделал этот комментарий, выступая перед представителями французского сельского хозяйства, через несколько месяцев после того, как ЕС запретил бразильскую говядину и птицу.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Le Brésil repousse Macron en appelant sa viande « dopée »",
-          "summary": "Le président de la France a fait ce commentaire en s'adressant aux représentants de l'agriculture française, des mois après que l'UE ait interdit la viande bovine et les produits avicoles du Brésil.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Brasil vuelve a empujar a Macron llamando a su carne 'doped'",
-          "summary": "El presidente de Francia hizo el comentario mientras hablaba con representantes de la agricultura francesa, meses después de que la UE prohibiera los productos de carne y avícola de Brasil.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "البرازيل تضغط مرة أخرى على ماكرون تنادي لحمها 'مفعلة '",
-          "summary": "رئيس فرنسا أدلى بالتعليق بينما كان يتحدث إلى ممثلي الزراعة الفرنسية، بعد أشهر من حظر الاتحاد الأوروبي لحم البقر ومنتجات الدواجن البرازيلية.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "巴西推回了Macron,称其肉“被吃”",
-          "summary": "在欧盟禁止巴西牛肉和家禽产品数月后,法国总统在与法国农耕代表谈话时发表评论.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "Rare turtles found inside baggage at Amsterdam airport",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y1380q3vgo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-27T13:38:07Z",
-      "summary": "The endangered reptiles were bound with duct tape to prevent them moving, officials say.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ab4e/live/3ac58820-ea60-11f1-99a1-253766e7ad8b.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-28T10:30:19Z",
-      "translations": {
-        "ru": {
-          "title": "Редких черепах нашли в багаже в аэропорту Амстердама",
-          "summary": "Рептилии, находящиеся под угрозой исчезновения, были связаны клейкой лентой, чтобы предотвратить их перемещение, говорят чиновники.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Rares tortues trouvées à l'intérieur des bagages à l'aéroport d'Amsterdam",
-          "summary": "Les reptiles menacés étaient liés avec du ruban adhésif pour les empêcher de bouger, disent les officiels.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Tortugas raras encontradas dentro del equipaje en el aeropuerto de Amsterdam",
-          "summary": "Los reptiles en peligro estaban vinculados con cinta adhesiva para evitar que se movieran, dicen los funcionarios.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "سلحفاة مطاطية وجدت داخل الأمتعة في مطار أمستردام",
-          "summary": "الزواحف المهددة بالانقراض كانت مرتبطة بالشريط اللاصق لمنعهم من الحركة، ويقول المسؤولون",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "阿姆斯特丹机场行李内发现的稀有乌龟",
-          "summary": "官员说,濒危爬行动物被胶带绑住以防止移动。",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
     }
   ],
   "status": "partial",
-  "media_count": 165,
+  "media_count": 161,
   "sources": [
     "un",
     "bbc",

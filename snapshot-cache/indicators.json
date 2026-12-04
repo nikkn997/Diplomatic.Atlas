@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T09:57:12Z",
+  "updated_at": "2026-12-04T18:45:36Z",
   "source": "World Bank — World Development Indicators",
   "indicators": {
     "population": "SP.POP.TOTL",
@@ -2380,7 +2380,7 @@
       }
     }
   },
-  "status": "partial",
+  "status": "success",
   "seed_verified_at": "2026-11-24",
   "seed_note": "2025 World Bank WDI observations independently checked against FRED series; scheduled API refresh may revise them."
 }
