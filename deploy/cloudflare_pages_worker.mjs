@@ -9,12 +9,12 @@ function response(body,type,head){return new Response(head?null:body,{headers:{'
 
 const historyIndicators=new Set(['SP.POP.TOTL','NY.GDP.MKTP.CD','NY.GDP.PCAP.CD','FP.CPI.TOTL.ZG','SL.UEM.TOTL.ZS','SP.DYN.LE00.IN']);
 async function history(request,url,head){
- const country=url.searchParams.get('country')||'',compare=url.searchParams.get('compare')||'',indicator=url.searchParams.get('indicator')||'',years=Number(url.searchParams.get('years'));
- const codes=[country,compare].filter(Boolean);
+ const country=url.searchParams.get('country')||'',compare=url.searchParams.get('compare')||'',third=url.searchParams.get('third')||'',fourth=url.searchParams.get('fourth')||'',indicator=url.searchParams.get('indicator')||'',years=Number(url.searchParams.get('years'));
+ const codes=[country,compare,third,fourth].filter(Boolean);
  if(!/^[A-Z]{3}$/.test(country)||codes.some(c=>!/^[A-Z]{3}$/.test(c)||c==='ALL')||new Set(codes).size!==codes.length||!historyIndicators.has(indicator)||![5,10,20].includes(years))return new Response('Invalid parameters',{status:400});
  const end=new Date().getUTCFullYear(),start=end-years+1;
  const source='https://api.worldbank.org/v2/country/'+codes.join(';')+'/indicator/'+indicator+'?format=json&date='+start+':'+end+'&per_page=100';
- const cacheKey=new Request(url.origin+'/data/history.json?'+new URLSearchParams({country,compare,indicator,years:String(years),end:String(end)}));
+ const cacheKey=new Request(url.origin+'/data/history.json?'+new URLSearchParams({country,compare,third,fourth,indicator,years:String(years),end:String(end)}));
  try{
   const cached=await caches.default.match(cacheKey);if(cached)return head?new Response(null,{headers:cached.headers}):cached;
   const r=await fetch(source,{signal:AbortSignal.timeout(14000),cf:{cacheTtl:21600,cacheEverything:true}});if(!r.ok)throw Error('Upstream HTTP');
