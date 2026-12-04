@@ -1,1 +1,1 @@
-window.ATLAS_LIVE_EVENTS={"updated_at":"2026-12-04T23:13:18Z","status":"partial","sources":["un","ungeneva","geneva_meetings","wto"],"items":[],"method":"Meeting city extracted from official publisher headline only; no inferred participants, attendance or agreements."};
+window.ATLAS_LIVE_EVENTS={"updated_at":"2026-12-03T19:00:24Z","status":"partial","sources":["un","ungeneva","geneva_meetings","who","wto"],"items":[],"method":"Meeting city extracted from official publisher headline only; no inferred participants, attendance or agreements."};
