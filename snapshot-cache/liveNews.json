@@ -1,20 +1,346 @@
 {
-  "updated_at": "2026-12-05T01:24:56Z",
+  "updated_at": "2026-12-05T09:34:16Z",
   "items": [
     {
       "source": "bbc",
       "publisher": "BBC News",
-      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T22:26:29Z",
-      "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1b0b/live/6dbf5800-f037-11f1-a094-5fdc692f3e33.jpg",
+      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+      "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T08:54:40Z",
+      "summary": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4297/live/e9293c20-f011-11f1-b798-c3540079c0bd.png",
       "category": "news",
       "locationLabel": "BBC News",
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T01:24:56Z",
+      "imageCheckedAt": "2026-12-05T09:34:16Z",
+      "translations": {
+        "ru": {
+          "title": "«Невозможно подготовиться»: Американцы, которые стали свидетелями расстрелов",
+          "summary": "Смерть нападавшего на Форт-Худ, запланированная на субботу, станет первой казнью с 1945 года.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Il n'y a aucun moyen de se préparer. Les Américains qui ont été témoins d'exécutions d'équipes d'exécution",
+          "summary": "La mort de l'attaquant du Fort Hood par le peloton d'exécution, prévue pour samedi, sera la première exécution militaire depuis 1945.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "No hay forma de prepararse. Los americanos que han sido testigos de las ejecuciones del equipo de fusilamiento",
+          "summary": "La muerte del atacante de Fort Hood, programada para el sábado, será la primera ejecución del equipo militar de fusilamiento desde 1945.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "لا توجد طريقة للتحضير الأمريكان الذين شهدوا عمليات إعدام",
+          "summary": "موت مهاجم (فورت هود) من قبل فرقة إطلاق النار، المقرر ليوم السبت، سيكون أول إعدام لفرقة إطلاق النار العسكرية منذ عام 1945.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "\"没有办法准备\": 目睹行刑队处决的美国人",
+          "summary": "胡德堡袭击者被行刑队杀死,定于星期六,这将是1945年以来第一次执行军事行刑队.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T08:40:39Z",
+      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-05T09:34:16Z",
+      "translations": {
+        "ru": {
+          "title": "Пилот спасен после падения американского истребителя в Ормузском проливе",
+          "summary": "По словам Дональда Трампа, пилот находится в отличной форме, и никто точно не знает, что случилось с самолетом.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Pilote secouru après que des chasseurs américains se soient abattus dans le détroit d'Hormuz",
+          "summary": "Donald Trump dit que le pilote « est en grande forme » et « personne ne sait exactement ce qui est arrivé à l'avion ».",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Piloto rescatado después de que el avión de combate estadounidense cayó en el estrecho de Hormuz",
+          "summary": "Donald Trump dice que el piloto \"está en gran forma\" y \"nadie sabe exactamente lo que le pasó al avión\".",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "美国战斗机在霍尔木兹海峡坠毁后获救的飞行员",
+          "summary": "唐纳德·特朗普(Donald Trump)表示飞行员\"体型很好\",\"没有人知道飞机到底发生了什么\".",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T08:10:36Z",
+      "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-05T09:34:16Z",
+      "translations": {
+        "ru": {
+          "title": "Пять убитых и иностранные заложники захвачены в результате нападения боевиков на мину в Пакистане",
+          "summary": "Австралийцы и южноафриканцы являются заложниками проекта по добыче полезных ископаемых в Белуджистане.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Cinq otages tués et étrangers saisis dans une attaque militante contre la mine pakistanaise",
+          "summary": "Les Australiens et les Sud-Africains seraient parmi les otages du projet minier Reko Diq au Baloutchistan.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "خمسة قتلى ورهائن أجانب قبض عليهم في هجوم متشدد على منجم باكستان",
+          "summary": "وتفيد التقارير أن الأستراليين وجنوب أفريقيا من بين الرهائن في مشروع ريكو ديق للتعدين في بالوشستان.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "在对巴基斯坦地雷的军事攻击中,5人死亡,外国人质被抓获",
+          "summary": "据报道,在俾路支省雷科迪克采矿项目中,澳大利亚人和南非人都是人质。",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T06:57:02Z",
+      "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-05T09:34:16Z",
+      "translations": {
+        "ru": {
+          "title": "Держите ИИ под контролем человека или рискуйте исчезнуть, предупреждает инвестор Anthropic",
+          "summary": "Миллиардер Яан Таллинн заявил Би-би-си, что если правительства не будут действовать в отношении искусственного интеллекта, он ожидает «уничтожения человека в ближайшие несколько лет».",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Gardez l'IA sous contrôle humain ou risque d'extinction, l'investisseur anthropique met en garde",
+          "summary": "Billionnaire Jaan Tallinn dit à la BBC que si les gouvernements n'agissent pas sur l'Intelligence Artificale, il s'attend à « l'extinction humaine dans les prochaines années ».",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Mantener la IA bajo control humano o extinción de riesgos, advierte el inversor antropópico",
+          "summary": "El billonario Jaan Tallinn le dice a la BBC si los gobiernos no actúan en la Inteligencia Artifical espera \"extinción humana en los próximos años\".",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "(أبقي (آي تحت السيطرة البشرية أو إنقراض المخاطرة، يحذر المستثمر (أنثروك",
+          "summary": "(بيليونير جاان تالين) يخبر (بي بي بي سي) إن لم تعمل الحكومات على الإستخبارات الأثرية",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "将AI置于人类的控制之下或濒临灭绝,",
+          "summary": "亿万富翁贾安·塔林告诉英国广播公司,如果政府不针对人工智能采取行动,他预期\"在未来几年内人类灭绝\".",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Meet the face behind a viral AI chatbot",
+      "url": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T06:56:25Z",
+      "summary": "An AI chatbot modelled on real a woman has gone viral - with some clips being viewed more than 70 million times.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/37ae/live/9c1f5eb0-f01f-11f1-a094-5fdc692f3e33.png",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-05T09:34:16Z",
+      "translations": {
+        "ru": {
+          "title": "Встречайте лицо за вирусным чат-ботом AI",
+          "summary": "Чат-бот с искусственным интеллектом, смоделированный на реальной женщине, стал вирусным — некоторые клипы просматриваются более 70 миллионов раз.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Rencontrer le visage derrière un chatbot d'IA viral",
+          "summary": "Un chatbot AI modelé sur la réalité d'une femme est devenu viral - avec quelques clips vus plus de 70 millions de fois.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Conoce la cara detrás de un chatbot de AI viral",
+          "summary": "Un chatbot de AI modelado en realidad una mujer se ha vuelto viral - con algunos clips siendo vistos más de 70 millones de veces.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "\"قابلي الوجه خلف \"فاير آي",
+          "summary": "AI الدردشة على غرار امرأة حقيقية قد ذهب الفيروس - مع بعض المقاطع ينظر إليها أكثر من 70 مليون مرة.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "见到病毒AI聊天机背后的面孔",
+          "summary": "一个以真实女性为模型的AI聊天机已经病毒化,一些片段被观看超过7000万次.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Highway tunnel fire in China kills 26, state media reports",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T06:05:38Z",
+      "summary": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b9ca/live/5e135f40-f06f-11f1-b723-01dcedbb92b1.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-05T09:34:16Z",
+      "translations": {
+        "ru": {
+          "title": "Пожар в туннеле в Китае унес жизни 26 человек, сообщают государственные СМИ",
+          "summary": "По данным государственных СМИ, грузовик загорелся внутри туннеля шоссе в южной провинции Китая.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "L'incendie de tunnels routiers en Chine tue 26 journalistes",
+          "summary": "Selon les médias, un camion a pris feu à l'intérieur d'un tunnel routier dans une province du sud de la Chine.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "El fuego del túnel de la autopista en China mata a 26, informes de los medios estatales",
+          "summary": "Un camión incendió un túnel de carretera en una provincia del sur de China, según los medios estatales.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "نيران النفق السريع في الصين تقتل 26 تقريرا من تقارير وسائط الإعلام",
+          "summary": "A lorry caught fire inside a highwayنفق in a southern province of China, according to state media.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "中国高速公路隧道火灾致26人死亡,国家媒体报道.",
+          "summary": "[永久失效連結] 中国南方某省高速公路隧道内一辆货车起火 据国家媒体报道.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
+      "url": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T06:02:51Z",
+      "summary": "Greta Otteson’s father is still looking for answers two years after a drink containing methanol poisoned his daughter and her fiance.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0d4f/live/d70e99b0-f00f-11f1-b798-c3540079c0bd.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-05T09:34:16Z",
+      "translations": {
+        "ru": {
+          "title": "Новые вопросы, поднятые Би-би-си расследованием смерти пары от отравления лимончелло",
+          "summary": "Отец Греты Оттесон все еще ищет ответы через два года после того, как напиток, содержащий метанол, отравил его дочь и ее жениха.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Nouvelles questions soulevées par l'enquête de la BBC sur les décès d'empoisonnement par limoncello du couple",
+          "summary": "Le père de Greta Otteson est toujours à la recherche de réponses deux ans après qu'une boisson contenant du méthanol ait empoisonné sa fille et son fiancé.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Nuevas preguntas planteadas por la investigación de la BBC sobre las muertes de lincello de pareja",
+          "summary": "El padre de Greta Otteson todavía está buscando respuestas dos años después de una bebida que contiene metanol envenenado a su hija y su prometido.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "أسئلة جديدة أثارها تحقيق بي بي بي بي سي في وفاة شخصين",
+          "summary": "ولا يزال والد غريتا أوتسون يبحث عن إجابات بعد عامين من تسمم شراب يحتوي على الميثانول ابنته وخطيبتها.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "BBC调查夫妇豪华轿车中毒死亡的新问题",
+          "summary": "Greta Otteson的父亲仍在寻找答案,",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+      "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T05:25:10Z",
+      "summary": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bf78/live/23adfa40-f06a-11f1-99a1-253766e7ad8b.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-05T09:34:16Z",
+      "translations": {
+        "ru": {
+          "title": "Посол США в ООН Майк Вальц назначен новым пресс-секретарем Белого дома",
+          "summary": "Ранее Вальц работал советником по национальной безопасности, но оставил эту должность после того, как он по ошибке добавил журналиста в чувствительный чат Signal.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "L'ambassadeur américain à l'ONU Mike Waltz nommé comme nouveau secrétaire de presse de la Maison Blanche",
+          "summary": "Waltz était auparavant conseiller en sécurité nationale, mais il a quitté le poste après avoir ajouté par erreur un journaliste à un chat sensible de Signal.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Embajador de EE.UU. en ONU Mike Waltz nombrado nuevo secretario de prensa de la Casa Blanca",
+          "summary": "Waltz anteriormente se desempeñó como Asesor de Seguridad Nacional pero dejó el papel después de agregar erróneamente a un periodista a una charla sensible de Signal.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "سفير أمريكي لدى الأمم المتحدة (مايك والتز) اسمه سكرتير صحافي جديد في البيت الأبيض",
+          "summary": "(والتز) كان يعمل سابقاً كمستشار أمني وطني لكنه ترك الدور بعد أن أضاف صحفياً خطأً إلى دردشة الإشارة الحساسة",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "美国驻联合国大使迈克·瓦尔茨(Mike Waltz)被命名为白宫新任新闻秘书",
+          "summary": "华尔兹此前曾担任国家安全顾问,但在错误地将一名记者加入敏感信号聊天后离开了角色.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T03:48:08Z",
+      "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a14b/live/671b5ce0-f05c-11f1-9d29-6f315bc15854.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-05T09:34:16Z",
       "translations": {
         "ru": {
           "title": "Бывший советник Трампа Джон Болтон попал в тюрьму за неправильное обращение с секретными материалами",
@@ -46,6 +372,384 @@
     {
       "source": "bbc",
       "publisher": "BBC News",
+      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T03:44:06Z",
+      "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/04e7/live/d1446220-f047-11f1-ae32-31dc6dbf9c2e.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-05T09:34:16Z",
+      "translations": {
+        "ru": {
+          "title": "Хуан сказал: «Я не помню» и «Я не знаю» более 250 раз.",
+          "summary": "Недавно опубликованные стенограммы показывают, что босс Nvidia сказал «Я не помню» 138 раз и «Я не знаю» 122 раза в течение почти 12 часов показаний.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Huang a dit 'Je ne me souviens pas' et 'Je ne sais pas' plus de 250 fois dans un témoignage à huis clos",
+          "summary": "Les transcriptions récemment publiées montrent que le patron de Nvidia a dit « Je ne me souviens pas » 138 fois et « Je ne sais pas » 122 fois pendant près de 12 heures de témoignage.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Huang dijo: 'No recuerdo' y 'No sé' más de 250 veces en testimonio de puerta cerrada",
+          "summary": "Las transcripciones recién publicadas muestran que el jefe de Nvidia dijo \"No recuerdo\" 138 veces y \"no lo sé\" 122 veces durante casi 12 horas de testimonio.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "قال (هوانغ) لا أتذكر ولا أعرف أكثر من 250 مرة في شهادة مغلقة",
+          "summary": "تُظهر النصوص المُحررة حديثاً أن رئيس (نيفيديا) قال \"لا أتذكر\" 138 مرة و \"لا أعرف\" 122 مرة خلال 12 ساعة تقريباً من الشهادة",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "黄帝说:\"我不记得了\" \"我也不知道\" \"我也不知道\" 在闭门证词里超过250次",
+          "summary": "新发布的笔录显示,Nvidia老板在近12小时的证言中曾说过\"我不记得\"138次,\"我不知道\"122次.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T02:34:15Z",
+      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-05T09:34:16Z",
+      "translations": {
+        "ru": {
+          "title": "Трамп защищает Йенсена Хуана на следующий день после гриля генерального директора Nvidia в Конгрессе",
+          "summary": "Президент США назвал чипы «самым мощным оружием в мире» и заявил, что Хуана нужно защищать.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Trump défend Jensen Huang jour après la grille du PDG de Nvidia au Congrès",
+          "summary": "Le président américain a appelé les puces \"l'arme la plus puissante au monde\" et a dit Huang doit être protégé.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Trump defiende a Jensen Huang día después de la parrilla del CEO de Nvidia en el Congreso",
+          "summary": "El presidente estadounidense llamó a fichas \"el arma más poderosa del mundo\" y dijo que Huang debe estar protegido.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "(ترامب) يدافع عن (جينسن هوانغ) بعد يوم من شجار المدير التنفيذي لـ(نيفيديا) في الكونغرس",
+          "summary": "الرئيس الأمريكي دعا رقائق \"أقوى سلاح في العالم\" وقال \"هوانغ\" يجب حمايته",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "特朗普在Nvidia CEO在国会烧烤后 替Jensen Huang辩护",
+          "summary": "美国总统称芯片是\"世界上最强大的武器\",并表示黄 Huang必须受到保护.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "The biggest revelations of Jensen Huang's week in Washington",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T02:08:26Z",
+      "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8c87/live/b8397c30-ef60-11f1-86a9-4990d1e92fdd.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-05T09:34:16Z",
+      "translations": {
+        "ru": {
+          "title": "Самые громкие разоблачения недели Дженсена Хуанга в Вашингтоне",
+          "summary": "Босс Nvidia был допрошен в течение многих часов законодателями на публичных и частных слушаниях.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Les plus grandes révélations de la semaine de Jensen Huang à Washington",
+          "summary": "Le patron de Nvidia a été interrogé pendant de nombreuses heures par des législateurs lors d'audiences publiques et privées.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Las mayores revelaciones de la semana de Jensen Huang en Washington",
+          "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "(أضخم مشاهدات أسبوع (جينسن هوانغ في (واشنطن",
+          "summary": "The Nvidia chief was questioned for many hours by lawmakers in public and private hearings.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "华盛顿的Jensen Huang周最大的启示",
+          "summary": "Nvidia老板在公开和私人听证会上被立法者审问了几个小时。",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T02:00:24Z",
+      "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/08b9/live/5f07ea80-f045-11f1-bd18-4187ecd1a42d.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-05T09:34:16Z",
+      "translations": {
+        "ru": {
+          "title": "Верховный суд США не остановит казнь нападавшего на Форт-Худ",
+          "summary": "Казнь Нидаля Хасана, убившего 13 безоружных солдат на базе в Техасе в 2009 году, несколько раз откладывалась. Сейчас он запланирован на субботу.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "La Cour suprême américaine n'arrêtera pas l'exécution de l'agresseur de Fort Hood",
+          "summary": "L'exécution de Nidal Hasan, qui a tué 13 soldats non armés dans une base du Texas en 2009, a été retardée à plusieurs reprises. Il est maintenant prévu pour samedi.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "El Tribunal Supremo de EE.UU. no parará la ejecución de Fort Hood attacker",
+          "summary": "La ejecución de Nidal Hasan, que mató a 13 soldados desarmados en una base de Texas en 2009, se había retrasado varias veces. Está programado para el sábado.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "المحكمة العليا للولايات المتحدة لن توقف إعدام (فورت هود)",
+          "summary": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times. ومن المقرر الآن يوم السبت.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "美国最高法院不会阻止胡德堡的行刑",
+          "summary": "2009年,Nidal Hasan在德克萨斯州的一个基地杀害了13名手无寸铁的士兵,处决Nidal Hasan的事件被多次推迟。 现定于星期六举行。",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
+      "url": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T01:42:21Z",
+      "summary": "Despite getting the most votes in the economic heartland of Gauteng, the DA has been locked out of power by the ANC.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a16e/live/14a79910-ee6d-11f1-b90e-97940d1d4fba.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-05T09:34:16Z",
+      "translations": {
+        "ru": {
+          "title": "«Это несправедливо»: южноафриканцы проголосовали за перемены, а некоторые недовольны тем, что АНК вернулся",
+          "summary": "Несмотря на получение большинства голосов в экономическом центре Гаутенга, DA была отстранена от власти АНК.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "C'est injuste : les Sud-Africains ont voté pour le changement et certains ne sont pas heureux que l'ANC soit de retour",
+          "summary": "Malgré le plus grand nombre de voix dans le coeur économique de Gauteng, le procureur a été bloqué par l'ANC.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "'Es injusto': los sudafricanos votaron por el cambio y algunos no están contentos de que el ANC haya vuelto",
+          "summary": "A pesar de obtener el mayor número de votos en el corazón económico de Gauteng, el fiscal ha sido excluido del poder por el ANC.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "ليس عدلاً، لقد صوّت جنوب أفريقيا من أجل التغيير والبعض ليسوا سعداء بعودتهم",
+          "summary": "على الرغم من الحصول على معظم الأصوات في قلب (غوتنغ) الاقتصادي، تم حبس النائب العام خارج السلطة من قبل المؤتمر الوطني الافريقي.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "“不公平”:南非人投票支持改革,",
+          "summary": "尽管在高腾的经济心脏地带获得了最多的选票,但DA却被ANC锁定下台.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+      "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T01:32:28Z",
+      "summary": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e3fc/live/9fe6d8b0-eff8-11f1-94e8-f5fc2bd6120d.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-05T09:34:16Z",
+      "translations": {
+        "ru": {
+          "title": "Уоррен Баффет заработал миллиарды — вот чему можно научиться из его подхода к деньгам",
+          "summary": "Эксперты говорят, что есть вещи, которые обычные люди могут узнать из подхода Баффета к деньгам, даже если вы не профессиональный инвестор.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Warren Buffett a fait des milliards - voici ce que vous pouvez apprendre de son approche de l'argent",
+          "summary": "Les experts disent qu'il y a des choses que les gens ordinaires peuvent apprendre de l'approche de Buffett à l'argent - même si vous n'êtes pas un investisseur professionnel.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Warren Buffett hizo miles de millones - esto es lo que puedes aprender de su acercamiento al dinero",
+          "summary": "Los expertos dicen que hay cosas que la gente común puede aprender de la aproximación de Buffett al dinero - incluso si usted no es un inversor profesional.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "(وارن بافيت) جَعلَ البلايين إليكَ ما يُمكنكَ تعلمه من نهجه تجاه المال",
+          "summary": "الخبراء يقولون أن هناك أشياء يمكن أن يتعلمها الناس العاديون من نهج (بافيت) تجاه المال حتى لو لم تكن مستثمراً محترفاً",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "Warren Buffett赚了几十亿... 这是从他处理钱的方法中可以学到的",
+          "summary": "专家说,有些事情普通人可以从巴菲特对金钱的态度中学习——即使你不是职业投资者.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Second US judge blocks Trump's plan to build giant arch",
+      "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T01:32:05Z",
+      "summary": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2e12/live/3a464990-b4f8-11f1-947c-4906c0564be0.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-05T09:34:16Z",
+      "translations": {
+        "ru": {
+          "title": "Второй судья США заблокировал план Трампа по строительству гигантской арки",
+          "summary": "Постановление судьи налагает временный запрет на строительство, добавляя еще один запрет, уже существующий у отдельного судьи.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Deuxième juge américain bloque le plan de Trump pour construire arche géante",
+          "summary": "L'ordre du juge interdit temporairement la construction, ajoutant à une autre interdiction déjà en place d'un juge distinct.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Segundo juez estadounidense bloquea el plan de Trump para construir arco gigante",
+          "summary": "La orden del juez coloca una prohibición temporal de la construcción, añadiendo a otra prohibición ya existente de un juez separado.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "القاضي الأمريكي الثاني يحجب خطة ترامب لبناء أرتش عملاقة",
+          "summary": "أمر القاضي يفرض حظراً مؤقتاً على البناء، إضافة إلى حظر آخر مطبق بالفعل من قاضي منفصل.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "第二名美国法官阻止川普建造巨型拱门的计划",
+          "summary": "法官的命令对建筑实行临时禁令,补充了另外一名法官已经实行的禁令。",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
+      "url": "https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T00:11:33Z",
+      "summary": "Even for those who can afford what money can buy to protect them, Delhi's air has rewritten the terms of everyday life.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/30e5/live/091f2110-efff-11f1-99a1-253766e7ad8b.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-05T09:34:16Z",
+      "translations": {
+        "ru": {
+          "title": "Воздух в нашем городе сейчас настолько токсичен, что мы ограничиваем время нашего трехлетнего ребенка на улице.",
+          "summary": "Даже для тех, кто может позволить себе то, что можно купить за деньги, чтобы защитить их, воздух Дели переписал условия повседневной жизни.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "L'air dans notre ville est maintenant si toxique, nous limitons le temps de notre enfant de trois ans dehors",
+          "summary": "Même pour ceux qui peuvent se permettre ce que l'argent peut acheter pour les protéger, l'air de Delhi a réécrit les termes de la vie quotidienne.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "El aire de nuestra ciudad es ahora tan tóxico, limitamos el tiempo de nuestra niña de tres años fuera",
+          "summary": "Incluso para aquellos que pueden pagar lo que el dinero puede comprar para protegerlos, el aire de Delhi ha reescrito los términos de la vida cotidiana.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "الهواء في مدينتنا الآن سميّ جداً، نحن نحدّد وقت طفلنا ذو الثلاث سنوات خارجاً",
+          "summary": "حتى لأولئك الذين يستطيعون شراء المال لحمايتهم هواء دلهي أعاد كتابة شروط الحياة اليومية",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "我们城市的空气现在如此有毒, 我们限制了我们三岁的孩子的时间外面",
+          "summary": "即使是那些能买得起钱来保护他们的人,德里的空气也重写了日常生活的条件.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Why are Cubans scavenging for goods on a beach?",
+      "url": "https://www.bbc.co.uk/news/videos/cq0l3jwkn12ro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T23:00:13Z",
+      "summary": "The BBC's Will Grant explains what washed up and why - and how locals in the country's northwestern coast are responding.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b773/live/34928b50-f038-11f1-a094-5fdc692f3e33.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-05T09:34:16Z",
+      "translations": {
+        "ru": {
+          "title": "Почему кубинцы ищут товары на пляже?",
+          "summary": "Би-би-си Уилл Грант объясняет, что вымыло и почему, и как реагируют местные жители на северо-западном побережье страны.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Pourquoi les Cubains cherchent-ils des biens sur une plage ?",
+          "summary": "Will Grant de la BBC explique ce qui s'est passé et pourquoi - et comment les habitants de la côte nord-ouest du pays réagissent.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "¿Por qué los cubanos están robando mercancías en una playa?",
+          "summary": "El Will Grant de la BBC explica lo que se lavó y por qué - y cómo los lugareños en la costa noroeste del país están respondiendo.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "لماذا الكوبيين يسخرون من السلع على الشاطئ؟",
+          "summary": "(ويل غرانت) (بي بي بي سي) يشرح ما غسل ولماذا وكيف يستجيب المحليون في الساحل الشمالي الغربي للبلد",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "为什么古巴人在沙滩上寻找货物?",
+          "summary": "BBC的威尔·格兰特(Will Grant) 解释了什么被冲走了,为什么——以及该国西北海岸的当地人是如何反应的.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
       "title": "Trump posthumously pardons jazz legend Billie Holiday",
       "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-04T21:55:57Z",
@@ -56,7 +760,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T01:24:56Z",
+      "imageCheckedAt": "2026-12-05T09:34:16Z",
       "translations": {
         "ru": {
           "title": "Трамп посмертно помиловал легенду джаза Билли Холидей",
@@ -172,90 +876,6 @@
     {
       "source": "bbc",
       "publisher": "BBC News",
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T21:13:36Z",
-      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T01:24:56Z",
-      "translations": {
-        "ru": {
-          "title": "Трамп защищает Йенсена Хуана на следующий день после гриля генерального директора Nvidia в Конгрессе",
-          "summary": "Президент США назвал чипы «самым мощным оружием в мире» и заявил, что Хуана нужно защищать.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Trump défend Jensen Huang jour après la grille du PDG de Nvidia au Congrès",
-          "summary": "Le président américain a appelé les puces \"l'arme la plus puissante au monde\" et a dit Huang doit être protégé.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Trump defiende a Jensen Huang día después de la parrilla del CEO de Nvidia en el Congreso",
-          "summary": "El presidente estadounidense llamó a fichas \"el arma más poderosa del mundo\" y dijo que Huang debe estar protegido.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "(ترامب) يدافع عن (جينسن هوانغ) بعد يوم من شجار المدير التنفيذي لـ(نيفيديا) في الكونغرس",
-          "summary": "الرئيس الأمريكي دعا رقائق \"أقوى سلاح في العالم\" وقال \"هوانغ\" يجب حمايته",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "特朗普在Nvidia CEO在国会烧烤后 替Jensen Huang辩护",
-          "summary": "美国总统称芯片是\"世界上最强大的武器\",并表示黄 Huang必须受到保护.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T21:00:52Z",
-      "summary": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times. It is now scheduled for Saturday.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/92d8/live/e32709f0-eeaf-11f1-a094-5fdc692f3e33.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T01:24:56Z",
-      "translations": {
-        "ru": {
-          "title": "Верховный суд США не остановит казнь нападавшего на Форт-Худ",
-          "summary": "Казнь Нидаля Хасана, убившего 13 безоружных солдат на базе в Техасе в 2009 году, несколько раз откладывалась. Сейчас он запланирован на субботу.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "La Cour suprême américaine n'arrêtera pas l'exécution de l'agresseur de Fort Hood",
-          "summary": "L'exécution de Nidal Hasan, qui a tué 13 soldats non armés dans une base du Texas en 2009, a été retardée à plusieurs reprises. Il est maintenant prévu pour samedi.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "El Tribunal Supremo de EE.UU. no parará la ejecución de Fort Hood attacker",
-          "summary": "La ejecución de Nidal Hasan, que mató a 13 soldados desarmados en una base de Texas en 2009, se había retrasado varias veces. Está programado para el sábado.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "المحكمة العليا للولايات المتحدة لن توقف إعدام (فورت هود)",
-          "summary": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times. ومن المقرر الآن يوم السبت.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "美国最高法院不会阻止胡德堡的行刑",
-          "summary": "2009年,Nidal Hasan在德克萨斯州的一个基地杀害了13名手无寸铁的士兵,处决Nidal Hasan的事件被多次推迟。 现定于星期六举行。",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
       "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
       "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-04T20:54:46Z",
@@ -266,7 +886,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T01:24:56Z",
+      "imageCheckedAt": "2026-12-05T09:34:16Z",
       "translations": {
         "ru": {
           "title": "Куба осуждает листовки с самолета за «нарушение» воздушного пространства",
@@ -308,7 +928,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T01:24:56Z",
+      "imageCheckedAt": "2026-12-05T09:34:16Z",
       "translations": {
         "ru": {
           "title": "Анализ: полная поддержка Трампа босса Nvidia сопряжена с серьезным политическим риском",
@@ -350,7 +970,7 @@
       "flagCode": "",
       "imageCredit": "UN Geneva",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T01:24:56Z",
+      "imageCheckedAt": "2026-12-05T09:34:16Z",
       "translations": {
         "ru": {
           "title": "Совет по правам человека проведет специальное заседание по правам мусульман рохинджа в Мьянме в понедельник, 7 декабря 2026 года",
@@ -387,7 +1007,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T01:24:56Z",
+      "imageCheckedAt": "2026-12-05T09:34:16Z",
       "translations": {
         "ru": {
           "title": "Она потратила миллионы на своего бывшего мужа и его семью, а затем они жестоко убили ее.",
@@ -429,7 +1049,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T01:24:56Z",
+      "imageCheckedAt": "2026-12-05T09:34:16Z",
       "translations": {
         "ru": {
           "title": "Притязания России на Бернхэм-Макрона называют \"новым минимумом\", говорят Великобритания и Франция",
@@ -471,7 +1091,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T01:24:56Z",
+      "imageCheckedAt": "2026-12-05T09:34:16Z",
       "translations": {
         "ru": {
           "title": "Пять человек погибли в результате серьезного инцидента в российском ядерном центре, говорят чиновники",
@@ -496,6 +1116,48 @@
         "zh": {
           "title": "俄罗斯核中心有5人死亡 官员说",
           "summary": "被关闭的萨罗夫镇的一所关键研究设施已报告出现紧急情况,但当地官员表示没有引起关注.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Chris Hemsworth charged at by man at Avengers event",
+      "url": "https://www.bbc.co.uk/news/articles/ck9q8prpge2xo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T17:17:58Z",
+      "summary": "Australian police have charged a 27-year-old with causing public nuisance.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d0af/live/ddecb8d0-f004-11f1-9c9e-5f99ba2fa060.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-05T09:34:16Z",
+      "translations": {
+        "ru": {
+          "title": "Крис Хемсворт обвиняется в событии Мстителей",
+          "summary": "Австралийская полиция предъявила 27-летнему мужчине обвинение в причинении общественных неудобств.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Chris Hemsworth accusé par un homme à l'événement Avengers",
+          "summary": "La police australienne a accusé un enfant de 27 ans de causer des nuisances publiques.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Chris Hemsworth acusado por el hombre en el evento Avengers",
+          "summary": "La policía australiana ha acusado a un niño de 27 años de causar molestias públicas.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "(كريس هيمسوورث) تم اتهامه من قبل رجل في حدث (أفينجر)",
+          "summary": "وقد اتهمت الشرطة الأسترالية طفل يبلغ من العمر 27 عاما بالتسبب في إزعاج الجمهور.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "Chris Hemsworth在复仇者活动中被男人指控",
+          "summary": "澳大利亚警方指控一名27岁的孩子引起公众骚动.",
           "method": "Argos Translate (machine translation; unofficial)"
         }
       }
@@ -550,7 +1212,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T01:24:56Z",
+      "imageCheckedAt": "2026-12-05T09:34:16Z",
       "translations": {
         "ru": {
           "title": "Как разворачивались смертоносные беспорядки в регионе Папуа в Индонезии",
@@ -718,7 +1380,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T01:24:56Z",
+      "imageCheckedAt": "2026-12-05T09:34:16Z",
       "translations": {
         "ru": {
           "title": "Что мы знаем о смертельной аварии в российском ядерном центре",
@@ -743,48 +1405,6 @@
         "zh": {
           "title": "关于俄罗斯核中心的致命事故我们所知",
           "summary": "俄罗斯中部城市萨罗夫发生核研究设施事故5人死亡 当地应急官员称.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "Second US judge blocks Trump's plan to build giant arch",
-      "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T14:05:34Z",
-      "summary": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2e12/live/3a464990-b4f8-11f1-947c-4906c0564be0.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T01:24:56Z",
-      "translations": {
-        "ru": {
-          "title": "Второй судья США заблокировал план Трампа по строительству гигантской арки",
-          "summary": "Постановление судьи налагает временный запрет на строительство, добавляя еще один запрет, уже существующий у отдельного судьи.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Deuxième juge américain bloque le plan de Trump pour construire arche géante",
-          "summary": "L'ordre du juge interdit temporairement la construction, ajoutant à une autre interdiction déjà en place d'un juge distinct.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Segundo juez estadounidense bloquea el plan de Trump para construir arco gigante",
-          "summary": "La orden del juez coloca una prohibición temporal de la construcción, añadiendo a otra prohibición ya existente de un juez separado.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "القاضي الأمريكي الثاني يحجب خطة ترامب لبناء أرتش عملاقة",
-          "summary": "أمر القاضي يفرض حظراً مؤقتاً على البناء، إضافة إلى حظر آخر مطبق بالفعل من قاضي منفصل.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "第二名美国法官阻止川普建造巨型拱门的计划",
-          "summary": "法官的命令对建筑实行临时禁令,补充了另外一名法官已经实行的禁令。",
           "method": "Argos Translate (machine translation; unofficial)"
         }
       }
@@ -886,7 +1506,6 @@
       "flagCode": "",
       "imageCredit": "UN Geneva",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T01:24:56Z",
       "translations": {
         "ru": {
           "title": "Новый Постоянный представитель Японии вручил полномочия Генеральному директору Отделения Организации Объединенных Наций в Женеве",
@@ -928,7 +1547,6 @@
       "flagCode": "",
       "imageCredit": "",
       "imageType": "",
-      "imageCheckedAt": "2026-12-05T01:24:56Z",
       "translations": {
         "ru": {
           "title": "Заключительная сессия Рабочей группы по укреплению Конвенции о биологическом оружии",
@@ -955,6 +1573,47 @@
     {
       "source": "un",
       "publisher": "UN News",
+      "title": "‘We’re short of scale’: UN food agency seeks nearly $3 billion to help 80 million people produce their own food",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168936",
+      "published": "2026-12-04T12:00:00Z",
+      "summary": "Azimah Sadiq, a farmer and mother of five in Jabal Habashi, in Yemen’s Taiz, says the support her family has received means they now “produce more food, earn more and can plant again every season”.",
+      "image": "",
+      "category": "news",
+      "locationLabel": "UN News",
+      "flagCode": "",
+      "imageCredit": "",
+      "imageType": "",
+      "translations": {
+        "ru": {
+          "title": "Продовольственное агентство ООН ищет почти 3 миллиарда долларов, чтобы помочь 80 миллионам человек производить свои собственные продукты питания",
+          "summary": "Азима Садик, фермер и мать пятерых детей в йеменском Таизе, говорит, что поддержка, которую ее семья получила, означает, что они теперь «производят больше еды, зарабатывают больше и могут сажать снова каждый сезон».",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "L'agence alimentaire des Nations unies cherche près de 3 milliards de dollars pour aider 80 millions de personnes à produire leur propre nourriture",
+          "summary": "Azimah Sadiq, un fermier et mère de cinq enfants à Jabal Habashi, au Yémen, Taiz, dit que le soutien que sa famille a reçu signifie qu'ils produisent maintenant plus de nourriture, gagnent plus et peuvent replanter chaque saison.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "“Estamos cortos de escala”: la agencia de alimentos de la ONU busca casi $3 billones para ayudar a 80 millones de personas a producir sus propios alimentos",
+          "summary": "Azimah Sadiq, agricultora y madre de cinco en Jabal Habashi, en el Taiz de Yemen, dice que el apoyo que su familia ha recibido significa que ahora “producen más comida, ganan más y pueden plantar de nuevo cada temporada”.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "&quot; We &apos; short of scale &apos; : UN food agency seeks nearly $3 billion to help 80 million people produce their own food",
+          "summary": "وتقول عزيزة صادق، وهي مزارعة وأم من خمسة في جبل حباشي، في تايز اليمن، إن الدعم الذي تلقته أسرتها يعني أنها &quot; تنتج الآن المزيد من الغذاء وتكسب المزيد وتزرع مرة أخرى كل موسم &quot; .",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "“我们规模不足”:联合国粮食机构寻求近30亿美元帮助8 000万人生产自己的粮食。",
+          "summary": "Azimah Sadiq是也门塔伊兹省Jabal Habashi的五岁农民和母亲,",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "un",
+      "publisher": "UN News",
       "title": "Gaza: Suspected meningitis cases quadruple",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168934",
       "published": "2026-12-04T12:00:00Z",
@@ -965,7 +1624,6 @@
       "flagCode": "",
       "imageCredit": "",
       "imageType": "",
-      "imageCheckedAt": "2026-12-04T23:16:23Z",
       "translations": {
         "ru": {
           "title": "Газа: число подозреваемых в менингите выросло в четыре раза",
@@ -1007,7 +1665,6 @@
       "flagCode": "",
       "imageCredit": "",
       "imageType": "",
-      "imageCheckedAt": "2026-12-04T23:16:23Z",
       "translations": {
         "ru": {
           "title": "Сомали: число случаев заболевания холерой растет, поскольку наводнения Эль-Ниньо усугубляют кризис здравоохранения",
@@ -1049,7 +1706,6 @@
       "flagCode": "",
       "imageCredit": "",
       "imageType": "",
-      "imageCheckedAt": "2026-12-04T23:16:23Z",
       "translations": {
         "ru": {
           "title": "Ливийский правозащитник и еще четверо «экстраординарных личностей» получили премию Нансена",
@@ -1091,7 +1747,6 @@
       "flagCode": "",
       "imageCredit": "",
       "imageType": "",
-      "imageCheckedAt": "2026-12-04T23:16:23Z",
       "translations": {
         "ru": {
           "title": "Рожденные на фоне наводнений в Газе: ООН призывает к устранению барьеров на пути оказания помощи",
@@ -1128,7 +1783,6 @@
       "flagCode": "",
       "imageCredit": "UN Geneva",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T01:24:56Z",
       "translations": {
         "ru": {
           "title": "Комитет против пыток завершил восемьдесят пятую сессию после принятия заключительных замечаний по докладам Анголы, Белиза, Норвегии и Республики Молдова",
@@ -7541,664 +8195,12 @@
           "method": "Argos Translate (machine translation; unofficial)"
         }
       }
-    },
-    {
-      "source": "un",
-      "publisher": "UN News",
-      "title": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168896",
-      "published": "2026-11-29T12:00:00Z",
-      "summary": "UN Secretary-General António Guterres has expressed his shock and sadness following the killing of two Médecins Sans Frontières (MSF) staff members in an Israeli strike on one of the medical charity’s clinics in Gaza City on Friday.",
-      "image": "",
-      "category": "news",
-      "locationLabel": "UN News",
-      "flagCode": "",
-      "imageCredit": "",
-      "imageType": "",
-      "translations": {
-        "ru": {
-          "title": "Глава ООН «возмущен» убийством двух сотрудников MSF в больнице Газы",
-          "summary": "Генеральный секретарь ООН Антониу Гутерриш выразил свой шок и печаль после убийства двух сотрудников организации «Врачи без границ» (MSF) в результате израильской забастовки в одной из клиник медицинской благотворительной организации в городе Газа в пятницу.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Le chef des secours de l'ONU a \"exterminé\" en tuant deux travailleurs de MSF dans une clinique de Gaza",
-          "summary": "Le Secrétaire général de l'ONU, António Guterres, a exprimé son choc et sa tristesse à la suite de l'assassinat de deux membres du personnel de Médecins Sans Frontières (MSF) lors d'une grève israélienne sur l'une des cliniques de charité à Gaza vendredi.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Jefe de socorro de la ONU “extravado” matando a dos trabajadores del MSF en huelga clínica de Gaza",
-          "summary": "El Secretario General de la ONU António Guterres ha expresado su conmoción y tristeza tras el asesinato de dos funcionarios de Médecins Sans Frontières (MSF) en una huelga israelí en una de las clínicas de caridad médica de la ciudad de Gaza el viernes.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "联合国救济主任在加沙诊所罢工时杀害了两名无国界医生组织的工作人员,“愤怒地”",
-          "summary": "联合国秘书长安东尼奥·古特雷斯对两名无国界医生组织(MSF)工作人员星期五在加沙市的一家医疗诊所被以色列袭击而遇难表示震惊和悲痛。",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "un",
-      "publisher": "UN News",
-      "title": "From Baltimore to Tajikistan: How a young innovator is taking on the global water crisis",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168892",
-      "published": "2026-11-29T12:00:00Z",
-      "summary": "In 2020, while volunteering at food and water distribution drives in the historic US city of Baltimore, Noemi Florea witnessed a crisis largely overlooked in one of the world’s wealthiest countries: entire communities lacked access to clean water.",
-      "image": "",
-      "category": "news",
-      "locationLabel": "UN News",
-      "flagCode": "",
-      "imageCredit": "",
-      "imageType": "",
-      "translations": {
-        "ru": {
-          "title": "От Балтимора до Таджикистана: как молодой инноватор борется с глобальным водным кризисом",
-          "summary": "В 2020 году, во время волонтерской деятельности на предприятиях по распределению продовольствия и воды в историческом городе США Балтиморе, Ноэми Флореа стала свидетелем кризиса, который в значительной степени упускается из виду в одной из самых богатых стран мира: целые общины не имеют доступа к чистой воде.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "De Baltimore au Tadjikistan : comment un jeune innovateur s'attaque à la crise mondiale de l'eau",
-          "summary": "En 2020, alors qu'il faisait du bénévolat dans les campagnes de distribution de nourriture et d'eau dans la ville historique américaine de Baltimore, Noemi Florea a été témoin d'une crise largement négligée dans l'un des pays les plus riches du monde : des communautés entières n'avaient pas accès à l'eau potable.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "De Baltimore a Tayikistán: Cómo un joven innovador está tomando la crisis mundial del agua",
-          "summary": "En 2020, mientras que el voluntariado en las unidades de distribución de alimentos y agua en la histórica ciudad estadounidense de Baltimore, Noemi Florea fue testigo de una crisis en gran parte pasada por alto en uno de los países más ricos del mundo: comunidades enteras carecían de acceso al agua limpia.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "从巴尔的摩到塔吉克斯坦:年轻创新者如何应对全球水危机",
-          "summary": "2020年,诺埃米·弗洛雷亚在美国历史悠久的巴尔的摩市开展粮食和水分配志愿工作,但目睹了一场危机,这场危机在世界最富裕国家之一在很大程度上被忽视:整个社区缺乏清洁用水。",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "The Beach Boys co-founder Mike Love dies aged 85",
-      "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-29T10:50:34Z",
-      "summary": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/713f/live/1ffb15b0-ebdb-11f1-99a1-253766e7ad8b.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T02:54:38Z",
-      "translations": {
-        "ru": {
-          "title": "Сооснователь The Beach Boys Майк Лав умер в возрасте 85 лет",
-          "summary": "Он был известен хитами американской группы, включая California Girls, Good Vibrations и I Get Around.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Mike Love, co-fondateur des Beach Boys, meurt à 85 ans",
-          "summary": "Il était connu pour les succès du groupe américain, y compris California Girls, Good Vibrations et I Get Around.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "El cofundador de Beach Boys Mike Love muere de 85 años",
-          "summary": "Fue conocido por los éxitos de la banda americana, incluyendo California Girls, Good Vibrations y yo Get Around.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "(الأولاد المعلمون (مايك لوف) يموت بعمر 85",
-          "summary": "لقد كان معروفاً بضربات الفرقة الأمريكية بما في ذلك فتيات كاليفورنيا و الفحوصات الجيدة",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "海滩男孩联合创始人 Mike Love去世85岁",
-          "summary": "他以美国乐队的入球出名,包括\"加州女孩\"(California Girls),\"好振动\"(Good Vibrations)和\"I Get Around\"等.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "Why Spain's election is so important",
-      "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-29T08:41:47Z",
-      "summary": "Millions of Spaniards have voted in an election that could see the far-right return to power.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/502e/live/8af2aa00-ebd0-11f1-99b6-a35a62fa4264.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "translations": {
-        "ru": {
-          "title": "Почему выборы в Испании так важны",
-          "summary": "Миллионы испанцев идут на выборы, на которых ультраправые могут вернуться к власти.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Pourquoi l'élection de l'Espagne est si importante",
-          "summary": "Des millions d'Espagnols se dirigent vers les bureaux de vote lors d'élections qui pourraient voir l'extrême droite revenir au pouvoir.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Por qué la elección de España es tan importante",
-          "summary": "Millones de españoles se dirigen a las urnas en una elección que podría ver el regreso de extrema derecha al poder.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "لماذا انتخاب اسبانيا مهم جدا",
-          "summary": "الملايين من الاسبانيين يتجهون الى الاقتراعات في الانتخابات التي يمكن ان ترى عودة اليمين الى السلطة",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "为什么西班牙的选举如此重要?",
-          "summary": "数百万西班牙人正在参加选举,选举可以看到极右派重新掌权。",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "Spaniards vote in general election with PM Sanchez in tight race",
-      "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-29T08:04:28Z",
-      "summary": "The prime minister called a snap election after MPs rejected planned changes to the country's housing laws.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/23db/live/6b57bb80-ebd1-11f1-b921-a7cc20e8a9fa.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T13:50:30Z",
-      "translations": {
-        "ru": {
-          "title": "Испанцы голосуют на всеобщих выборах с премьер-министром Санчесом в жесткой гонке",
-          "summary": "Премьер-министр назначил досрочные выборы после того, как депутаты отклонили запланированные изменения в жилищном законодательстве страны.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Les Espagnols votent aux élections générales avec le PM Sanchez en course serrée",
-          "summary": "Le premier ministre a déclenché une élection rapide après que les députés ont rejeté les modifications prévues aux lois du pays sur le logement.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Los españoles votan en las elecciones generales con PM Sánchez en carrera",
-          "summary": "El primer ministro llamó a una elección rápida después de que los parlamentarios rechazaran los cambios previstos en las leyes de vivienda del país.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "صوت الإسبان في الانتخابات العامة مع الرئيس سانشيز في سباق ضيق",
-          "summary": "رئيس الوزراء دعا إلى إجراء انتخابات سريعة بعد رفض أعضاء البرلمان التغييرات المخططة لقوانين الإسكان في البلاد.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "西班牙人在大选中投票 与PM桑切斯在紧张的比赛",
-          "summary": "总理在议员们拒绝计划修改国家住房法后,",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "Bondi Beach shooting hero awarded top bravery honour in Australia",
-      "url": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-29T05:44:25Z",
-      "summary": "Ahmed al Ahmed tackled and disarmed one of the gunmen during the Bondi Beach shooting in Sydney last December.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5618/live/b2de4a80-ebb0-11f1-a700-d9eb05ffaec2.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T02:54:38Z",
-      "translations": {
-        "ru": {
-          "title": "Герой стрельбы на пляже Бонди удостоен высшей награды за храбрость в Австралии",
-          "summary": "Ахмед аль-Ахмед разоружил одного из боевиков во время стрельбы на пляже Бонди в Сиднее в декабре прошлого года.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Le héros de tir Bondi Beach a reçu un prix de bravoure en Australie",
-          "summary": "Ahmed al Ahmed a attaqué et désarmé un des hommes armés lors de la fusillade de Bondi Beach à Sydney en décembre dernier.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Bondi Beach tiro héroe galardonado honor de la valentía en Australia",
-          "summary": "Ahmed al Ahmed abordó y desarmó a uno de los pistoleros durante el tiroteo de Bondi Beach en Sydney el pasado diciembre.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "منح بطل إطلاق النار على شاطئ بوندي أعلى شرف شجاع في أستراليا",
-          "summary": "قام (أحمد أحمد) بمواجهة أحد المسلحين ونزع سلاحه أثناء إطلاق النار على شاطئ بوندي في سيدني في ديسمبر الماضي",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "邦迪海滩枪击英雄 授予澳大利亚最高勇气荣誉",
-          "summary": "在去年12月悉尼邦迪海滩枪击事件中,艾哈迈德·艾哈迈德对付并解除了一名枪手的武装。",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
-      "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-29T04:12:53Z",
-      "summary": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/db77/live/eabc95a0-eb98-11f1-bdd0-e527ae0222ff.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-29T04:48:15Z",
-      "translations": {
-        "ru": {
-          "title": "Израильские лидеры ведут критические переговоры, чтобы выйти из тупика на выборах",
-          "summary": "Премьер-министр Биньямин Нетаньяху встретится с Гади Айзенкотом, у которого есть неделя, чтобы сформировать администрацию.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Les dirigeants israéliens rivaux à tenir des pourparlers critiques pour sortir de l'impasse électorale",
-          "summary": "Le Premier ministre gardien Benjamin Netanyahu rencontrera Gadi Eisenkot, qui a une semaine pour former une administration.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Los líderes israelíes rivales para mantener conversaciones críticas para romper el estancamiento electoral",
-          "summary": "El primer ministro de carrera Benjamin Netanyahu se reunirá con Gadi Eisenkot, quien tiene una semana para formar una administración.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "منافسو القيادة الإسرائيلية لإجراء محادثات حاسمة لكسر جمود الانتخابات",
-          "summary": "سيلتقي رئيس الوزراء، بنجامين نيتانياهو، غادي ايزنكو، الذي لديه أسبوع لتشكيل إدارة.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "以色列领导人对手举行关键会谈以打破选举僵局",
-          "summary": "看守人总理本雅明·内塔尼亚胡将会见加迪·艾森科特,他有一周时间组建一个行政机构.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "Google halts 'illegal construction' of Belgian AI data centre",
-      "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-29T02:28:05Z",
-      "summary": "The legal row comes as global backlash against data centres grows over environmental concerns.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9724/live/16d95450-eb87-11f1-931d-d5519b9b6f5c.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T02:54:38Z",
-      "translations": {
-        "ru": {
-          "title": "Google приостановила «незаконное строительство» бельгийского центра обработки данных",
-          "summary": "Юридический скандал возникает, когда глобальная реакция на центры обработки данных растет из-за экологических проблем.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Google arrête 'la construction illégale' du centre de données IA belge",
-          "summary": "La ligne juridique vient à mesure que la réaction mondiale contre les centres de données augmente par rapport aux préoccupations environnementales.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Google detiene 'construcción ilegal' del centro de datos belga AI",
-          "summary": "La fila legal viene como reacción global contra los centros de datos crece sobre las preocupaciones ambientales.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "Google halt 'illegal construction' of Belgian AI data centre",
-          "summary": "The legal row comes as global backlash against data centres grows over environmental concerns.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "Google 停止“非法建造”比利时AI数据中心",
-          "summary": "随着全球对数据中心的反弹在环境问题上增加,法律排行随之而来。",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
-      "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-29T02:17:31Z",
-      "summary": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0581/live/5cbbafc0-eb93-11f1-a094-5fdc692f3e33.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T02:54:38Z",
-      "translations": {
-        "ru": {
-          "title": "Оппозиция Тайваня отбивается от пекинского критика, чтобы удержать мэрию Тайбэя",
-          "summary": "Но правящая партия DPP, которую Пекин считает сепаратистами, победила в других областях, которые считаются опорными пунктами для оппозиции.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "L'opposition taïwanaise s'oppose au critique de Pékin pour maintenir la mayoralité de Taipei",
-          "summary": "Mais le DPP au pouvoir, parti que Pékin considère comme séparatiste, a gagné dans d'autres domaines considérés comme des bastions pour l'opposition.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "La oposición de Taiwán rechaza a la crítica de Beijing para mantener al alcalde Taipei",
-          "summary": "Pero el gobernante DPP, partido que Beijing considera separatistas, ganó en otras áreas consideradas fortalezas para la oposición.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "معارضة (تايوان) ضد ناقدي (بكين) لحمل عمدة (تايبي)",
-          "summary": "غير أن حزب الشعب الديمقراطي الحاكم، وهو حزب يعتبره بيجين من الانفصاليين، فاز في مجالات أخرى يعتبر من العواقل القوية للمعارضة.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "台湾的反对派抵挡了北京批评家的统治",
-          "summary": "但执政的民进党——北京视其为分裂主义分子的政党——在其他地区获胜,被认为是反对派的据点.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
-      "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-29T02:00:28Z",
-      "summary": "Windows at Los Angeles International Airport (LAX) were shattered, while some stores and residents have reported damage.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d3c6/live/64c3e6a0-ebee-11f1-a13d-afbe46c7013a.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T02:54:38Z",
-      "translations": {
-        "ru": {
-          "title": "Лос-Анджелес пострадал от землетрясения магнитудой 5,0 и множественных подземных толчков",
-          "summary": "Окна в международном аэропорту Лос-Анджелеса (LAX) были разбиты, в то время как некоторые магазины и жители сообщили о повреждении.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Los Angeles frappé par un tremblement de terre de magnitude 5.0 et plusieurs répliques",
-          "summary": "Les fenêtres de l'aéroport international de Los Angeles (LAX) ont été brisées, tandis que certains magasins et résidents ont signalé des dommages.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Los Ángeles golpeó por el terremoto de magnitud 5.0 y múltiples aftershocks",
-          "summary": "Windows en el Aeropuerto Internacional de Los Ángeles (LAX) fueron destrozados, mientras que algunas tiendas y residentes han reportado daños.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "لوس انجلوس تضرب بحجم 5.0 زلزال ومضاعف",
-          "summary": "ونوافذ في مطار لوس أنجليس الدولي تحطمت، في حين أبلغ بعض المخازن والمقيمين عن أضرار.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "5.0级地震和多起余震",
-          "summary": "洛杉矶国际机场(LAX)的Windows被打碎了,而一些商店和居民则报告受损.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "Can Kenya's rising political star turn popularity into a presidential bid?",
-      "url": "https://www.bbc.co.uk/news/articles/cj20v5wg3ezno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-29T00:58:01Z",
-      "summary": "The 44-year-old politician has gained a youthful following for his fierce criticism of President William Ruto.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b1fa/live/175f2800-cd3c-11f1-935f-b9c228680c6f.png",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T02:54:38Z",
-      "translations": {
-        "ru": {
-          "title": "Может ли растущая политическая звезда Кении превратить популярность в президентскую заявку?",
-          "summary": "44-летний политик получил молодое признание за свою яростную критику президента Уильяма Руто.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "L'étoile politique montante du Kenya peut-elle transformer la popularité en candidature présidentielle ?",
-          "summary": "Le politicien de 44 ans a gagné une jeunesse suite à sa critique féroce du président William Ruto.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "¿Puede la creciente estrella política de Kenia convertir popularidad en una puja presidencial?",
-          "summary": "El político de 44 años ha ganado un seguimiento juvenil por su feroz crítica al presidente William Ruto.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "هل يمكن لنجمة كينيا السياسية المتزايدة أن تحول شعبيتها إلى عرض رئاسي؟",
-          "summary": "لقد اكتسب السياسي البالغ من العمر 44 عاماً شاباً بعد انتقاده الخبيث للرئيس ويليام روتو.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "肯亚崛起的政治明星能否将受人欢迎变成总统竞选?",
-          "summary": "44岁的政治家因为对总统威廉·鲁托的激烈批评而获得青春追随.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "Watch: Flight aborts landing at LAX due to earthquake",
-      "url": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-29T00:15:37Z",
-      "summary": "Video captures the moment a magnitude 5.0 earthquake forced a Delta Air Lines flight to abort its landing.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6b80/live/6ecbe860-eb89-11f1-a059-171d3f7979fd.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "translations": {
-        "ru": {
-          "title": "Полет прервал посадку в Лос-Анджелесе из-за землетрясения",
-          "summary": "Видео показывает момент, когда землетрясение магнитудой 5,0 заставило самолет авиакомпании Delta Air Lines прервать посадку.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Attention : Avortement des vols à LAX en raison du tremblement de terre",
-          "summary": "La vidéo capture le moment où un tremblement de terre de magnitude 5.0 a forcé un vol de Delta Air Lines à avorter de son atterrissage.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Reloj: Vuelo aborta aterrizando en LAX debido al terremoto",
-          "summary": "El video captura el momento en que un terremoto de magnitud 5.0 obligó a un vuelo de Delta Air Lines a abortar su aterrizaje.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "Watch: Flight aborts landing at LAX due toزل",
-          "summary": "يلتقط الفيديو اللحظة التي أجبر فيها زلزال بحجم 5.0 طائرة من طراز دلتا للخطوط الجوية على إجهاض هبوطها.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "观察:由于地震,航班中止在洛杉矶机场降落",
-          "summary": "视频记录了5.0级地震迫使德尔塔航空公司航班中止降落的瞬间.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "Reform or tearing up a promise? The row over the Irish 'triple lock' explained",
-      "url": "https://www.bbc.co.uk/news/articles/cw8dvel21em8o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-29T00:01:11Z",
-      "summary": "Plans to change the triple lock have become some of the most controversial government proposals in recent times.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/75d5/live/5747d2b0-ea64-11f1-ad88-915444d789fa.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T02:54:38Z",
-      "translations": {
-        "ru": {
-          "title": "Реформировать или нарушить обещание? Спор вокруг ирландского \"тройного замка\" объяснили",
-          "summary": "Планы по изменению тройного замка стали одними из самых спорных предложений правительства в последнее время.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Réformer ou déchirer une promesse ? La rangée au-dessus de l'\"écluse triple\" irlandaise a expliqué",
-          "summary": "Les plans visant à changer le triple verrou sont devenus quelques-unes des propositions gouvernementales les plus controversées ces derniers temps.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "¿Reformar o romper una promesa? La fila sobre el 'triple lock' irlandés explicó",
-          "summary": "Los planes para cambiar el triple bloqueo se han convertido en algunas de las propuestas gubernamentales más controvertidas en los últimos tiempos.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "إصلاح أو تمزق الوعد؟ الصف على القفل الإيرلندي شرح",
-          "summary": "وقد أصبحت خطط تغيير القفل الثلاثي من أكثر المقترحات الحكومية إثارة للجدل في الآونة الأخيرة.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "改革还是撕毁承诺? 爱尔兰\"三锁\"的一行解释",
-          "summary": "改变\"三锁\"的计划成为了近代以来最有争议的政府提案.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
-      "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-28T23:14:55Z",
-      "summary": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6e29/live/615389e0-ea3f-11f1-9fc4-ef897a334b75.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T02:54:38Z",
-      "translations": {
-        "ru": {
-          "title": "Они просто продолжали убивать: Суд по делу об убийстве экс-президента возобновит воспоминания о войне с наркотиками",
-          "summary": "Он предлагает тысячам жертв антинаркотической кампании Родриго Дутерте ответственность, отрицаемую с начала убийств.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Ils ont continué à tuer. Le procès pour meurtre de l'ex-président pour rouvrir les souvenirs de la guerre violente contre la drogue",
-          "summary": "Il offre aux milliers de victimes de la campagne antidrogue de Rodrigo Duterte la responsabilité refusée depuis le début des meurtres.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "'Seguiron matando': El juicio de asesinato del ex presidente para reabrir recuerdos de la guerra violenta contra las drogas",
-          "summary": "Ofrece a miles de víctimas de la campaña antidrogas de Rodrigo Duterte la responsabilidad negada desde que comenzaron los asesinatos.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "لقد استمروا بالقتل محاكمة قتل الرئيس السابق لإعادة فتح ذكريات حرب المخدرات العنيفة",
-          "summary": "إنها تقدم الآلاف من ضحايا حملة (رودريغو دوترتي) المضادة للدراجات والمحاسبة التي رفضت منذ بدء عمليات القتل",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "\"他们继续杀人\": 前总统谋杀案重开暴力毒品战争的记忆",
-          "summary": "它为成千上万的罗德里戈·杜特尔特禁毒运动的受害者提供了自杀戮开始以来否认的责任。",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "Costa Rica bars UN Special Rapporteur from entering country for award",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-28T20:57:51Z",
-      "summary": "Francesca Albanese, an outspoken critic of Israel's conduct in Gaza, was set to receive an honorary university doctorate, but was stopped at the airport.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/79ab/live/08daa260-eb3b-11f1-b514-bbaea63b50f5.png",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T02:54:38Z",
-      "translations": {
-        "ru": {
-          "title": "Коста-Рика запретила Специальному докладчику ООН въезжать в страну для получения награды",
-          "summary": "Франческа Альбанезе, откровенный критик поведения Израиля в Газе, должна была получить почетную докторскую степень в университете, но была остановлена в аэропорту.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Le Costa Rica empêche le Rapporteur spécial de l'ONU d'entrer dans le pays pour être récompensé",
-          "summary": "Francesca Albanese, critique ouvertement de la conduite d'Israël à Gaza, devait recevoir un doctorat universitaire honorifique, mais a été arrêtée à l'aéroport.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Costa Rica bars Relator Especial de la ONU de entrar en país para premio",
-          "summary": "Francesca Albanese, un crítico franco de la conducta de Israel en Gaza, fue establecida para recibir un doctorado universitario honorario, pero fue detenido en el aeropuerto.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "哥斯达黎加禁止联合国特别报告员进入该国获奖",
-          "summary": "Francesca Albanese是一名直言不讳地批评以色列在加沙的行为的人,他被安排获得荣誉大学博士学位,但在机场被拦截。",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
-      "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-28T19:54:16Z",
-      "summary": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9d67/live/78face10-eb5b-11f1-9cf7-135cfa88f02c.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T02:54:38Z",
-      "translations": {
-        "ru": {
-          "title": "Парад в честь Дня благодарения Мэйси возвращается на 100-й год после исторической отсрочки",
-          "summary": "После задержки из-за погоды парад прошел через Нью-Йорк с гигантскими воздушными шарами, марширующими группами и знаменитостями.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Macy's Thanksgiving Day Parade revient pour 100e année après un report historique",
-          "summary": "Après avoir été retardé en raison de la météo, le défilé a traversé New York avec des ballons géants, des groupes de marche et des interprètes de célébrités.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "El desfile del Día de Acción de Gracias de Macy regresa por 100 años después del aplazamiento histórico",
-          "summary": "Después de ser retrasado debido al tiempo, el desfile hizo su camino a través de Nueva York con globos gigantes, bandas de marcha y artistas de celebridades.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "يوم عيد الشكر لـ(مايسي) يعود لـ 100 عام بعد التأجيل التاريخي",
-          "summary": "بعد أن تأخرنا بسبب الطقس، قطعت الموكب طريقها إلى مدينة نيويورك مع بالونات العملاقة، وفرق مسيرة، وأداء المشاهير.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "梅西的感恩节游行 在历史性的推迟之后 返回了第100年",
-          "summary": "游行队伍在因天气而推迟后,与巨型气球,游行乐队和名人表演者一起穿过纽约市.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
     }
   ],
   "status": "partial",
-  "media_count": 162,
+  "media_count": 163,
   "sources": [
+    "un",
     "bbc",
     "ungeneva",
     "geneva_meetings",
