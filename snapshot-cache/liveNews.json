@@ -1,44 +1,170 @@
 {
-  "updated_at": "2026-12-05T09:34:16Z",
+  "updated_at": "2026-12-05T18:23:53Z",
   "items": [
     {
       "source": "bbc",
       "publisher": "BBC News",
-      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-      "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T08:54:40Z",
-      "summary": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4297/live/e9293c20-f011-11f1-b798-c3540079c0bd.png",
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T18:08:07Z",
+      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
       "category": "news",
       "locationLabel": "BBC News",
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T09:34:16Z",
+      "imageCheckedAt": "2026-12-05T18:23:53Z",
       "translations": {
         "ru": {
-          "title": "«Невозможно подготовиться»: Американцы, которые стали свидетелями расстрелов",
-          "summary": "Смерть нападавшего на Форт-Худ, запланированная на субботу, станет первой казнью с 1945 года.",
+          "title": "Пять убитых и иностранные заложники захвачены в результате нападения боевиков на мину в Пакистане",
+          "summary": "Австралийцы и южноафриканцы являются заложниками проекта по добыче полезных ископаемых в Белуджистане.",
           "method": "Argos Translate (machine translation; unofficial)"
         },
         "fr": {
-          "title": "Il n'y a aucun moyen de se préparer. Les Américains qui ont été témoins d'exécutions d'équipes d'exécution",
-          "summary": "La mort de l'attaquant du Fort Hood par le peloton d'exécution, prévue pour samedi, sera la première exécution militaire depuis 1945.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "No hay forma de prepararse. Los americanos que han sido testigos de las ejecuciones del equipo de fusilamiento",
-          "summary": "La muerte del atacante de Fort Hood, programada para el sábado, será la primera ejecución del equipo militar de fusilamiento desde 1945.",
+          "title": "Cinq otages tués et étrangers saisis dans une attaque militante contre la mine pakistanaise",
+          "summary": "Les Australiens et les Sud-Africains seraient parmi les otages du projet minier Reko Diq au Baloutchistan.",
           "method": "Argos Translate (machine translation; unofficial)"
         },
         "ar": {
-          "title": "لا توجد طريقة للتحضير الأمريكان الذين شهدوا عمليات إعدام",
-          "summary": "موت مهاجم (فورت هود) من قبل فرقة إطلاق النار، المقرر ليوم السبت، سيكون أول إعدام لفرقة إطلاق النار العسكرية منذ عام 1945.",
+          "title": "خمسة قتلى ورهائن أجانب قبض عليهم في هجوم متشدد على منجم باكستان",
+          "summary": "وتفيد التقارير أن الأستراليين وجنوب أفريقيا من بين الرهائن في مشروع ريكو ديق للتعدين في بالوشستان.",
           "method": "Argos Translate (machine translation; unofficial)"
         },
         "zh": {
-          "title": "\"没有办法准备\": 目睹行刑队处决的美国人",
-          "summary": "胡德堡袭击者被行刑队杀死,定于星期六,这将是1945年以来第一次执行军事行刑队.",
+          "title": "在对巴基斯坦地雷的军事攻击中,5人死亡,外国人质被抓获",
+          "summary": "据报道,在俾路支省雷科迪克采矿项目中,澳大利亚人和南非人都是人质。",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Tres extranjeros entre ocho muertos en ataque militante contra la mina de Pakistán",
+          "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Trump renames California forest after film star John Wayne",
+      "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T16:59:38Z",
+      "summary": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/90f7/live/7c867550-f0cb-11f1-9105-71ad8febac3b.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-05T18:23:53Z",
+      "translations": {
+        "ru": {
+          "title": "Трамп переименовал Калифорнийский лес в честь кинозвезды Джона Уэйна",
+          "summary": "Переименование Трампа в Национальный лес Сан-Бернардино произошло после того, как имя актера было удалено из соседнего аэропорта.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Trump renomme la forêt californienne après la star du film John Wayne",
+          "summary": "Le renommage de Trump à la forêt nationale de San Bernardino vient après que le nom de l'acteur ait été retiré d'un aéroport voisin.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Trump renombra bosque de California después de la estrella de cine John Wayne",
+          "summary": "El renombramiento de Trump del Bosque Nacional de San Bernardino viene después de que el nombre del actor fuera despojado de un aeropuerto cercano.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "ترامب يُعيد تسمية غابة كاليفورنيا بعد النجمة السينمائية جون واين",
+          "summary": "إعادة تسمية (ترامب) لغابة (سان برناردينو) تأتي بعد أن تم تجريد اسم الممثل من مطار قريب",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "特朗普以电影明星约翰·韦恩(英语:John Wayne (film))为后名将加利福尼亚森林改名.",
+          "summary": "特朗普将\"圣贝纳迪诺国家森林\"更名是在演员的名字从附近的机场被剥去后出现的.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
+      "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T15:55:50Z",
+      "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/43e5/live/348874d0-f01a-11f1-9198-bb1a645c2481.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-05T18:23:53Z",
+      "translations": {
+        "ru": {
+          "title": "Куба осуждает листовки с самолета за «нарушение» воздушного пространства",
+          "summary": "Президент Гаваны Мигель Диас Канель заявил, что инцидент в столице Кубы Гаване был «явной контрреволюционной провокацией».",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Cuba condamne la publication de tracts pour «violation» de son espace aérien",
+          "summary": "Le Président Miguel Diaz Canel a déclaré que l'incident de La Havane, capitale de Cuba, était « une provocation clairement contre-révolutionnaire ».",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Cuba condena el lanzamiento de folletos para la 'violación' de su espacio aéreo",
+          "summary": "El presidente Miguel Díaz Canel dijo que el incidente en la capital cubana La Habana fue \"una clara provocación contrarrevolucionaria\".",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "كوبا تدين الطائرات التي تسقط مناشير لإبطال أجواءها",
+          "summary": "الرئيس ميغيل دياز كانيل قال أن الحادثة في عاصمة كوبا هافانا كانت استفزاز مضاد للثورة",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "古巴谴责飞机投放传单“侵犯”其领空",
+          "summary": "米格尔·迪亚斯·卡内尔总统说,古巴首都哈瓦那的事件是\"明显的反革命挑衅\".",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
+      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T15:11:37Z",
+      "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/08b9/live/5f07ea80-f045-11f1-bd18-4187ecd1a42d.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-05T18:23:53Z",
+      "translations": {
+        "ru": {
+          "title": "Верховный суд США не остановит казнь нападавшего на Форт-Худ",
+          "summary": "Казнь Нидаля Хасана, убившего 13 безоружных солдат на базе в Техасе в 2009 году, несколько раз откладывалась. Сейчас он запланирован на субботу.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "La Cour suprême américaine n'arrêtera pas l'exécution de l'agresseur de Fort Hood",
+          "summary": "L'exécution de Nidal Hasan, qui a tué 13 soldats non armés dans une base du Texas en 2009, a été retardée à plusieurs reprises. Il est maintenant prévu pour samedi.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "El Tribunal Supremo de EE.UU. no parará la ejecución de Fort Hood attacker",
+          "summary": "La ejecución de Nidal Hasan, que mató a 13 soldados desarmados en una base de Texas en 2009, se había retrasado varias veces. Está programado para el sábado.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "المحكمة العليا للولايات المتحدة لن توقف إعدام (فورت هود)",
+          "summary": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times. ومن المقرر الآن يوم السبت.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "美国最高法院不会阻止胡德堡的行刑",
+          "summary": "2009年,Nidal Hasan在德克萨斯州的一个基地杀害了13名手无寸铁的士兵,处决Nidal Hasan的事件被多次推迟。 现定于星期六举行。",
           "method": "Argos Translate (machine translation; unofficial)"
         }
       }
@@ -48,7 +174,7 @@
       "publisher": "BBC News",
       "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
       "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T08:40:39Z",
+      "published": "2026-12-05T12:28:39Z",
       "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
       "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
       "category": "news",
@@ -56,7 +182,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T09:34:16Z",
+      "imageCheckedAt": "2026-12-05T18:23:53Z",
       "translations": {
         "ru": {
           "title": "Пилот спасен после падения американского истребителя в Ормузском проливе",
@@ -83,46 +209,9 @@
     {
       "source": "bbc",
       "publisher": "BBC News",
-      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T08:10:36Z",
-      "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T09:34:16Z",
-      "translations": {
-        "ru": {
-          "title": "Пять убитых и иностранные заложники захвачены в результате нападения боевиков на мину в Пакистане",
-          "summary": "Австралийцы и южноафриканцы являются заложниками проекта по добыче полезных ископаемых в Белуджистане.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Cinq otages tués et étrangers saisis dans une attaque militante contre la mine pakistanaise",
-          "summary": "Les Australiens et les Sud-Africains seraient parmi les otages du projet minier Reko Diq au Baloutchistan.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "خمسة قتلى ورهائن أجانب قبض عليهم في هجوم متشدد على منجم باكستان",
-          "summary": "وتفيد التقارير أن الأستراليين وجنوب أفريقيا من بين الرهائن في مشروع ريكو ديق للتعدين في بالوشستان.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "在对巴基斯坦地雷的军事攻击中,5人死亡,外国人质被抓获",
-          "summary": "据报道,在俾路支省雷科迪克采矿项目中,澳大利亚人和南非人都是人质。",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
       "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
       "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T06:57:02Z",
+      "published": "2026-12-05T10:59:40Z",
       "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
       "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg",
       "category": "news",
@@ -130,7 +219,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T09:34:16Z",
+      "imageCheckedAt": "2026-12-05T18:23:53Z",
       "translations": {
         "ru": {
           "title": "Держите ИИ под контролем человека или рискуйте исчезнуть, предупреждает инвестор Anthropic",
@@ -162,6 +251,90 @@
     {
       "source": "bbc",
       "publisher": "BBC News",
+      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T10:04:08Z",
+      "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/220a/live/92bcbd50-f087-11f1-ba96-a9afcfe9c466.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-05T18:23:53Z",
+      "translations": {
+        "ru": {
+          "title": "От Сигналгейта до пресс-секретаря Белого дома: кто новый пресс-секретарь Трампа Майк Вальц?",
+          "summary": "Вальс должен занять место в январе, после того, как роль была оставлена вакантной после пятидневного пребывания Кэти Захарии в октябре.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "De Signalgate à la secrétaire de presse de la Maison Blanche : Qui est le nouveau porte-parole de Trump, Mike Waltz ?",
+          "summary": "Waltz va prendre le relais en janvier, après que le rôle a été laissé vacant après le mandat de cinq jours de Katie Zacharia en octobre.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "De 'Signalgate' a la secretaria de prensa de la Casa Blanca: ¿Quién es el nuevo portavoz de Trump Mike Waltz?",
+          "summary": "Waltz va a asumir el control en enero, después de que el papel fuera dejado vacante después de la tenencia de cinco días de Katie Zacharia en octubre.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "من \"سيغلاغيت\" إلى سكرتيرة الصحافة في البيت الأبيض من هو المتحدث الجديد لـ(ترامب مايك والتز)؟",
+          "summary": "(والتز) سيتولي زمام الأمور في يناير، بعد أن ترك الدور شاغراً في أعقاب فترة ولاية (كاتي زاكاريا) التي تستغرق خمسة أيام في أكتوبر.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "从\"Signalgate\"到白宫新闻秘书:特朗普的新发言人迈克·瓦尔茨是谁?.",
+          "summary": "在凯蒂·扎卡里娅于10月出任五天后,该角色被留任后,瓦尔茨定于一月份接任.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+      "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T08:54:40Z",
+      "summary": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4297/live/e9293c20-f011-11f1-b798-c3540079c0bd.png",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-05T18:23:53Z",
+      "translations": {
+        "ru": {
+          "title": "«Невозможно подготовиться»: Американцы, которые стали свидетелями расстрелов",
+          "summary": "Смерть нападавшего на Форт-Худ, запланированная на субботу, станет первой казнью с 1945 года.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Il n'y a aucun moyen de se préparer. Les Américains qui ont été témoins d'exécutions d'équipes d'exécution",
+          "summary": "La mort de l'attaquant du Fort Hood par le peloton d'exécution, prévue pour samedi, sera la première exécution militaire depuis 1945.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "No hay forma de prepararse. Los americanos que han sido testigos de las ejecuciones del equipo de fusilamiento",
+          "summary": "La muerte del atacante de Fort Hood, programada para el sábado, será la primera ejecución del equipo militar de fusilamiento desde 1945.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "لا توجد طريقة للتحضير الأمريكان الذين شهدوا عمليات إعدام",
+          "summary": "موت مهاجم (فورت هود) من قبل فرقة إطلاق النار، المقرر ليوم السبت، سيكون أول إعدام لفرقة إطلاق النار العسكرية منذ عام 1945.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "\"没有办法准备\": 目睹行刑队处决的美国人",
+          "summary": "胡德堡袭击者被行刑队杀死,定于星期六,这将是1945年以来第一次执行军事行刑队.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
       "title": "Meet the face behind a viral AI chatbot",
       "url": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-05T06:56:25Z",
@@ -172,7 +345,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T09:34:16Z",
+      "imageCheckedAt": "2026-12-05T18:23:53Z",
       "translations": {
         "ru": {
           "title": "Встречайте лицо за вирусным чат-ботом AI",
@@ -214,7 +387,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T09:34:16Z",
+      "imageCheckedAt": "2026-12-05T18:23:53Z",
       "translations": {
         "ru": {
           "title": "Пожар в туннеле в Китае унес жизни 26 человек, сообщают государственные СМИ",
@@ -256,7 +429,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T09:34:16Z",
+      "imageCheckedAt": "2026-12-05T18:23:53Z",
       "translations": {
         "ru": {
           "title": "Новые вопросы, поднятые Би-би-си расследованием смерти пары от отравления лимончелло",
@@ -340,7 +513,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T09:34:16Z",
+      "imageCheckedAt": "2026-12-05T18:23:53Z",
       "translations": {
         "ru": {
           "title": "Бывший советник Трампа Джон Болтон попал в тюрьму за неправильное обращение с секретными материалами",
@@ -382,7 +555,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T09:34:16Z",
+      "imageCheckedAt": "2026-12-05T18:23:53Z",
       "translations": {
         "ru": {
           "title": "Хуан сказал: «Я не помню» и «Я не знаю» более 250 раз.",
@@ -424,7 +597,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T09:34:16Z",
+      "imageCheckedAt": "2026-12-05T18:23:53Z",
       "translations": {
         "ru": {
           "title": "Трамп защищает Йенсена Хуана на следующий день после гриля генерального директора Nvidia в Конгрессе",
@@ -466,7 +639,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T09:34:16Z",
+      "imageCheckedAt": "2026-12-05T18:23:53Z",
       "translations": {
         "ru": {
           "title": "Самые громкие разоблачения недели Дженсена Хуанга в Вашингтоне",
@@ -498,48 +671,6 @@
     {
       "source": "bbc",
       "publisher": "BBC News",
-      "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T02:00:24Z",
-      "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/08b9/live/5f07ea80-f045-11f1-bd18-4187ecd1a42d.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T09:34:16Z",
-      "translations": {
-        "ru": {
-          "title": "Верховный суд США не остановит казнь нападавшего на Форт-Худ",
-          "summary": "Казнь Нидаля Хасана, убившего 13 безоружных солдат на базе в Техасе в 2009 году, несколько раз откладывалась. Сейчас он запланирован на субботу.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "La Cour suprême américaine n'arrêtera pas l'exécution de l'agresseur de Fort Hood",
-          "summary": "L'exécution de Nidal Hasan, qui a tué 13 soldats non armés dans une base du Texas en 2009, a été retardée à plusieurs reprises. Il est maintenant prévu pour samedi.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "El Tribunal Supremo de EE.UU. no parará la ejecución de Fort Hood attacker",
-          "summary": "La ejecución de Nidal Hasan, que mató a 13 soldados desarmados en una base de Texas en 2009, se había retrasado varias veces. Está programado para el sábado.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "المحكمة العليا للولايات المتحدة لن توقف إعدام (فورت هود)",
-          "summary": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times. ومن المقرر الآن يوم السبت.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "美国最高法院不会阻止胡德堡的行刑",
-          "summary": "2009年,Nidal Hasan在德克萨斯州的一个基地杀害了13名手无寸铁的士兵,处决Nidal Hasan的事件被多次推迟。 现定于星期六举行。",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
       "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
       "url": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-05T01:42:21Z",
@@ -550,7 +681,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T09:34:16Z",
+      "imageCheckedAt": "2026-12-05T18:23:53Z",
       "translations": {
         "ru": {
           "title": "«Это несправедливо»: южноафриканцы проголосовали за перемены, а некоторые недовольны тем, что АНК вернулся",
@@ -592,7 +723,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T09:34:16Z",
+      "imageCheckedAt": "2026-12-05T18:23:53Z",
       "translations": {
         "ru": {
           "title": "Уоррен Баффет заработал миллиарды — вот чему можно научиться из его подхода к деньгам",
@@ -634,7 +765,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T09:34:16Z",
+      "imageCheckedAt": "2026-12-05T18:23:53Z",
       "translations": {
         "ru": {
           "title": "Второй судья США заблокировал план Трампа по строительству гигантской арки",
@@ -676,7 +807,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T09:34:16Z",
+      "imageCheckedAt": "2026-12-05T18:23:53Z",
       "translations": {
         "ru": {
           "title": "Воздух в нашем городе сейчас настолько токсичен, что мы ограничиваем время нашего трехлетнего ребенка на улице.",
@@ -718,7 +849,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T09:34:16Z",
+      "imageCheckedAt": "2026-12-05T18:23:53Z",
       "translations": {
         "ru": {
           "title": "Почему кубинцы ищут товары на пляже?",
@@ -876,48 +1007,6 @@
     {
       "source": "bbc",
       "publisher": "BBC News",
-      "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
-      "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T20:54:46Z",
-      "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/43e5/live/348874d0-f01a-11f1-9198-bb1a645c2481.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T09:34:16Z",
-      "translations": {
-        "ru": {
-          "title": "Куба осуждает листовки с самолета за «нарушение» воздушного пространства",
-          "summary": "Президент Гаваны Мигель Диас Канель заявил, что инцидент в столице Кубы Гаване был «явной контрреволюционной провокацией».",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Cuba condamne la publication de tracts pour «violation» de son espace aérien",
-          "summary": "Le Président Miguel Diaz Canel a déclaré que l'incident de La Havane, capitale de Cuba, était « une provocation clairement contre-révolutionnaire ».",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Cuba condena el lanzamiento de folletos para la 'violación' de su espacio aéreo",
-          "summary": "El presidente Miguel Díaz Canel dijo que el incidente en la capital cubana La Habana fue \"una clara provocación contrarrevolucionaria\".",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "كوبا تدين الطائرات التي تسقط مناشير لإبطال أجواءها",
-          "summary": "الرئيس ميغيل دياز كانيل قال أن الحادثة في عاصمة كوبا هافانا كانت استفزاز مضاد للثورة",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "古巴谴责飞机投放传单“侵犯”其领空",
-          "summary": "米格尔·迪亚斯·卡内尔总统说,古巴首都哈瓦那的事件是\"明显的反革命挑衅\".",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
       "title": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
       "url": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-04T20:03:12Z",
@@ -928,7 +1017,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T09:34:16Z",
+      "imageCheckedAt": "2026-12-05T18:23:53Z",
       "translations": {
         "ru": {
           "title": "Анализ: полная поддержка Трампа босса Nvidia сопряжена с серьезным политическим риском",
@@ -970,7 +1059,7 @@
       "flagCode": "",
       "imageCredit": "UN Geneva",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T09:34:16Z",
+      "imageCheckedAt": "2026-12-05T18:23:53Z",
       "translations": {
         "ru": {
           "title": "Совет по правам человека проведет специальное заседание по правам мусульман рохинджа в Мьянме в понедельник, 7 декабря 2026 года",
@@ -1007,7 +1096,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T09:34:16Z",
+      "imageCheckedAt": "2026-12-05T18:23:53Z",
       "translations": {
         "ru": {
           "title": "Она потратила миллионы на своего бывшего мужа и его семью, а затем они жестоко убили ее.",
@@ -1212,7 +1301,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T09:34:16Z",
+      "imageCheckedAt": "2026-12-05T18:23:53Z",
       "translations": {
         "ru": {
           "title": "Как разворачивались смертоносные беспорядки в регионе Папуа в Индонезии",
@@ -1380,7 +1469,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T09:34:16Z",
+      "imageCheckedAt": "2026-12-05T18:23:53Z",
       "translations": {
         "ru": {
           "title": "Что мы знаем о смертельной аварии в российском ядерном центре",
@@ -1506,6 +1595,7 @@
       "flagCode": "",
       "imageCredit": "UN Geneva",
       "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-05T18:23:53Z",
       "translations": {
         "ru": {
           "title": "Новый Постоянный представитель Японии вручил полномочия Генеральному директору Отделения Организации Объединенных Наций в Женеве",
@@ -1547,6 +1637,7 @@
       "flagCode": "",
       "imageCredit": "",
       "imageType": "",
+      "imageCheckedAt": "2026-12-05T18:23:53Z",
       "translations": {
         "ru": {
           "title": "Заключительная сессия Рабочей группы по укреплению Конвенции о биологическом оружии",
@@ -1583,6 +1674,7 @@
       "flagCode": "",
       "imageCredit": "",
       "imageType": "",
+      "imageCheckedAt": "2026-12-05T18:23:53Z",
       "translations": {
         "ru": {
           "title": "Продовольственное агентство ООН ищет почти 3 миллиарда долларов, чтобы помочь 80 миллионам человек производить свои собственные продукты питания",
@@ -8112,93 +8204,10 @@
           "method": "Argos Translate (machine translation; unofficial)"
         }
       }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "Catherine wipes away tears listening to her children's messages during mountain challenge",
-      "url": "https://www.bbc.co.uk/news/videos/cm205vl77x57o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-29T12:45:33Z",
-      "summary": "\"Hello, Mummy. I love you so much\", Princess Charlotte tells her mother in a motivational voice note featured in a new BBC documentary.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/eb63/live/a8ab8480-ebef-11f1-a13d-afbe46c7013a.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T02:54:38Z",
-      "translations": {
-        "ru": {
-          "title": "Кэтрин стирает слезы, слушая сообщения своих детей во время горных испытаний",
-          "summary": "\"Привет, мамочка. Я так сильно тебя люблю, - говорит принцесса Шарлотта своей матери в мотивационной голосовой записке, показанной в новом документальном фильме BBC.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Catherine essuie les larmes en écoutant les messages de ses enfants pendant le défi de montagne",
-          "summary": "\"Bonjour, maman. Je t'aime tellement », raconte la princesse Charlotte dans une note vocale motivée présentée dans un nouveau documentaire de la BBC.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Catherine limpia las lágrimas escuchando los mensajes de sus hijos durante el desafío de la montaña",
-          "summary": "\"Hola, mamá. Te amo tanto\", la Princesa Charlotte le dice a su madre en una nota de voz motivacional ofrecida en un nuevo documental de la BBC.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "(كاثرين) تمسح الدموع وتستمع لرسائل أطفالها أثناء تحدي الجبال",
-          "summary": "مرحباً يا أمي أنا أحبك كثيراً، الأميرة (تشارلوت) تخبر أمها بملاحظة صوتية تحفيزية متضمنة في فيلم وثائقي جديد",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "Catherine在山上挑战时 偷听孩子的留言 抹掉眼泪",
-          "summary": "\"你好,妈妈。 夏洛特公主在BBC新纪录片中,",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "un",
-      "publisher": "UN News",
-      "title": "Every drop counts: Why the world is gathering in Abu Dhabi to talk about water",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168890",
-      "published": "2026-11-29T12:00:00Z",
-      "summary": "Water is the first thing a newborn baby needs – and the last thing any of us can live without. It is the liquid which hydrates us, it grows the rice and wheat which feeds the world, keeps clinics clean and factories running.",
-      "image": "",
-      "category": "news",
-      "locationLabel": "UN News",
-      "flagCode": "",
-      "imageCredit": "",
-      "imageType": "",
-      "translations": {
-        "ru": {
-          "title": "Каждая капля имеет значение: Почему мир собирается в Абу-Даби, чтобы поговорить о воде",
-          "summary": "Вода – это первое, в чем нуждается новорожденный ребенок, и последнее, без чего может жить каждый из нас. Это жидкость, которая увлажняет нас, она выращивает рис и пшеницу, которые кормят мир, поддерживают клиники в чистоте и заводы работают.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Chaque goutte compte : Pourquoi le monde se rassemble à Abu Dhabi pour parler de l'eau",
-          "summary": "L'eau est la première chose dont un nouveau-né a besoin – et la dernière chose que nous pouvons vivre sans. C'est le liquide qui nous hydrate, il cultive le riz et le blé qui nourrit le monde, maintient les cliniques propres et les usines en marche.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Cada gota cuenta: ¿Por qué el mundo se reúne en Abu Dhabi para hablar sobre el agua",
-          "summary": "El agua es lo primero que un bebé recién nacido necesita – y lo último que cualquiera de nosotros puede vivir sin. Es el líquido que nos hidrata, crece el arroz y el trigo que alimenta el mundo, mantiene las clínicas limpias y las fábricas funcionando.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "كل قطرة تُحسب: لماذا يتجمع العالم في أبو ظبي للحديث عن المياه",
-          "summary": "الماء هو أول شيء يحتاجه طفل حديث الولادة وآخر شيء يمكن لأي منا أن يعيش بدونه إنه السائل الذي يهدرنا، ينمو الأرز والقمح الذي يغذي العالم، ويبقي العيادات نظيفة والمصانع تعمل.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "每滴数 : 为什么世界聚集在阿布扎比谈论水",
-          "summary": "水是新生婴儿需要的第一件事,也是我们任何人都无法忍受的最后一件事。 正是这种液体将我们水分化,它种植大米和小麦,供养世界,使诊所保持清洁和工厂运转。",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
     }
   ],
   "status": "partial",
-  "media_count": 163,
+  "media_count": 164,
   "sources": [
     "un",
     "bbc",
