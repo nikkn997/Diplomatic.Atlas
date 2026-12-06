@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-05T18:23:53Z",
+  "updated_at": "2026-12-06T00:24:59Z",
   "items": [
     {
       "source": "bbc",
       "publisher": "BBC News",
       "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
       "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T18:08:07Z",
+      "published": "2026-12-05T23:09:51Z",
       "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
       "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
       "category": "news",
@@ -14,7 +14,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T18:23:53Z",
+      "imageCheckedAt": "2026-12-06T00:24:59Z",
       "translations": {
         "ru": {
           "title": "Пять убитых и иностранные заложники захвачены в результате нападения боевиков на мину в Пакистане",
@@ -46,6 +46,253 @@
     {
       "source": "bbc",
       "publisher": "BBC News",
+      "title": "Watch: What we know about attack on Pakistan mine",
+      "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T22:59:01Z",
+      "summary": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3c0f/live/0be493b0-f0f1-11f1-a094-5fdc692f3e33.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-06T00:24:59Z",
+      "translations": {
+        "ru": {
+          "title": "Смотри: Что мы знаем о нападении на мину в Пакистане",
+          "summary": "По словам властей, три иностранных гражданина и пять пакистанцев были убиты в результате нападения боевиков на горнодобывающий проект в районе Белуджистана в Пакистане.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Regardez : Ce que nous savons sur l'attaque contre le Pakistan",
+          "summary": "Selon les autorités, trois ressortissants étrangers et cinq Pakistanais ont été tués dans une attaque militante contre un projet minier dans la région du Baloutchistan.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Mira: Lo que sabemos sobre el ataque a la mina de Pakistán",
+          "summary": "Tres extranjeros y cinco pakistaníes han sido asesinados en un ataque militante contra un proyecto minero en la región baluchista del Pakistán, dicen las autoridades.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "شاهدْ: ما نعرفه عن الهجوم على باكستان",
+          "summary": "وقد قُتل ثلاثة مواطنين أجانب وخمسة باكستانيين في هجوم عسكري على مشروع تعدين في منطقة بلوشستان في باكستان.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "监视 : 我们对袭击巴基斯坦矿区所了解的",
+          "summary": "当局说,在对巴基斯坦俾路支省一个采矿项目的军事攻击中,3名外国国民和5名巴基斯坦人被炸死。",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T21:48:29Z",
+      "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-06T00:24:59Z",
+      "translations": {
+        "ru": {
+          "title": "Американские военные казнили нападавшего на Форт-Худ",
+          "summary": "Казнь, впервые осуществленная американскими военными с 1961 года, стала предметом многолетней юридической битвы.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "L'armée américaine exécute l'attaquant de Fort Hood par un peloton d'exécution",
+          "summary": "L'exécution, la première effectuée par l'armée américaine depuis 1961, avait fait l'objet d'une bataille juridique de plusieurs années.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "El ejército estadounidense ejecuta el atacante de Fort Hood por el pelotón de fusilamiento",
+          "summary": "La ejecución, la primera llevada a cabo por el ejército estadounidense desde 1961, había sido objeto de una batalla legal de años.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "الجيش الأمريكي يُعدم مهاجم (فورت هود) بواسطة فرقة إطلاق النار",
+          "summary": "وكان الإعدام، الذي نفذه الجيش الأمريكي منذ عام ١٩٦١، موضوع معركة قانونية دامت سنوات.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "美国军方用行刑队处决胡德堡攻击者",
+          "summary": "这次行刑是美国军方自1961年以来的第一次行刑,是历时多年的法律战事.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T20:46:13Z",
+      "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/16da/live/a6fc9070-f0db-11f1-9e7a-2f3e6e7f1688.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-06T00:24:59Z",
+      "translations": {
+        "ru": {
+          "title": "Адвокаты Луиджи Манджоне требуют 25-летнего максимального срока",
+          "summary": "28-летний Луиджи Манджоне в августе признал себя виновным по федеральным обвинениям в убийстве генерального директора UnitedHealthcare Брайана Томпсона в 2024 году.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Les avocats de Luigi Mangione demandent une peine maximale de 25 ans",
+          "summary": "Luigi Mangione, 28 ans, a plaidé coupable en août d'accusations fédérales pour le meurtre de Brian Thompson, PDG de UnitedHealthcare en 2024.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Los abogados de Luigi Mangione piden una sentencia máxima de 25 años",
+          "summary": "Luigi Mangione, de 28 años, se declaró culpable en agosto de cargos federales por el asesinato del CEO de UnitedHealthcare, Brian Thompson.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "محامي (لويغي مانغيون) يطلبون حكماً بالسجن لمدة 25 سنة",
+          "summary": "لويجي مانغيون، 28، اعترف بالذنب في آب/أغسطس إلى التهم الاتحادية لـ 2024 قتل المدير التنفيذي لشركة الصحة المتحدة براين طومسون.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "Luigi Mangione的律师要求最高25年刑期",
+          "summary": "路易吉·曼吉奥内(Luigi Mangione,28岁)于8月对2024年联合医疗保健总裁布莱恩·汤普森被谋杀的联邦指控认罪.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Greece tax site temporarily taken offline over cyber-attack",
+      "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T20:16:36Z",
+      "summary": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/32b4/live/5b6cd0e0-f0de-11f1-9e7a-2f3e6e7f1688.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-06T00:24:59Z",
+      "translations": {
+        "ru": {
+          "title": "Налоговый сайт Греции временно отключен из-за кибератаки",
+          "summary": "Греческие власти расследуют масштабы и происхождение взлома, нацеленного на правительственные системы.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Grèce site fiscal temporairement pris hors ligne sur cyber-attaque",
+          "summary": "Les autorités grecques enquêtent sur l'étendue et les origines du piratage, qui visait les systèmes gouvernementaux.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "sitio fiscal de Grecia tomado temporalmente fuera de línea sobre ciberataque",
+          "summary": "Las autoridades griegas están investigando el alcance y los orígenes del hackeo, que apuntaba a sistemas gubernamentales.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "موقع للضريبة في اليونان مأخوذ مؤقتاً من موقع الإنترنت",
+          "summary": "وتقوم السلطات اليونانية بالتحقيق في مدى وأصول الإختراق، الذي يستهدف النظم الحكومية.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "希腊税站因网络攻击暂时下线",
+          "summary": "希腊当局正在调查针对政府系统的黑客袭击的程度和起源。",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T19:04:15Z",
+      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-06T00:24:59Z",
+      "translations": {
+        "ru": {
+          "title": "Пилот спасен после падения американского истребителя в Ормузском проливе",
+          "summary": "По словам Дональда Трампа, пилот находится в отличной форме, и никто точно не знает, что случилось с самолетом.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Pilote secouru après que des chasseurs américains se soient abattus dans le détroit d'Hormuz",
+          "summary": "Donald Trump dit que le pilote « est en grande forme » et « personne ne sait exactement ce qui est arrivé à l'avion ».",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Piloto rescatado después de que el avión de combate estadounidense cayó en el estrecho de Hormuz",
+          "summary": "Donald Trump dice que el piloto \"está en gran forma\" y \"nadie sabe exactamente lo que le pasó al avión\".",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "美国战斗机在霍尔木兹海峡坠毁后获救的飞行员",
+          "summary": "唐纳德·特朗普(Donald Trump)表示飞行员\"体型很好\",\"没有人知道飞机到底发生了什么\".",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Hezbollah says it is launching political movement to defend its existence",
+      "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T18:55:01Z",
+      "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/464a/live/ddbe78a0-f0cf-11f1-a094-5fdc692f3e33.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-06T00:24:59Z",
+      "translations": {
+        "ru": {
+          "title": "«Хезболла» запускает политическое движение для защиты своего существования",
+          "summary": "Это произошло после нескольких дней протестов сторонников Хезболлы, ознаменовавших значительную эскалацию политической напряженности в Ливане.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Le Hezbollah dit qu'il lance un mouvement politique pour défendre son existence",
+          "summary": "Il vient après des jours de protestations de partisans du Hezbollah, marquant une escalade significative des tensions politiques au Liban.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Hezbollah dice que está lanzando movimiento político para defender su existencia",
+          "summary": "Viene después de días de protestas de los partidarios de Hezbollah, marcando una escalada significativa de las tensiones políticas en el Líbano.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "(هيزبولا) يقول أنها تُطلق حركة سياسية للدفاع عن وجودها",
+          "summary": "وتأتي بعد أيام من الاحتجاجات من جانب مؤيدي حزب الله، مما يشكل تصعيدا كبيرا للتوترات السياسية في لبنان.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "真主党说,它正在发起政治运动来捍卫它的存在。",
+          "summary": "这是在真主党支持者数日抗议之后发生的,标志着黎巴嫩政治紧张局势严重升级。",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
       "title": "Trump renames California forest after film star John Wayne",
       "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-05T16:59:38Z",
@@ -56,7 +303,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T18:23:53Z",
+      "imageCheckedAt": "2026-12-06T00:24:59Z",
       "translations": {
         "ru": {
           "title": "Трамп переименовал Калифорнийский лес в честь кинозвезды Джона Уэйна",
@@ -98,7 +345,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T18:23:53Z",
+      "imageCheckedAt": "2026-12-06T00:24:59Z",
       "translations": {
         "ru": {
           "title": "Куба осуждает листовки с самолета за «нарушение» воздушного пространства",
@@ -172,43 +419,6 @@
     {
       "source": "bbc",
       "publisher": "BBC News",
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T12:28:39Z",
-      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T18:23:53Z",
-      "translations": {
-        "ru": {
-          "title": "Пилот спасен после падения американского истребителя в Ормузском проливе",
-          "summary": "По словам Дональда Трампа, пилот находится в отличной форме, и никто точно не знает, что случилось с самолетом.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Pilote secouru après que des chasseurs américains se soient abattus dans le détroit d'Hormuz",
-          "summary": "Donald Trump dit que le pilote « est en grande forme » et « personne ne sait exactement ce qui est arrivé à l'avion ».",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Piloto rescatado después de que el avión de combate estadounidense cayó en el estrecho de Hormuz",
-          "summary": "Donald Trump dice que el piloto \"está en gran forma\" y \"nadie sabe exactamente lo que le pasó al avión\".",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "美国战斗机在霍尔木兹海峡坠毁后获救的飞行员",
-          "summary": "唐纳德·特朗普(Donald Trump)表示飞行员\"体型很好\",\"没有人知道飞机到底发生了什么\".",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
       "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
       "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-05T10:59:40Z",
@@ -261,7 +471,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T18:23:53Z",
+      "imageCheckedAt": "2026-12-06T00:24:59Z",
       "translations": {
         "ru": {
           "title": "От Сигналгейта до пресс-секретаря Белого дома: кто новый пресс-секретарь Трампа Майк Вальц?",
@@ -296,14 +506,14 @@
       "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
       "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-05T08:54:40Z",
-      "summary": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
+      "summary": "The Fort Hood attacker's death by firing squad was the first military firing squad execution since 1945.",
       "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4297/live/e9293c20-f011-11f1-b798-c3540079c0bd.png",
       "category": "news",
       "locationLabel": "BBC News",
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T18:23:53Z",
+      "imageCheckedAt": "2026-12-06T00:24:59Z",
       "translations": {
         "ru": {
           "title": "«Невозможно подготовиться»: Американцы, которые стали свидетелями расстрелов",
@@ -345,7 +555,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T18:23:53Z",
+      "imageCheckedAt": "2026-12-06T00:24:59Z",
       "translations": {
         "ru": {
           "title": "Встречайте лицо за вирусным чат-ботом AI",
@@ -387,7 +597,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T18:23:53Z",
+      "imageCheckedAt": "2026-12-06T00:24:59Z",
       "translations": {
         "ru": {
           "title": "Пожар в туннеле в Китае унес жизни 26 человек, сообщают государственные СМИ",
@@ -429,7 +639,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T18:23:53Z",
+      "imageCheckedAt": "2026-12-06T00:24:59Z",
       "translations": {
         "ru": {
           "title": "Новые вопросы, поднятые Би-би-си расследованием смерти пары от отравления лимончелло",
@@ -513,7 +723,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T18:23:53Z",
+      "imageCheckedAt": "2026-12-06T00:24:59Z",
       "translations": {
         "ru": {
           "title": "Бывший советник Трампа Джон Болтон попал в тюрьму за неправильное обращение с секретными материалами",
@@ -555,7 +765,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T18:23:53Z",
+      "imageCheckedAt": "2026-12-06T00:24:59Z",
       "translations": {
         "ru": {
           "title": "Хуан сказал: «Я не помню» и «Я не знаю» более 250 раз.",
@@ -681,7 +891,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T18:23:53Z",
+      "imageCheckedAt": "2026-12-06T00:24:59Z",
       "translations": {
         "ru": {
           "title": "«Это несправедливо»: южноафриканцы проголосовали за перемены, а некоторые недовольны тем, что АНК вернулся",
@@ -723,7 +933,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T18:23:53Z",
+      "imageCheckedAt": "2026-12-06T00:24:59Z",
       "translations": {
         "ru": {
           "title": "Уоррен Баффет заработал миллиарды — вот чему можно научиться из его подхода к деньгам",
@@ -807,7 +1017,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T18:23:53Z",
+      "imageCheckedAt": "2026-12-06T00:24:59Z",
       "translations": {
         "ru": {
           "title": "Воздух в нашем городе сейчас настолько токсичен, что мы ограничиваем время нашего трехлетнего ребенка на улице.",
@@ -849,7 +1059,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T18:23:53Z",
+      "imageCheckedAt": "2026-12-06T00:24:59Z",
       "translations": {
         "ru": {
           "title": "Почему кубинцы ищут товары на пляже?",
@@ -1017,7 +1227,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T18:23:53Z",
+      "imageCheckedAt": "2026-12-06T00:24:59Z",
       "translations": {
         "ru": {
           "title": "Анализ: полная поддержка Трампа босса Nvidia сопряжена с серьезным политическим риском",
@@ -1059,7 +1269,7 @@
       "flagCode": "",
       "imageCredit": "UN Geneva",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T18:23:53Z",
+      "imageCheckedAt": "2026-12-06T00:24:59Z",
       "translations": {
         "ru": {
           "title": "Совет по правам человека проведет специальное заседание по правам мусульман рохинджа в Мьянме в понедельник, 7 декабря 2026 года",
@@ -1096,7 +1306,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T18:23:53Z",
+      "imageCheckedAt": "2026-12-06T00:24:59Z",
       "translations": {
         "ru": {
           "title": "Она потратила миллионы на своего бывшего мужа и его семью, а затем они жестоко убили ее.",
@@ -1469,7 +1679,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T18:23:53Z",
+      "imageCheckedAt": "2026-12-06T00:24:59Z",
       "translations": {
         "ru": {
           "title": "Что мы знаем о смертельной аварии в российском ядерном центре",
@@ -1595,7 +1805,7 @@
       "flagCode": "",
       "imageCredit": "UN Geneva",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-05T18:23:53Z",
+      "imageCheckedAt": "2026-12-06T00:24:59Z",
       "translations": {
         "ru": {
           "title": "Новый Постоянный представитель Японии вручил полномочия Генеральному директору Отделения Организации Объединенных Наций в Женеве",
@@ -1637,7 +1847,7 @@
       "flagCode": "",
       "imageCredit": "",
       "imageType": "",
-      "imageCheckedAt": "2026-12-05T18:23:53Z",
+      "imageCheckedAt": "2026-12-06T00:24:59Z",
       "translations": {
         "ru": {
           "title": "Заключительная сессия Рабочей группы по укреплению Конвенции о биологическом оружии",
@@ -1674,7 +1884,7 @@
       "flagCode": "",
       "imageCredit": "",
       "imageType": "",
-      "imageCheckedAt": "2026-12-05T18:23:53Z",
+      "imageCheckedAt": "2026-12-06T00:24:59Z",
       "translations": {
         "ru": {
           "title": "Продовольственное агентство ООН ищет почти 3 миллиарда долларов, чтобы помочь 80 миллионам человек производить свои собственные продукты питания",
@@ -1716,6 +1926,7 @@
       "flagCode": "",
       "imageCredit": "",
       "imageType": "",
+      "imageCheckedAt": "2026-12-06T00:24:59Z",
       "translations": {
         "ru": {
           "title": "Газа: число подозреваемых в менингите выросло в четыре раза",
@@ -7991,216 +8202,6 @@
         "zh": {
           "title": "朝鲜烧烤热潮指战争和网络犯罪带来的现金流入",
           "summary": "一连串昂贵的新烧烤餐厅被视为一个新兴消费阶层的标志.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-      "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-29T21:25:49Z",
-      "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/383d/live/c25c24c0-ec30-11f1-8af5-9744093ca9e9.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T02:54:38Z",
-      "translations": {
-        "ru": {
-          "title": "Хуситы говорят, что они нацелились на саудовские газовые объекты и порт Джидда",
-          "summary": "Атака произошла, когда силы коалиции во главе с Саудовской Аравией заявили, что они нацелились на йеменский порт Рас-Иса, контролируемый хуситами.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Houthis disent avoir ciblé les installations gazières saoudiennes et le port de Jeddah",
-          "summary": "L'attaque a lieu alors que les forces de la coalition dirigées par l'Arabie saoudite disent avoir visé le port yéménite de Ras Isa, contrôlé par les Houthis.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Houthis dicen que atacaron las instalaciones de gas saudí y el puerto de Jeddah",
-          "summary": "El ataque viene como fuerzas de la coalición lideradas por Arabia Saudita dicen que apuntaron al puerto yemení de Ras Isa, controlado por los Houthis.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "(هوتس) يقول أنهم استهدفوا مرافق الغاز السعودية وميناء جدة",
-          "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "Houthis说,他们攻击沙特天然气设施和吉达港",
-          "summary": "沙特领导的联军称攻击目标是胡塞人控制的也门拉萨港.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "Harry Styles fan injured after falling from balcony at concert",
-      "url": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-29T21:00:57Z",
-      "summary": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/23ae/live/c8be25b0-ec8b-11f1-99a1-253766e7ad8b.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T12:57:30Z",
-      "translations": {
-        "ru": {
-          "title": "Фанат Гарри Стайлса получил травму после падения с балкона на концерте",
-          "summary": "Зрители с ужасом наблюдали, как женщина потеряла равновесие, позируя для фотографии после шоу в Мельбурне.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Harry Styles fan blessé après tomber du balcon au concert",
-          "summary": "Les spectateurs ont regardé dans l'horreur alors que la femme a perdu son équilibre en posant pour une photo après le spectacle à Melbourne.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Harry Styles fan lesionado después de caer desde el balcón en el concierto",
-          "summary": "Los miembros de la audiencia miraron con horror mientras la mujer perdió su equilibrio mientras posaba para una foto después del espectáculo en Melbourne.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "(هاري ستايلز) أصيب بعد سقوطه من الشرفة في الحفل",
-          "summary": "وشاهد أعضاء السمع في رعب حيث فقدت المرأة توازنها بينما كانت تستعد للصورة بعد العرض في ملبورن.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "Harry Styles在演唱会从阳台上摔倒后被扇子打伤",
-          "summary": "观众们惊恐地注视着这名女子在墨尔本的节目之后,",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
-      "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-29T17:36:28Z",
-      "summary": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b5ba/live/2acf5a20-ec10-11f1-91ad-8d4d8e136525.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T16:20:07Z",
-      "translations": {
-        "ru": {
-          "title": "Около 2000 мигрантов прибывают на Крит на лодке с пятницы, сообщают греческие чиновники.",
-          "summary": "По словам министра миграции Греции, большой приток мигрантов в выходные дни был самым сложным в году.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Environ 2.000 migrants arrivent en Crète par bateau depuis vendredi, les officiels grecs disent",
-          "summary": "L'afflux important de migrants au cours du week-end a été le plus difficile de l'année, déclare le ministre grec des migrations.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Cerca de 2.000 migrantes llegan a Creta en barco desde el viernes, funcionarios griegos dicen",
-          "summary": "La gran afluencia de migrantes durante el fin de semana ha sido la más difícil del año, dice el ministro de migración de Grecia.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "حوالي 000 2 مهاجر يصلون إلى كريت بالقارب منذ يوم الجمعة، ويقول المسؤولون اليونانيون",
-          "summary": "التدفق الكبير للمهاجرين خلال عطلة نهاية الأسبوع كان أصعب سنة، يقول وزير الهجرة اليوناني.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "大约2000名移民从星期五起乘船抵达克里特,希腊官员说",
-          "summary": "希腊移民部长说,周末大量移民涌入是今年最困难的。",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
-      "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-29T14:47:03Z",
-      "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T12:57:30Z",
-      "translations": {
-        "ru": {
-          "title": "Соперники израильского руководства стремятся «преодолеть существенные разногласия»",
-          "summary": "Премьер-министр Биньямин Нетаньяху и Гади Айзенкот встретились после того, как бывший предложил правительство единства.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Les rivaux des dirigeants israéliens cherchent à « réduire les différences substantielles » dans les pourparlers",
-          "summary": "Le Premier ministre gardien Benjamin Netanyahu et Gadi Eisenkot se sont rencontrés après que l'ancien eut proposé un gouvernement d'unité.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Los rivales de liderazgo israelíes buscan 'cortar diferencias sustanciales' en las conversaciones",
-          "summary": "El Primer Ministro de Carrera, Benjamin Netanyahu y Gadi Eisenkot, se han reunido después de que el anterior propuso un gobierno de unidad.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "منافسو القيادة الإسرائيليون يسعون إلى إحداث خلافات كبيرة في المحادثات",
-          "summary": "والتقى رئيس الوزراء بنجامين نتنياهو وغادي ايزنكوت بعد اقتراح حكومة وحدة.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "以色列领导层的对手试图在会谈中\"弥合实质性分歧\".",
-          "summary": "看守人总理本雅明·内塔尼亚胡和加迪·艾森科特在前者提议成立统一政府后相会.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "Switzerland votes to ease strict arms export rules",
-      "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-29T14:09:46Z",
-      "summary": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5727/live/c53470b0-ebf1-11f1-99b6-a35a62fa4264.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T02:54:38Z",
-      "translations": {
-        "ru": {
-          "title": "Швейцария проголосовала за смягчение жестких правил экспорта оружия",
-          "summary": "Этот шаг позволит продавать оружие 36 странам Запада, даже если они находятся в состоянии войны, но противники предупреждают, что это угрожает нейтралитету страны.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "La Suisse vote pour assouplir les règles strictes en matière d'exportation d'armes",
-          "summary": "Le mouvement permettra la vente d'armes à 36 pays occidentaux même s'ils sont en guerre, mais les opposants mettent en garde contre la neutralité du pays.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Suiza vota por facilitar normas estrictas de exportación de armas",
-          "summary": "El movimiento permitirá la venta de armas a 36 países occidentales incluso si están en guerra, pero los opositores advierten que amenaza la neutralidad del país.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "أصوات سويسرا لتخفيف صرامة قواعد تصدير الأسلحة",
-          "summary": "الحركة ستسمح ببيع الأسلحة إلى 36 بلداً غربياً حتى لو كانوا في حالة حرب، لكن الخصم يحذرون من أنها تهدد حياد البلاد.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "瑞士投票赞成放宽严格的武器出口规则",
-          "summary": "这一举动将允许向36个西方国家出售武器,即使它们处于战争状态,但反对者警告它威胁到国家的中立性.",
           "method": "Argos Translate (machine translation; unofficial)"
         }
       }
