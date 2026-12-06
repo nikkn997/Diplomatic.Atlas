@@ -1,12 +1,54 @@
 {
-  "updated_at": "2026-12-06T00:24:59Z",
+  "updated_at": "2026-12-06T07:58:57Z",
   "items": [
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "Israel says it targeted Hamas military chief in overnight Gaza strike",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-06T07:26:23Z",
+      "summary": "It is not clear if Nafiz Sabih, the fifth head of Hamas's military wing since the start of the Gaza war, was killed in the strike.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/097e/live/2a050c00-f144-11f1-a241-ff45795296e4.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-06T07:58:57Z",
+      "translations": {
+        "ru": {
+          "title": "Израиль заявил, что нацелился на военного начальника ХАМАСа в ночь удара по Газе",
+          "summary": "Неясно, был ли убит в результате удара Нафиз Сабих, пятый глава военного крыла ХАМАСа с начала войны в Газе.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Israël dit qu'il a ciblé le chef militaire du Hamas dans la grève de Gaza du jour au lendemain",
+          "summary": "Il n'est pas clair si Nafiz Sabih, cinquième chef de l'aile militaire du Hamas depuis le début de la guerre de Gaza, a été tué lors de la grève.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Israel dice que atacó al jefe militar de Hamás en la huelga de Gaza durante la noche",
+          "summary": "No está claro si Nafiz Sabih, el quinto jefe del brazo militar de Hamás desde el comienzo de la guerra de Gaza, fue asesinado en la huelga.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "تقول إسرائيل أنها استهدفت قائدا عسكريا لحماس في هجوم بين عشية وضحاها في غزة",
+          "summary": "وليس من الواضح ما إذا كان نفيس صباح، الرئيس الخامس للجناح العسكري لحماس منذ بداية حرب غزة، قد قتل في الإضراب.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "以色列说,它针对哈马斯军事长官,在一夜之间袭击加沙。",
+          "summary": "不清楚自加沙战争开始以来哈马斯第五军分区领导人Nafiz Sabih是否在袭击中丧生。",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
     {
       "source": "bbc",
       "publisher": "BBC News",
       "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
       "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T23:09:51Z",
+      "published": "2026-12-06T03:21:21Z",
       "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
       "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
       "category": "news",
@@ -14,7 +56,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-06T00:24:59Z",
+      "imageCheckedAt": "2026-12-06T07:58:57Z",
       "translations": {
         "ru": {
           "title": "Пять убитых и иностранные заложники захвачены в результате нападения боевиков на мину в Пакистане",
@@ -46,6 +88,90 @@
     {
       "source": "bbc",
       "publisher": "BBC News",
+      "title": "Surfer dies in shark attack in eastern Australia",
+      "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-06T03:04:45Z",
+      "summary": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5257/live/73600020-f113-11f1-89b1-c5570cfb5faa.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-06T07:58:57Z",
+      "translations": {
+        "ru": {
+          "title": "Серфер погиб в результате нападения акулы на востоке Австралии",
+          "summary": "Полиция сообщила, что останки мужчины в возрасте 20 лет были найдены во время поисково-спасательной миссии на пляже Handkerchief в Новом Южном Уэльсе.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "Surfer meurt dans une attaque de requins dans l'est de l'Australie",
+          "summary": "Selon la police, les restes d'un homme de la vingtaine ont été retrouvés lors d'une mission de recherche et de sauvetage à la plage de Handkerchief en Nouvelle-Galles du Sud.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "Surfer muere en ataque de tiburón en el este de Australia",
+          "summary": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "موت (سورفير) في هجوم قرش في شرق أستراليا",
+          "summary": "الشرطة قالت أن رفات رجل في العشرينات وجدت أثناء مهمة البحث والإنقاذ في شاطئ هاندكيف في نيو ساوث ويلز",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "冲浪者死于澳大利亚东部的鲨鱼袭击",
+          "summary": "警方说,一名20多岁的男子的遗体是在新南威尔士州汉德克海帕海滩的搜救任务中被发现的.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
+      "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+      "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-06T02:39:16Z",
+      "summary": "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0404/live/58bda5e0-f11f-11f1-99b6-a35a62fa4264.jpg",
+      "category": "news",
+      "locationLabel": "BBC News",
+      "flagCode": "",
+      "imageCredit": "BBC News",
+      "imageType": "publisher-selected page image",
+      "imageCheckedAt": "2026-12-06T07:58:57Z",
+      "translations": {
+        "ru": {
+          "title": "Би-би-си поговорила с журналистом, который был свидетелем расстрела эскадрона Форт-Худ",
+          "summary": "Нидал Хасан был казнен американскими военными через 17 лет после того, как он убил 13 безоружных сотрудников на военной базе Форд Худ в Техасе.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "fr": {
+          "title": "BBC parle au journaliste qui a assisté à l'exécution de l'équipe d'exécution de Fort Hood",
+          "summary": "Nidal Hasan a été exécuté par un peloton d'exécution militaire américain, 17 ans après avoir tué 13 membres non armés de la base militaire Ford Hood au Texas.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "es": {
+          "title": "BBC habla con el periodista que fue testigo de la ejecución del equipo de disparos de Fort Hood",
+          "summary": "Nidal Hasan ha sido ejecutado por un escuadrón de fusilamiento militar estadounidense, 17 años después de haber matado a 13 personas desarmadas en la base del ejército Ford Hood en Texas.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "ar": {
+          "title": "(بي بي سي) يتحدث إلى الصحفي الذي شهد إعدام (فورت هود)",
+          "summary": "تم إعدام (نيدال حسن) من قبل فرقة عسكرية تابعة للولايات المتحدة بعد 17 عاماً من مقتل 13 فرداً غير مسلحين في قاعدة جيش (فورد هود) في (تكساس)",
+          "method": "Argos Translate (machine translation; unofficial)"
+        },
+        "zh": {
+          "title": "BBC与目睹胡德堡行刑的记者交谈",
+          "summary": "尼达尔·哈桑在德克萨斯州福特胡德陆军基地杀死13名非武装人员17年后,被美军行刑队处决.",
+          "method": "Argos Translate (machine translation; unofficial)"
+        }
+      }
+    },
+    {
+      "source": "bbc",
+      "publisher": "BBC News",
       "title": "Watch: What we know about attack on Pakistan mine",
       "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-05T22:59:01Z",
@@ -56,7 +182,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-06T00:24:59Z",
+      "imageCheckedAt": "2026-12-06T07:58:57Z",
       "translations": {
         "ru": {
           "title": "Смотри: Что мы знаем о нападении на мину в Пакистане",
@@ -98,7 +224,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-06T00:24:59Z",
+      "imageCheckedAt": "2026-12-06T07:58:57Z",
       "translations": {
         "ru": {
           "title": "Американские военные казнили нападавшего на Форт-Худ",
@@ -130,7 +256,7 @@
     {
       "source": "bbc",
       "publisher": "BBC News",
-      "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
       "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-05T20:46:13Z",
       "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
@@ -140,7 +266,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-06T00:24:59Z",
+      "imageCheckedAt": "2026-12-06T07:58:57Z",
       "translations": {
         "ru": {
           "title": "Адвокаты Луиджи Манджоне требуют 25-летнего максимального срока",
@@ -182,7 +308,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-06T00:24:59Z",
+      "imageCheckedAt": "2026-12-06T07:58:57Z",
       "translations": {
         "ru": {
           "title": "Налоговый сайт Греции временно отключен из-за кибератаки",
@@ -224,7 +350,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-06T00:24:59Z",
+      "imageCheckedAt": "2026-12-06T07:58:57Z",
       "translations": {
         "ru": {
           "title": "Пилот спасен после падения американского истребителя в Ормузском проливе",
@@ -251,7 +377,7 @@
     {
       "source": "bbc",
       "publisher": "BBC News",
-      "title": "Hezbollah says it is launching political movement to defend its existence",
+      "title": "Hezbollah says it is launching political campaign to defend its existence",
       "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-05T18:55:01Z",
       "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
@@ -261,7 +387,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-06T00:24:59Z",
+      "imageCheckedAt": "2026-12-06T07:58:57Z",
       "translations": {
         "ru": {
           "title": "«Хезболла» запускает политическое движение для защиты своего существования",
@@ -303,7 +429,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-06T00:24:59Z",
+      "imageCheckedAt": "2026-12-06T07:58:57Z",
       "translations": {
         "ru": {
           "title": "Трамп переименовал Калифорнийский лес в честь кинозвезды Джона Уэйна",
@@ -345,7 +471,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-06T00:24:59Z",
+      "imageCheckedAt": "2026-12-06T07:58:57Z",
       "translations": {
         "ru": {
           "title": "Куба осуждает листовки с самолета за «нарушение» воздушного пространства",
@@ -471,7 +597,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-06T00:24:59Z",
+      "imageCheckedAt": "2026-12-06T07:58:57Z",
       "translations": {
         "ru": {
           "title": "От Сигналгейта до пресс-секретаря Белого дома: кто новый пресс-секретарь Трампа Майк Вальц?",
@@ -513,7 +639,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-06T00:24:59Z",
+      "imageCheckedAt": "2026-12-06T07:58:57Z",
       "translations": {
         "ru": {
           "title": "«Невозможно подготовиться»: Американцы, которые стали свидетелями расстрелов",
@@ -555,7 +681,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-06T00:24:59Z",
+      "imageCheckedAt": "2026-12-06T07:58:57Z",
       "translations": {
         "ru": {
           "title": "Встречайте лицо за вирусным чат-ботом AI",
@@ -597,7 +723,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-06T00:24:59Z",
+      "imageCheckedAt": "2026-12-06T07:58:57Z",
       "translations": {
         "ru": {
           "title": "Пожар в туннеле в Китае унес жизни 26 человек, сообщают государственные СМИ",
@@ -639,7 +765,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-06T00:24:59Z",
+      "imageCheckedAt": "2026-12-06T07:58:57Z",
       "translations": {
         "ru": {
           "title": "Новые вопросы, поднятые Би-би-си расследованием смерти пары от отравления лимончелло",
@@ -723,7 +849,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-06T00:24:59Z",
+      "imageCheckedAt": "2026-12-06T07:58:57Z",
       "translations": {
         "ru": {
           "title": "Бывший советник Трампа Джон Болтон попал в тюрьму за неправильное обращение с секретными материалами",
@@ -891,7 +1017,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-06T00:24:59Z",
+      "imageCheckedAt": "2026-12-06T07:58:57Z",
       "translations": {
         "ru": {
           "title": "«Это несправедливо»: южноафриканцы проголосовали за перемены, а некоторые недовольны тем, что АНК вернулся",
@@ -933,7 +1059,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-06T00:24:59Z",
+      "imageCheckedAt": "2026-12-06T07:58:57Z",
       "translations": {
         "ru": {
           "title": "Уоррен Баффет заработал миллиарды — вот чему можно научиться из его подхода к деньгам",
@@ -1017,7 +1143,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-06T00:24:59Z",
+      "imageCheckedAt": "2026-12-06T07:58:57Z",
       "translations": {
         "ru": {
           "title": "Воздух в нашем городе сейчас настолько токсичен, что мы ограничиваем время нашего трехлетнего ребенка на улице.",
@@ -1059,7 +1185,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-06T00:24:59Z",
+      "imageCheckedAt": "2026-12-06T07:58:57Z",
       "translations": {
         "ru": {
           "title": "Почему кубинцы ищут товары на пляже?",
@@ -1227,7 +1353,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-06T00:24:59Z",
+      "imageCheckedAt": "2026-12-06T07:58:57Z",
       "translations": {
         "ru": {
           "title": "Анализ: полная поддержка Трампа босса Nvidia сопряжена с серьезным политическим риском",
@@ -1269,7 +1395,7 @@
       "flagCode": "",
       "imageCredit": "UN Geneva",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-06T00:24:59Z",
+      "imageCheckedAt": "2026-12-06T07:58:57Z",
       "translations": {
         "ru": {
           "title": "Совет по правам человека проведет специальное заседание по правам мусульман рохинджа в Мьянме в понедельник, 7 декабря 2026 года",
@@ -1306,7 +1432,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-06T00:24:59Z",
+      "imageCheckedAt": "2026-12-06T07:58:57Z",
       "translations": {
         "ru": {
           "title": "Она потратила миллионы на своего бывшего мужа и его семью, а затем они жестоко убили ее.",
@@ -1679,7 +1805,7 @@
       "flagCode": "",
       "imageCredit": "BBC News",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-06T00:24:59Z",
+      "imageCheckedAt": "2026-12-06T07:58:57Z",
       "translations": {
         "ru": {
           "title": "Что мы знаем о смертельной аварии в российском ядерном центре",
@@ -1805,7 +1931,7 @@
       "flagCode": "",
       "imageCredit": "UN Geneva",
       "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-06T00:24:59Z",
+      "imageCheckedAt": "2026-12-06T07:58:57Z",
       "translations": {
         "ru": {
           "title": "Новый Постоянный представитель Японии вручил полномочия Генеральному директору Отделения Организации Объединенных Наций в Женеве",
@@ -1847,7 +1973,7 @@
       "flagCode": "",
       "imageCredit": "",
       "imageType": "",
-      "imageCheckedAt": "2026-12-06T00:24:59Z",
+      "imageCheckedAt": "2026-12-06T07:58:57Z",
       "translations": {
         "ru": {
           "title": "Заключительная сессия Рабочей группы по укреплению Конвенции о биологическом оружии",
@@ -1884,7 +2010,6 @@
       "flagCode": "",
       "imageCredit": "",
       "imageType": "",
-      "imageCheckedAt": "2026-12-06T00:24:59Z",
       "translations": {
         "ru": {
           "title": "Продовольственное агентство ООН ищет почти 3 миллиарда долларов, чтобы помочь 80 миллионам человек производить свои собственные продукты питания",
@@ -1926,7 +2051,6 @@
       "flagCode": "",
       "imageCredit": "",
       "imageType": "",
-      "imageCheckedAt": "2026-12-06T00:24:59Z",
       "translations": {
         "ru": {
           "title": "Газа: число подозреваемых в менингите выросло в четыре раза",
@@ -8080,135 +8204,10 @@
           "method": "Argos Translate (machine translation; unofficial)"
         }
       }
-    },
-    {
-      "source": "wto",
-      "publisher": "World Trade Organization",
-      "title": "WTO members congratulate Lao PDR on graduating from LDC status",
-      "url": "https://www.wto.org/english/news_e/news26_e/devel_30nov26_572_e.htm",
-      "published": "2026-11-30T00:00:00Z",
-      "summary": "At a meeting of the Sub-Committee on Least-Developed Countries on 30 November, WTO members and development partners congratulated Lao People's Democratic Republic (Lao PDR) on graduating from least developed country (LDC) status on 24 November. Members also...",
-      "image": "",
-      "category": "news",
-      "locationLabel": "World Trade Organization",
-      "flagCode": "",
-      "imageCredit": "",
-      "imageType": "",
-      "translations": {
-        "ru": {
-          "title": "Члены ВТО поздравляют Лаосскую Демократическую Республику с окончанием статуса НРС",
-          "summary": "На заседании Подкомитета по наименее развитым странам 30 ноября члены ВТО и партнеры по развитию поздравили Лаосскую Народно-Демократическую Республику (Лаосская Народно-Демократическая Республика) с окончанием статуса наименее развитой страны (НРС) 24 ноября. Также депутаты...",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Les membres de l ' OMC félicitent la République démocratique populaire lao d ' avoir retiré le statut de PMA",
-          "summary": "Lors d'une réunion du Sous-Comité des pays les moins avancés, le 30 novembre, les membres de l'OMC et les partenaires de développement ont félicité la République démocratique populaire lao (RDP lao) d'avoir retiré son statut de pays les moins avancés (PMA) le 24 novembre. Les membres aussi...",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Miembros de la OMC felicitan a Lao PDR por haberse graduado de la condición de PMA",
-          "summary": "En una reunión del Subcomité sobre los Países Menos Adelantados celebrada el 30 de noviembre, los miembros de la OMC y los asociados para el desarrollo felicitaron a la República Democrática Popular Lao (República Democrática Popular Lao) por haberse graduado del país menos adelantado (PMA) el 24 de noviembre. Miembros también...",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "أعضاء منظمة التجارة العالمية يهنئون جمهورية لاو الديمقراطية الشعبية على التخرج من مركز أقل البلدان نمواً",
-          "summary": "In a meeting of the Sub-Committee on Least-Developed Countries on 30 November, WTO members and development partners congratulated Lao People (Lao PDR) on graduating from least developed country (LDC) status on 24 November. الأعضاء أيضاً...",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "世贸组织成员祝贺老挝人民民主共和国脱离最不发达国家地位",
-          "summary": "在11月30日最不发达国家小组委员会会议上,世贸组织成员和发展伙伴祝贺老挝人民民主共和国(老挝人民民主共和国)于11月24日从最不发达国家地位毕业。 成员们也...",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "Musetti leads Italy to fourth straight Davis Cup",
-      "url": "https://www.bbc.co.uk/sport/tennis/articles/c6174941dke1o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-29T23:53:23Z",
-      "summary": "Italy extend their extraordinary recent Davis Cup dominance by beating Carlos Alcaraz's Spain in a deciding doubles match to win a fourth successive title.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/fb7e/live/2dcbebf0-ec4a-11f1-ab49-81fc5f09120f.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-11-30T16:20:07Z",
-      "translations": {
-        "ru": {
-          "title": "Мусетти лидирует в Италии в четвертом подряд Кубке Дэвиса",
-          "summary": "Италия расширяет свое экстраординарное недавнее доминирование в Кубке Дэвиса, обыграв Испанию Карлоса Алькараза в решающем парном матче, чтобы выиграть четвертый подряд титул.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "Musetti mène l'Italie à la quatrième Coupe Davis consécutive",
-          "summary": "L'Italie étend son extraordinaire domination de la Coupe Davis en battant l'Espagne de Carlos Alcaraz dans un match décisif en double pour remporter un quatrième titre successif.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "Musetti conduce Italia a la cuarta Copa Davis recta",
-          "summary": "Italia extiende su extraordinario predominio de la Copa Davis golpeando la España de Carlos Alcaraz en un partido de dobles decisivos para ganar un cuarto título sucesivo.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "(ماوستي) يقود (إيطاليا) إلى رابع (دايفيس كوب)",
-          "summary": "ايطاليا تمدّد سيطرتها الأخيرة على كأس ديفيس بضرب أسبانيا كارلوس ألكاراز في مضاعفات القرار",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "穆塞蒂带领意大利获得第四届戴维斯杯冠军",
-          "summary": "意大利延长了他们最近非凡的戴维斯杯的统治地位,在决赛双打中击败卡洛斯·阿尔卡拉兹的西班牙,连续获得第四名头衔.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
-    },
-    {
-      "source": "bbc",
-      "publisher": "BBC News",
-      "title": "BBQ restaurants are a sign of new wealth in North Korea - but where is the money from?",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-29T23:19:35Z",
-      "summary": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/de0c/live/e16a33d0-e711-11f1-8eab-2f1116919fa3.jpg",
-      "category": "news",
-      "locationLabel": "BBC News",
-      "flagCode": "",
-      "imageCredit": "BBC News",
-      "imageType": "publisher-selected page image",
-      "imageCheckedAt": "2026-12-01T03:43:05Z",
-      "translations": {
-        "ru": {
-          "title": "Северокорейский бум барбекю указывает на приток денежных средств от войны и киберпреступности",
-          "summary": "Ряд дорогих новых ресторанов барбекю рассматривается как признак растущего класса потребления.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "fr": {
-          "title": "L'essor du barbecue en Corée du Nord indique un afflux de fonds provenant de la guerre et de la cybercriminalité",
-          "summary": "Une série de nouveaux restaurants de barbecue coûteux est considérée comme un signe d'une classe de consommation en plein essor.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "es": {
-          "title": "El boom de la barbacoa norcoreana apunta a la afluencia en efectivo de la guerra y el cibercrimen",
-          "summary": "Una cadena de nuevos restaurantes de barbacoa caros se ve como un signo de una clase de consumo burgeoning.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "ar": {
-          "title": "يشير ازدهار الشواء الكوري الشمالي إلى تدفق نقدي من الحرب والجرائم السيبرانية",
-          "summary": "يُنظر إلى سلسلة من مطاعم الشواء الجديدة باهظة التكلفة على أنها علامة على طبقة استهلاكية مزدهرة.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        },
-        "zh": {
-          "title": "朝鲜烧烤热潮指战争和网络犯罪带来的现金流入",
-          "summary": "一连串昂贵的新烧烤餐厅被视为一个新兴消费阶层的标志.",
-          "method": "Argos Translate (machine translation; unofficial)"
-        }
-      }
     }
   ],
   "status": "partial",
-  "media_count": 164,
+  "media_count": 165,
   "sources": [
     "un",
     "bbc",
